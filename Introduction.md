@@ -22,8 +22,10 @@ Download and save the Ant Media Server Community/Enterprise Edition fromhttp://a
 Install Ant Media Server one or more server. You can look at here.
 
 Download the change_server_mode.sh shell script.
-
-wget https://raw.githubusercontent.com/ant-media/Scripts/master/change_server_mode.sh chmod 755 change_server_mode.sh 
+```
+wget https://raw.githubusercontent.com/ant-media/Scripts/master/change_server_mode.sh 
+chmod 755 change_server_mode.sh 
+```
 
 Run the command to restart Ant Media Server in DB based cluster mode.
 sudo ./change_server_mode.sh cluster <MONGO_SERVER_IP>
