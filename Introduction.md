@@ -169,14 +169,18 @@ Ant Media also provides free Enterprise Licenses for the students, academics, co
 
 ## Architectural Overview
 
-
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/Simple_Architecture.png)
 
 ## Supported Environments
 Ant Media Server runs on Linux(Ubuntu) and MacOS operating systems and it supports only x64 architecture. 
 Ubuntu 16.04 is officially supported and auxiliary scripts are provided for Ubuntu 16.04. In addition, It's known that Ant Media Server is used on Centos, SUSE from the community.
 
 ## Extensions
-### Object Detection with TensorFlow
+### Object Recognition with TensorFlow
+Ant Media Server can use trained deep learning model to recognize objects in the live streams.
+This is a CPU intensive process so if you enable this feature, server's CPU consumption will increase. 
+
+Meanwhile, users can use any deep models to execute for the live streams on the fly.  
 
 
 ## Community
