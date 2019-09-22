@@ -180,7 +180,7 @@ There is a user community available in google group
 You can join the google group, ask or answer questions  
 https://groups.google.com/forum/#!forum/ant-media-server
 
-You can also ask your questions at Stack Overflow with the ant-media-server tag.
+You can also ask your questions at StackOverflow with the `ant-media-server` tag.
 
 
 
