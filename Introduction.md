@@ -1,6 +1,7 @@
+
+
 # Introduction
-## Quick Start
-Welcome to the Ant Media Server guidelines. Ant Media is a software that can stream live and vod videos. It supports adaptive streaming on the fly and records live videos in several formats like HLS, MP4, etc.
+Welcome to the Ant Media Server guidelines. Ant Media Server is a software that can stream live and vod videos. It supports adaptive streaming on the fly and records live videos in several formats like HLS, MP4, etc. The most competitive feature of Ant Media Server is that it support Ultra Low Latency Streaming with 0.5 seconds latency for one-to-many broadcasting
 
 This document contains information about the features provided b the Ant Media platform.
 
@@ -14,6 +15,7 @@ To give an overview of the Ant Media, features can be summarized as follows:
 ## Download / Installation
 
 ### Community vs. Enterprise Edition
+
 
 Download and save the Ant Media Server Community/Enterprise Edition fromhttp://antmedia.io to your disk. Ant Media Server is being tested on ubuntu 14.04 and 16.04 versions on CI.
 
