@@ -18,28 +18,65 @@ To give an overview of the Ant Media, features can be summarized as follows:
 ## Download / Installation
 
 ### Community vs. Enterprise Edition
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/community_vs_enterprise.png)
 
+Not: Community vs. Enterprise Edition Bu başlığın bu seviyedemi olması gerekiyor?
 
-Download and save the Ant Media Server Community/Enterprise Edition fromhttp://antmedia.io to your disk. Ant Media Server is being tested on ubuntu 14.04 and 16.04 versions on CI.
+### Linux (Ubuntu)
 
-### Standalone Installation
+#### 1. Download Ant Media Server 
+Download and save the Ant Media Server Community/Enterprise Edition from http://antmedia.io to your disk.
+Ant Media Server is being tested on ubuntu 14.04 and 16.04 versions on CI. 
 
-Install Ant Media Server one or more server. You can look at here.
+#### 2. Open Terminal and Go to Directory
 
-Download the change_server_mode.sh shell script.
+Open a terminal and go to the directory where you have downloaded Ant Media Server Zip file
+
 ```
-wget https://raw.githubusercontent.com/ant-media/Scripts/master/change_server_mode.sh 
-chmod 755 change_server_mode.sh 
+cd path/to/where/ant-media-server....zip
 ```
 
-Run the command to restart Ant Media Server in DB based cluster mode.
-sudo ./change_server_mode.sh cluster <MONGO_SERVER_IP>
+#### 3. Download Installation Script
+Download the `install_ant-media-server.sh` shell script 
 
-Additionally, Do not forget to open 5000 TCP port for all nodes in order to nodes found each other
+```
+wget https://raw.githubusercontent.com/ant-media/Scripts/master/install_ant-media-server.sh
+chmod 755 install_ant-media-server.sh
+```
 
-Note: Run the command to exit from cluster mode and restart Ant Media Server in standalone mode.
+#### 4. Run the Installation Script
 
-sudo ./change_server_mode.sh standalone
+  ##### 4.1 Update over Older Version 
+  You need to add "true" to the end of the command line if you want to keep your settings from previous installation.
+  ```
+  sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] true
+  ```
+
+  ##### 4.2. Fresh Installation
+  For a clean new installation:
+  ```
+  sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] 
+  ```
+
+#### 5. Control the Service
+
+You can check the service if it is running
+```
+sudo service antmedia status
+```
+
+You can stop/start the service anytime you want 
+```
+sudo service antmedia stop
+sudo service antmedia start
+```
+
+#### 6. Accessing Web panel 
+Open your browser and type `http://SERVER_IP_ADDRESS:5080` to go to the web panel. If you're having difficulty in accessing the web panel, there may be a **firewall** that blocks accessing the 5080 port. 
+
+
+
+
 
 ### Docker Installation
 
@@ -54,6 +91,10 @@ docker build --network=host -t <image_tag> --build-arg AntMediaServer=<Ant Media
 * Now we have a docker container with Ant Media Server. Lets run it.
 
 docker run --privileged=true -it <container_name>
+
+
+### Cluster Installation
+-----
 
 ## Licenses
 
