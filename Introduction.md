@@ -146,10 +146,12 @@ iptables -t nat -D PREROUTING [LINE_NUMBER_IN_PREVIOUS_COMMAND]
 ### Make Port Forwarding Persistent
 If you want the server to reload port forwarding after reboot, we need to install iptables-persistent package and save rules like below
 
-``
+```
 sudo apt-get install iptables-persistent
 ```
+
 Above command will install iptables-persistent package, after that just run the command below every time you make a change and want it to be persistent
+
 ```
 sudo sh -c "iptables-save > /etc/iptables/rules.v4"
 ```
