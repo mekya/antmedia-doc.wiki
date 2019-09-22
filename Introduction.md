@@ -125,6 +125,7 @@ In order to server run properly you need to open some network ports. Here are th
 * TCP:5080 (HTTP)
 * TCP:5443 (HTTPS)
 * UDP:5000-65000 (WebRTC)
+* TCP:5000-65000 (You need to open this range in only cluster mode for internal network. It should not be open to public)
 
 ### Forward Default http(80), https(443) Ports to 5080 and 5443
 Generally, port forwarding is used to forward default ports to the server's ports in order to have ease of use. For instance let's forward 80 to 5080, just type the command below.
