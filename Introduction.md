@@ -126,7 +126,7 @@ You can get monthly, annually and perpetual license from antmedia.io and you can
 
 If you need to install cluster, please contact with Sales. Because you can catch some discount advantages according to the scale of your cluster. 
 
-Ant Media also provides free Enterprise Licenses for the students, academics, communities and early stage startup companies. To get advantage of this opportunity, just send an email from your institution or company account to contact[at]antmedia[dot]io indicating use of Ant Media Server. This program includes both students and academic staff. If you’re a member of Meetup organization or software technology community, send an e-mail to contact[at]antmedia[dot]io. You can use your one-year license free of charge after your belonging has been approved.
+Ant Media also provides free Enterprise Licenses for the students, academics, communities and early stage startup companies. To get advantage of this opportunity, just send an email (if possible from your institution, company or community e-mail address) by indicating use of Ant Media Server. You can use your one-year license free of charge after your belonging has been approved.
 
 ## Architectural Overview
 
@@ -138,6 +138,11 @@ Ubuntu 16.04 is officially supported and auxiliary scripts are provided for Ubun
 
 
 ## Community
+There is a user community available in google group
+You can join the google group, ask or answer questions  
+https://groups.google.com/forum/#!forum/ant-media-server
+
+You can also ask your questions at Stack Overflow with the ant-media-server tag.
 
 
 
