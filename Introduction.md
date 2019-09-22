@@ -118,6 +118,42 @@ docker run --privileged=true -it <container_name>
 ## Cluster Installation
 Cluster installation is a advance topic. Please visit this link to learn Cluster Installation
 
+## Server Ports
+In order to server run properly you need to open some network ports. Here are the ports server uses
+
+* TCP:1935 (RTMP)
+* TCP:5080 (HTTP)
+* TCP:5443 (HTTPS)
+* UDP:5000-65000 (WebRTC)
+
+### Forward Default http(80), https(443) Ports to 5080 and 5443
+Generally, port forwarding is used to forward default ports to the server's ports in order to have ease of use. For instance let's forward 80 to 5080, just type the command below.
+```
+sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 5080
+sudo iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 5443
+```
+After running the command above, the request goes to 80, 443 is being forwarded to 5080, 5443 consecutively
+
+### List and Delete Current Port Forwardings
+To List port forwarding run the command below
+```
+sudo iptables -t nat --line-numbers -L
+```
+To delete a port forwarding run the command below
+```
+iptables -t nat -D PREROUTING [LINE_NUMBER_IN_PREVIOUS_COMMAND]
+```
+### Make Port Forwarding Persistent
+If you want the server to reload port forwarding after reboot, we need to install iptables-persistent package and save rules like below
+
+``
+sudo apt-get install iptables-persistent
+```
+Above command will install iptables-persistent package, after that just run the command below every time you make a change and want it to be persistent
+```
+sudo sh -c "iptables-save > /etc/iptables/rules.v4"
+```
+
 ## Licenses
 
 Ant Media Server has basically two types of licenses. First one is the free for Ant Media Server Community Edition.  Second one is the paid license for Ant Media Server Enterprise Edition. 
