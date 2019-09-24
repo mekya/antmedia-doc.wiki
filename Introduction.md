@@ -28,7 +28,7 @@ Ant Media Server is being tested on ubuntu 14.04 and 16.04 versions on CI.
 
 ##### 2. Open Terminal and Go to Directory
 
-Open a terminal and go to the directory where you have downloaded Ant Media Server Zip file
+Open a terminal and go to the directory where you have downloaded Ant Media Server Zip file.
 
 ```
 cd path/to/where/ant-media-server....zip
@@ -58,12 +58,12 @@ chmod 755 install_ant-media-server.sh
 
 ##### 5. Control the Service
 
-You can check the service if it is running
+You can check the service if it is running.
 ```
 sudo service antmedia status
 ```
 
-You can stop/start the service anytime you want 
+You can stop/start the service anytime you want.
 ```
 sudo service antmedia stop
 sudo service antmedia start
@@ -113,16 +113,16 @@ docker run --privileged=true -it <container_name>
 ```
 
 ### Cluster Installation
-Cluster installation is a advance topic. Please visit this link to learn Cluster Installation
+Cluster installation is a advance topic. Please visit this link to learn Cluster Installation.
 
 ## Server Ports
-In order to server run properly you need to open some network ports. Here are the ports server uses
+In order to server run properly you need to open some network ports. Here are the ports server uses.
 
 * TCP:1935 (RTMP)
 * TCP:5080 (HTTP)
 * TCP:5443 (HTTPS)
 * UDP:5000-65000 (WebRTC)
-* TCP:5000-65000 (You need to open this range in only cluster mode for internal network. It should not be open to public)
+* TCP:5000-65000 (You need to open this range in only cluster mode for internal network. It should not be open to public.)
 
 ### Forward Default http(80), https(443) Ports to 5080 and 5443
 Generally, port forwarding is used to forward default ports to the server's ports in order to have ease of use. For instance let's forward 80 to 5080, just type the command below.
@@ -130,25 +130,25 @@ Generally, port forwarding is used to forward default ports to the server's port
 sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 5080
 sudo iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to-port 5443
 ```
-After running the command above, the request goes to 80, 443 is being forwarded to 5080, 5443 consecutively
+After running the command above, the request goes to 80, 443 is being forwarded to 5080, 5443 consecutively.
 
 ### List and Delete Current Port Forwardings
-To List port forwarding run the command below
+To List port forwarding run the command below.
 ```
 sudo iptables -t nat --line-numbers -L
 ```
-To delete a port forwarding run the command below
+To delete a port forwarding run the command below.
 ```
 iptables -t nat -D PREROUTING [LINE_NUMBER_IN_PREVIOUS_COMMAND]
 ```
 ### Make Port Forwarding Persistent
-If you want the server to reload port forwarding after reboot, we need to install iptables-persistent package and save rules like below
+If you want the server to reload port forwarding after reboot, we need to install iptables-persistent package and save rules like below.
 
 ```
 sudo apt-get install iptables-persistent
 ```
 
-Above command will install iptables-persistent package, after that just run the command below every time you make a change and want it to be persistent
+Above command will install iptables-persistent package, after that just run the command below every time you make a change and want it to be persistent.
 
 ```
 sudo sh -c "iptables-save > /etc/iptables/rules.v4"
@@ -156,9 +156,7 @@ sudo sh -c "iptables-save > /etc/iptables/rules.v4"
 
 ## Licenses
 
-Ant Media Server has basically two types of licenses. First one is the free for Ant Media Server Community Edition.  Second one is the paid license for Ant Media Server Enterprise Edition. 
-Paid license is per instance. Paid license options are hourly, monthly, annually and perpetual. 
-You can get monthly, annually and perpetual license from antmedia.io and you can use hourly license from Marketplaces such as AWS Marketplace, Azure Marketplace, etc. 
+Ant Media Server has basically two types of licenses. First one is the free for Ant Media Server Community Edition.  Second one is the paid license for Ant Media Server Enterprise Edition. Paid license is per instance. Paid license options are hourly, monthly, annually and perpetual. You can get monthly, annually and perpetual license from antmedia.io and you can use hourly license from Marketplaces such as AWS Marketplace, Azure Marketplace, etc. 
 
 If you need to install cluster, please contact with Sales. Because you can catch some discount advantages according to the scale of your cluster. 
 
@@ -181,8 +179,8 @@ Meanwhile, users can use any deep models to execute for the live streams on the 
 
 
 ## Community
-There is a user community available in google group
-You can join the google group, ask or answer questions  
+There is a user community available in google group. You can join the google group, ask or answer questions:
+  
 https://groups.google.com/forum/#!forum/ant-media-server
 
 You can also ask your questions at StackOverflow with the `ant-media-server` tag.
