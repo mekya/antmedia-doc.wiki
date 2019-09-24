@@ -2,11 +2,9 @@
 
 # Introduction
 
-Not:Quick Start başlığını sildim. Onu başka bir yere koymalıyız.
 
-Welcome to the Ant Media Server guidelines. Ant Media Server is a software that can stream live and vod videos. It supports adaptive streaming on the fly and records live videos in several formats like HLS, MP4, etc. The most competitive feature of Ant Media Server is that it support Ultra Low Latency Streaming with 0.5 seconds latency for one-to-many broadcasting
+Welcome to the Ant Media Server guidelines. This document contains information about the features provided b the Ant Media platform. Ant Media Server is a software that can stream live and vod videos. It supports adaptive streaming on the fly and records live videos in several formats like HLS, MP4, etc. The most competitive feature of Ant Media Server is that it support Ultra Low Latency Streaming with 0.5 seconds latency for one-to-many broadcasting
 
-This document contains information about the features provided b the Ant Media platform.
 
 To give an overview of the Ant Media, features can be summarized as follows:
 
@@ -22,14 +20,14 @@ To give an overview of the Ant Media, features can be summarized as follows:
 
 Not: Community vs. Enterprise Edition Bu başlığın bu seviyedemi olması gerekiyor?
 
-## Standalone Installation
-### Linux (Ubuntu)
+### Standalone Installation
+#### Linux (Ubuntu)
 
-#### 1. Download Ant Media Server 
+##### 1. Download Ant Media Server 
 Download and save the Ant Media Server Community/Enterprise Edition from http://antmedia.io to your disk.
 Ant Media Server is being tested on ubuntu 14.04 and 16.04 versions on CI. 
 
-#### 2. Open Terminal and Go to Directory
+##### 2. Open Terminal and Go to Directory
 
 Open a terminal and go to the directory where you have downloaded Ant Media Server Zip file
 
@@ -37,7 +35,7 @@ Open a terminal and go to the directory where you have downloaded Ant Media Serv
 cd path/to/where/ant-media-server....zip
 ```
 
-#### 3. Download Installation Script
+##### 3. Download Installation Script
 Download the `install_ant-media-server.sh` shell script 
 
 ```
@@ -45,21 +43,21 @@ wget https://raw.githubusercontent.com/ant-media/Scripts/master/install_ant-medi
 chmod 755 install_ant-media-server.sh
 ```
 
-#### 4. Run the Installation Script
+##### 4. Run the Installation Script
 
-  ##### 4.1 Update over Older Version 
+  ###### 4.1 Update over Older Version 
   You need to add "true" to the end of the command line if you want to keep your settings from previous installation.
   ```
   sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] true
   ```
 
-  ##### 4.2. Fresh Installation
+  ###### 4.2. Fresh Installation
   For a clean new installation:
   ```
   sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] 
   ```
 
-#### 5. Control the Service
+##### 5. Control the Service
 
 You can check the service if it is running
 ```
@@ -72,12 +70,12 @@ sudo service antmedia stop
 sudo service antmedia start
 ```
 
-#### 6. Accessing Web panel 
+##### 6. Accessing Web panel 
 Open your browser and type `http://SERVER_IP_ADDRESS:5080` to go to the web panel. If you're having difficulty in accessing the web panel, there may be a **firewall** that blocks accessing the 5080 port. 
 
 
 
-## Docker Installation
+### Docker Installation
 
 * First of all we create a text file with name of Dockerfile as follows:
 
@@ -115,7 +113,7 @@ docker build --network=host -t <image_tag> --build-arg AntMediaServer=<Replace_W
 docker run --privileged=true -it <container_name>
 ```
 
-## Cluster Installation
+### Cluster Installation
 Cluster installation is a advance topic. Please visit this link to learn Cluster Installation
 
 ## Server Ports
@@ -189,6 +187,4 @@ You can join the google group, ask or answer questions
 https://groups.google.com/forum/#!forum/ant-media-server
 
 You can also ask your questions at StackOverflow with the `ant-media-server` tag.
-
-
 
