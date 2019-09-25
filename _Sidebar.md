@@ -47,3 +47,4 @@
 * Streaming Protocols
 
 ## FAQ
+Pixelating issue?
