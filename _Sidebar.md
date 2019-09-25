@@ -1,4 +1,5 @@
 ## User Guide
+* Quick Start
 * Introduction
 * Publishing Live Streams
   * WebRTC Publishing
