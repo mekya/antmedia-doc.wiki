@@ -1,6 +1,6 @@
 ## User Guide
 * Quick Start
-* Introduction
+* [Introduction](Introduction)
 * Publishing Live Streams
   * WebRTC Publishing
   * RTMP Publishing
