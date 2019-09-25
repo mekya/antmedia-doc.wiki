@@ -2,6 +2,7 @@
 
 # Introduction
 
+TODO: Ant Media Server graphic for supporting protocols and conversions
 
 Welcome to the Ant Media Server guidelines. This document contains information about the features provided b the Ant Media platform. Ant Media Server is a software that can stream live and vod videos. It supports adaptive streaming on the fly and records live videos in several formats like HLS, MP4, etc. The most competitive feature of Ant Media Server is that it support Ultra Low Latency Streaming with 0.5 seconds latency for one-to-many broadcasting.
 
