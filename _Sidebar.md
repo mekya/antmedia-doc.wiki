@@ -1,7 +1,7 @@
 ## User Guide
 * Quick Start
 * [Introduction](Introduction)
-* Publishing Live Streams
+* [Publishing Live Streams] (Publishing-Live-Streams)
   * WebRTC Publishing
   * RTMP Publishing
 * Playing Live Streams
