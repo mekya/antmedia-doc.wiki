@@ -72,3 +72,140 @@ You can also play on Ant Media Management console which plays via HLS at about 8
 In order to reduce latency in RTMP streaming, please [follow the instructions here](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Reduce-Latency-in-RTMP-to-HLS%3F)
 
 We hope this tutorial will be helpful for you 🙂 please feel free in case you have any question, just send an email (contact at antmedia.io) or contact with us from contact page.
+
+Ant Media Server 1.2.0+ Enterprise Edition supports adaptive low latency WebRTC streaming. 
+
+In addition, Ant Media Server can
+* Record WebRTC streams as MP4 and MKV
+* Convert WebRTC streams to adaptive live HLS
+* Create previews in PNG format from WebRTC streams
+
+## Download
+
+Firstly, you need to have Ant Media Server Enterprise Edition. If you are a personal user and just want to try,
+contact with us at [antmedia.io](https://antmedia.io). We will reply back by providing Ant Media Server Enterprise Edition to try. 
+
+If you are a professional user and need support, you can buy support at [antmedia.io](https://antmedia.io) as well
+
+## Quick Start
+
+*Ant Media Server 1.2.0+ runs on Linux and Mac not on Windows.* 
+
+Let's start, we assume that you have got Enterprise Edition somehow and downloaded to your local computer 
+
+1. Follow the instructions on [Getting Started] for installation (https://github.com/ant-media/Ant-Media-Server/wiki/Getting-Started) 
+
+ 
+2. Open the browser(Chrome or Firefox) and go to the `http://localhost:5080/WebRTCAppEE`. 
+    Let browser access your camera and mic unless it cannot send WebRTC Stream to the server
+    
+    ![Open WebRTCAppEE](https://ant-media.github.io/Ant-Media-Server/doc/images/1_Open_WebRTCAppEE_and_Let_Browser_Access_Cam_and_Mic.jpg)
+    
+    _WebRTCAppEE stands for WebRTCApp Enterprise Edition_
+   
+3. Write stream name or leave it as default and Press `Start Publishing` button. After you press the button, 
+    "Publishing" blinking text should appear
+
+    ![Press Start Publishing button](https://ant-media.github.io/Ant-Media-Server/doc/images/2_Press_Publish_Button.jpg)
+
+4. Go to the `http://localhost:5080/WebRTCAppEE/player.html`
+
+    ![Go to the player.html](https://ant-media.github.io/Ant-Media-Server/doc/images/3_Go_to_Play_Page.jpg)
+
+5. Press `Start Play` button. After you press the button, webrtc stream should be started
+
+    ![Press Start Playing Button](https://ant-media.github.io/Ant-Media-Server/doc/images/4_Press_Start_Play_Button.jpg)
+    
+6. Open `http://localhost:5080/WebRTCAppEE/player.html` in other tabs and Press `Start Playing` button again 
+   to check how it plays and what the latency is. 
+   
+## Running on Remote Instances - Enable SSL For Ant Media Server Enterprise
+If you are running the Ant Media Server Enterprise Edition in remote computer/instances, you may need SSL. If so, please follow the Enable SSL doc or [this blog post](https://antmedia.io/enable-ssl-on-ant-media-server/).
+
+## Feedbacks
+
+Please let us know your feedbacks about the latency and streaming or any other issue you have faced 
+so that we can improve and let you try and use.
+
+You can use contact form at [antmedia.io](https://antmedia.io) or `contact at antmedia dot io` e-mail to send your feedbacks
+
+Thank you
+
+[Ant Media](https://antmedia.io)
+
+Seamless switch between WebRTC Screen Sharing &amp; Camera is available on both Community and Enterprise Edition. We mean by seamless is that you can switch between Screen &amp; Camera in the same session.<img src="https://antmedia.io/wp-content/uploads/2018/10/screen-sharing.png" alt="WebRTC Screen Sharing" width="912" height="550" class="aligncenter wp-image-5203 size-full" />
+
+<h2>Try WebRTC Screen Sharing</h2>
+Firstly, just let me tell how to try it. After that I will give some information about JavaScript API and chrome extension.
+<ol>
+ 	<li> Install Ant Media Server to your server in the cloud with <a href="https://github.com/ant-media/Ant-Media-Server/wiki/Getting-Started#installation">Getting Started</a>. In order to download community edition, visit <a href="https://antmedia.io">main page</a> or if you want to try Enterprise edition,<a href="https://antmedia.io/#contact"> keep in touch.</a></li>
+ 	<li> Go to WebRTC publishing web page which is https://FQDN:5443/WebRTCApp (Community E. ) or https://FQDN:5443/WebRTCAppEE (Enterprise E.). By the way,  you need to assign a domain to your server and <a href="https://antmedia.io/enable-ssl-on-ant-media-server/">install SSL. </a>Otherwise, chrome does not let you access the camera or screen.
+<ul></ul>
+</li>
+ 	<li>Install Chrome Extension by clicking on the link or directly from <a href="https://chrome.google.com/webstore/detail/ant-media-server-screen-s/jaefaokkgpkkjijgddghhcncipkebpnb">Chrome WebStore</a>. Luckily, source code of the extension is also available on <a href="https://github.com/ant-media/Chrome-Screen-Capture-Extension">github</a>.
+
+<img src="https://antmedia.io/wp-content/uploads/2018/10/Screen-Shot-2018-10-15-at-16.53.44-1024x621.png" alt="Install WebRTC Screen Sharing Extension" width="750" height="455" class="aligncenter wp-image-5205 size-large" /></li>
+ 	<li> Return back to WebRTC Publish page and click Screen Share Checkbox
+
+<img src="https://antmedia.io/wp-content/uploads/2018/10/Screen-Shot-2018-10-15-at-16.46.33-1024x648.png" alt="Share screen with extension" width="750" height="475" class="aligncenter wp-image-5204 size-large" /></li>
+ 	<li>Screen is going to be shared on the video element
+
+<img src="https://antmedia.io/wp-content/uploads/2018/10/Screen-Shot-2018-10-15-at-16.46.51-1024x648.png" alt="WebRTC Screen Sharing" width="750" height="475" class="aligncenter wp-image-5207 size-large" /></li>
+ 	<li>Click "Start Publishing" and also check/uncheck "Screen Share" box while publishing in the same session. MP4 file or HLS stream will record the screen or your camera according to your preference. You can watch the stream live on web panel via HLS.</li>
+</ol>
+<h2>Implementing WebRTC Screen Sharing</h2>
+We just add some simple functions to js/webrtc_adaptor.js file to seamless switch between screen sharing and camera. You can take a look at the source code of <a href="https://github.com/ant-media/WebRTCApp/blob/master/src/main/webapp/index.html">WebRTCApp/index.html</a>  to see the full implementation. Meanwhile, let me give some highlights about JavaScript API.
+<ul>
+ 	<li>Firstly, There is a new callback with "screen_share_extension_available". If callback function is called with this parameter, it means that <a href="https://chrome.google.com/webstore/detail/ant-media-server-screen-s/jaefaokkgpkkjijgddghhcncipkebpnb">Ant Media Server Screen Share extension</a> is ready to use in the Chrome.</li>
+</ul>
+
+```javascript
+
+    var webRTCAdaptor = new WebRTCAdaptor({
+	websocket_url : websocketURL,
+	mediaConstraints : mediaConstraints,
+	peerconnection_config : pc_config,
+	sdp_constraints : sdpConstraints,
+	localVideoId : "localVideo",
+	debug:true,
+	callback : function(info, description) {
+	     if (info == "initialized") {
+		console.log("initialized");
+				
+	     } else if (info == "publish_started") {
+		//stream is being published
+		console.log("publish started");		
+	     } else if (info == "publish_finished") {
+		//stream is being finished
+		console.log("publish finished");		
+	     }
+	     else if (info == "screen_share_extension_available") {
+		console.log("screen share extension available");	
+	      }
+	      else if (info == "closed") {
+		  //console.log("Connection closed");
+		  if (typeof description != "undefined") {
+			console.log("Connecton closed: " + JSON.stringify(description));
+		  }
+	      }
+	},
+	callbackError : function(error, message) {
+	    //some of the possible errors, NotFoundError, SecurityError,PermissionDeniedError
+            
+			console.log("error callback: " +  JSON.stringify(error));
+	}
+});
+
+```
+
+<ul>
+ 	<li>Secondly, if extension is available in the Chrome, you only need to call "webRTCAdaptor.switchDesktopCapture(streamId);" function to switch the Screen Sharing
+<blockquote>webRTCAdaptor.switchDesktopCapture(streamId);</blockquote>
+</li>
+ 	<li>Lastly, to switch back to camera,  just again call to "webRTCAdaptor.switchVideoCapture(streamId);" function.
+<blockquote>webRTCAdaptor.switchVideoCapture(streamId);</blockquote>
+</li>
+</ul>
+Finally, that's all. I hope this blog post will help some guys. You can use this feature on your project.
+
+If you have any question, please <a href="https://antmedia.io/#contact">keep in touch.</a>
