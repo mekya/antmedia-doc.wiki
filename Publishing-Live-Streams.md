@@ -26,5 +26,5 @@ Download via its official web page. It has Windows, Mac, and Linux releases.
 
 #### Step 2 : Provide Sources:
 
-![RTMP stream from OBS for WebRTC replay](images/68747470733a2f2f69302e77702e636f6d2f616e746d656469612e696f2f77702d636f6e74656e742f75706c6f6164732f323031372f31322f53637265656e73686f7466726f6d323031372d31322d323131362d31362d30342d31303234783537362e6a7067.jpeg)
+![RTMP stream from OBS for WebRTC replay](images/webrtc.jpeg)
 
