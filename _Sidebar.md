@@ -1,5 +1,5 @@
 ## User Guide
-* [Quick Start](Quick Start)
+* Quick Start
 * [Introduction](Introduction)
 * [Publishing Live Streams](Publishing-Live-Streams)
   * WebRTC Publishing
