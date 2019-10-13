@@ -20,11 +20,11 @@ Let’s have a look at step by step how to use OBS for streaming:
 Download via its official [web page](https://obsproject.com/). It has Windows, Mac, and Linux releases.
 
 ### Step 2 : Provide Sources:
+By default, OBS starts to capture from your embedded camera if exists after initialized. You can add or remove video/audio source from Sources section, such as an image can be broadcasted as a video source or external microphone can be added as an audio source.
+
 ![OBS Image](https://i0.wp.com/antmedia.io/wp-content/uploads/2017/12/Screenshotfrom2017-12-2116-16-04-1024x576.jpg)
 
 RTMP stream from OBS for WebRTC replay
-
-By default, OBS starts to capture from your embedded camera if exists after initialized. You can add or remove video/audio source from Sources section, such as an image can be broadcasted as a video source or external microphone can be added as an audio source.
 
 ### Step 3: Configure the Ant Media Server
 
@@ -202,6 +202,7 @@ We just add some simple functions to js/webrtc_adaptor.js file to seamless switc
 <blockquote>webRTCAdaptor.switchVideoCapture(streamId);</blockquote>
 </li>
 </ul>
+
 Finally, that's all. I hope this blog post will help some guys. You can use this feature on your project.
 
 If you have any question, please <a href="https://antmedia.io/#contact">keep in touch.</a>
