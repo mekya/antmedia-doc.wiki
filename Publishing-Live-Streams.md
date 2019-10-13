@@ -37,16 +37,15 @@ cd /path/to/ant-media-server
 
 After that, you need to create a live stream on Ant Media Server Enterprise Management console. You can reach it at `http://<server-address>:5080` address, then click `WebRTCAppEE` from Applications section and `New Live Stream`. The server creates a live stream with an unique ID with the format of `rtmp://<server-address>/WebRTCAppEE/325859929809451108600212`. You can copy this url with clicking clipboard icon.
  
-
-Ant Media Server Dashboard
 ![Ant Media Server Dashboard](https://i0.wp.com/antmedia.io/wp-content/uploads/2018/08/webrtcAppEE.png)
+Ant Media Server Dashboard
 
 ### Step 4: Configure the OBS
 
 You need to write live stream parameters to OBS in order to start broadcasting. Click `Settings` then select `Stream` tab. Split the `rtmp://<server-address>/WebRTCAppEE/325859929809451108600212` url and and write url and stream key parameters as described in the below image. Make sure that Stream ID should be written to Stream Key field, not to the url.
 
-OBS (Open Broadcaster Software) Stream Configuration
 ![OBS and Ant Media Server](https://i0.wp.com/antmedia.io/wp-content/uploads/2018/08/obs_set_stream_url.png)
+OBS (Open Broadcaster Software) Stream Configuration
 
 **If you want to decrease latency as well, you can `tune` encoder for `zerolatency` in encoder settings.**
  
