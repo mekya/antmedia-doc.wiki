@@ -6,7 +6,7 @@ There are many ways to publish Live Stream with RTMP to Ant Media server. Here a
 * Publish with a Hardware Encoder (Teradek, Tricaster, Gosolo, etc)
 * Publish with a Mobile App - (Android, iOS, etc.)
 
-For each case we are going to give an example how to publish live stream with RTMP to Ant Media Server
+For each case we are going to give an example how to publish live stream with RTMP to Ant Media Server.
 
 Please [visit](https://antmedia.io) website for more information.
 
