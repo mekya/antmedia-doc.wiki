@@ -86,20 +86,20 @@ If you are a professional user and need support, you can buy support at [antmedi
 
 *Ant Media Server 1.2.0+ runs on Linux and Mac not on Windows.* 
 
-Let's start, we assume that you have got Enterprise Edition somehow and downloaded to your local computer 
+Let's start, we assume that you have got Enterprise Edition somehow and downloaded to your local computer. 
 
-1. Follow the instructions on [Getting Started] for installation (https://github.com/ant-media/Ant-Media-Server/wiki/Getting-Started) 
+1. Follow the instructions on [Getting Started] for installation (https://github.com/ant-media/Ant-Media-Server/wiki/Getting-Started). 
 
  
 2. Open the browser(Chrome or Firefox) and go to the `http://localhost:5080/WebRTCAppEE`. 
-    Let browser access your camera and mic unless it cannot send WebRTC Stream to the server
+    Let browser access your camera and mic unless it cannot send WebRTC Stream to the server.
     
     ![Open WebRTCAppEE](https://ant-media.github.io/Ant-Media-Server/doc/images/1_Open_WebRTCAppEE_and_Let_Browser_Access_Cam_and_Mic.jpg)
     
     _WebRTCAppEE stands for WebRTCApp Enterprise Edition_
    
 3. Write stream name or leave it as default and Press `Start Publishing` button. After you press the button, 
-    "Publishing" blinking text should appear
+    "Publishing" blinking text should appear.
 
     ![Press Start Publishing button](https://ant-media.github.io/Ant-Media-Server/doc/images/2_Press_Publish_Button.jpg)
 
@@ -107,7 +107,7 @@ Let's start, we assume that you have got Enterprise Edition somehow and download
 
     ![Go to the player.html](https://ant-media.github.io/Ant-Media-Server/doc/images/3_Go_to_Play_Page.jpg)
 
-5. Press `Start Play` button. After you press the button, webrtc stream should be started
+5. Press `Start Play` button. After you press the button, webrtc stream should be started.
 
     ![Press Start Playing Button](https://ant-media.github.io/Ant-Media-Server/doc/images/4_Press_Start_Play_Button.jpg)
     
