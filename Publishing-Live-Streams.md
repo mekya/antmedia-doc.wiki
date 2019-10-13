@@ -47,7 +47,7 @@ You need to write live stream parameters to OBS in order to start broadcasting. 
 ![OBS and Ant Media Server](https://i0.wp.com/antmedia.io/wp-content/uploads/2018/08/obs_set_stream_url.png)
 OBS (Open Broadcaster Software) Stream Configuration
 
-**If you want to decrease latency as well, you can `tune` encoder for `zerolatency` in encoder settings.**
+_If you want to decrease latency as well, you can `tune` encoder for `zerolatency` in encoder settings._
  
 
 ### Step 5 : Start Stream and Watch 🙂
