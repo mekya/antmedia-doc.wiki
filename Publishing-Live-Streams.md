@@ -93,7 +93,7 @@ Let's start, we assume that you have got Enterprise Edition somehow and download
  
 2. Open the browser(Chrome or Firefox) and go to the `http://localhost:5080/WebRTCAppEE`. 
     Let browser access your camera and mic unless it cannot send WebRTC Stream to the server.
-    
+
     ![Open WebRTCAppEE](https://ant-media.github.io/Ant-Media-Server/doc/images/1_Open_WebRTCAppEE_and_Let_Browser_Access_Cam_and_Mic.jpg)
     
     _WebRTCAppEE stands for WebRTCApp Enterprise Edition_
