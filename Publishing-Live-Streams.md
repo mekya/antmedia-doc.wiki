@@ -105,12 +105,12 @@ WebRTCAppEE stands for WebRTCApp Enterprise Edition
 
 4. Go to the `http://localhost:5080/WebRTCAppEE/player.html`
 
-![](https://github.com/mekya/antmedia-doc/blob/master/3webrtc.png)
+![](https://github.com/mekya/antmedia-doc/blob/master/44webrtc.png)
 
 5. Press `Start Play` button. After you press the button, webrtc stream should be started.
 
-![](https://github.com/mekya/antmedia-doc/blob/master/4webrtc.png)   
-  
+![](https://github.com/mekya/antmedia-doc/blob/master/5webrtc.png)
+
 6. Open `http://localhost:5080/WebRTCAppEE/player.html` in other tabs and Press `Start Playing` button again 
    to check how it plays and what the latency is. 
    
