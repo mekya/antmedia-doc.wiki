@@ -79,3 +79,14 @@ WebRTCAppEE stands for WebRTCApp Enterprise Edition
    
 ## Running on Remote Instances - Enable SSL For Ant Media Server Enterprise
 If you are running the Ant Media Server Enterprise Edition in remote computer/instances, you may need SSL. If so, please follow the Enable SSL doc or [this blog post](https://antmedia.io/enable-ssl-on-ant-media-server/).
+
+
+
+## Feedbacks
+
+Please let us know your feedbacks about the latency and streaming or any other issue you have faced 
+so that we can improve and let you try and use.
+
+You can use contact form at [antmedia.io](https://antmedia.io) or `contact at antmedia dot io` e-mail to send your feedbacks
+
+Thank you
