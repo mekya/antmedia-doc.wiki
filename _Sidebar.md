@@ -7,8 +7,8 @@
 * Playing Live Streams
   * WebRTC Playing
   * HLS Playing
-* [Conference Call](Conference)
-* [Peer to Peer Call](P2P)
+* [Conference Call](How-to-Create-Own-WebRTC-Conference-Room)
+* [Peer to Peer Call](How-to-Create-Own-WebRTC-Peer-to-Peer-Communication)
 * [Re-streaming](Re-streaming)
   * RTMP/HLS/RTSP Re-streaming
   * IP Camera Re-streaming
