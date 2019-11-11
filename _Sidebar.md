@@ -23,6 +23,7 @@
   * JavaScript SDK
   * Android SDK
   * iOS SDK
+  * Embedded SDK
   * WebSocket Details
 * Security
   * Stream Security
