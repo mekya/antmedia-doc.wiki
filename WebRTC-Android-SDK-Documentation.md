@@ -1,7 +1,7 @@
-WebRTC Native Android SDK lets developers build their own native WebRTC applications that with just some clicks. WebRTC Android SDK has built-in functions such as publishing to Ant Media Server for one-to-many streaming, playing a stream in Ant Media Server and lastly P2P communication by using Ant Media Server as a signalling server. Anyway, no need to say too much things let's make our hands dirty. 
+WebRTC Native Android SDK lets developers build their own native WebRTC applications that with just some clicks. WebRTC Android SDK has built-in functions such as publishing to Ant Media Server for one-to-many streaming, playing a stream in Ant Media Server and lastly P2P communication by using Ant Media Server as a signaling server. Anyway, no need to say too many things let's make our hands dirty. 
 
 ### Download the WebRTC Native Android SDK
-We provide WebRTC Native Android SDK to [Ant Media Server Enterprise](https://antmedia.io) users for free. Please [keep in touch](https://antmedia.io) for getting WebRTC Native Android SDK. As a result download the SDK and open it to a directory that we will import it to Android App Project
+We provide WebRTC Native Android SDK to [Ant Media Server Enterprise](https://antmedia.io) users for free. Please [keep in touch](https://antmedia.io) for getting WebRTC Native Android SDK. As a result, download the SDK and open it to a directory that we will import it to Android App Project
     
 ## Creating Android Project
 ### Open Android Studio and Create a New Android Project
@@ -18,21 +18,21 @@ Let the default settings for activity name and layout. Click Next and finish cre
 
 ## Import WebRTC SDK to Android Project 
 After creating the project. Let's import the WebRTC Android SDK to the project. For doing that click
-**`File > New > Import Module`** . Choose directory of the WebRTC Android SDK and click Finish button.
+**`File > New > Import Module`** . Choose the directory of the WebRTC Android SDK and click the Finish button.
 <img alt="Import Native WebRTC Android SDK" src="https://antmedia.io/wp-content/uploads/2018/07/Screen-Shot-2018-07-27-at-08.11.49.png" width="800px" />
 
 If module is not included in the project, add the module name into `settings.gradle` file as shown in the image below.
 <img alt="Import module in setting.gradle" src="https://antmedia.io/wp-content/uploads/2018/07/Screen-Shot-2018-07-27-at-08.20.22-3.png" width="800px" />
 
 ## Add dependency to Android Project App Module
-Right click `app`, choose `Open Module Settings`and click the `Dependencies` tab. Then a window should appear as below. Click the `+` button at the bottom and choose `Module Dependency``
-<img alt="Add Module Dependeny WebRTC Android SDK" src="https://antmedia.io/wp-content/uploads/2018/07/Screen-Shot-2018-07-27-at-09.34.56.png" width="800px" />
+Right-click `app`, choose `Open Module Settings`and click the `Dependencies` tab. Then a window should appear as below. Click the `+` button at the bottom and choose `Module Dependency``
+<img alt="Add Module Dependency WebRTC Android SDK" src="https://antmedia.io/wp-content/uploads/2018/07/Screen-Shot-2018-07-27-at-09.34.56.png" width="800px" />
 
 Choose WebRTC Native Android SDK and click OK button
 
 <img alt="Native WebRTC Android SDK" src="https://antmedia.io/wp-content/uploads/2018/07/Screen-Shot-2018-07-27-at-08.21.06.png" width="800px" />
 
-#### **CRITICAL thing about that** You need import Module as an **API** as shown in the image below. You can change it from **Implementation** to **API** in the drop down list
+#### **CRITICAL thing about that** You need import Module as an **API** as shown in the image below. You can change it from **Implementation** to **API** in the drop-down list
 
 <img alt="Choose API in drop down list" src="https://antmedia.io/wp-content/uploads/2018/07/Screen-Shot-2018-07-27-at-09.39.27.png" width="800px" />
 
@@ -62,7 +62,7 @@ Open the AndroidManifest.xml and add below permissions between `application` and
 ```
 
 ### Implement MainActivity `onCreate` function
-Open the MainActivity and implement it as below. You should change `SERVER_URL` according to your Ant Media Server address. Secondly, the third parameters in the last line of the code below is `IWebRTCClient.MODE_PUBLISH` that publishes stream to the server. You can use `IWebRTCClient.MODE_PLAY` for playing stream and `IWebRTCClient.MODE_JOIN` for P2P communication. If token control is enabled, you should define `tokenId` parameter.
+Open the MainActivity and implement it as below. You should change `SERVER_URL` according to your Ant Media Server address. Secondly, the third parameter in the last line of the code below is `IWebRTCClient.MODE_PUBLISH` that publishes the stream to the server. You can use `IWebRTCClient.MODE_PLAY` for playing stream and `IWebRTCClient.MODE_JOIN` for P2P communication. If token control is enabled, you should define `tokenId` parameter.
 
 ```java
 public class MainActivity extends AbstractWebRTCActivity {
@@ -114,7 +114,7 @@ public class MainActivity extends AbstractWebRTCActivity {
 
 void WebRTCClient.init(String url, String streamId, String mode, String token)
 
-      @param url is websocket url to connect
+      @param url is WebSocket url to connect
       @param streamId is the stream id in the server to process
       @param mode one of the MODE_PUBLISH, MODE_PLAY, MODE_JOIN
       @param token is one time token string
@@ -130,7 +130,7 @@ void WebRTCClient.setOpenFrontCamera(boolean openFrontCamera)
       Camera open order
       By default front camera is attempted to be opened at first,
       if it is set to false, another camera that is not front will be tried to be open
-      @param openFrontCamera if it is true, front camera will tried to be opened
+      @param openFrontCamera if it is true, the front camera will be tried to be opened
                              if it is false, another camera that is not front will be tried to be opened
 ```
 
@@ -138,7 +138,7 @@ void WebRTCClient.setOpenFrontCamera(boolean openFrontCamera)
 
 void WebRTCClient.startStream()
   
-      Starts the streaming according to mode
+      Starts the streaming according to the mode
 
 ```
 
@@ -247,6 +247,6 @@ App directly publishes stream to the server before that we need to let the app h
 
 <img alt="Permissions" src="https://antmedia.io/wp-content/uploads/2018/07/Screenshot_2018-07-27-08-56-45.png"   height="800px" /> 
 
-Then restart the app and it should open the camera and start streaming. You should the see stream id in the screen as below. You can go to the `http://SERVER_URL:5080/WebRTCAppEE/player.html`, write stream id to the text box and click Play button.
+Then restart the app and it should open the camera and start streaming. You should see stream id on the screen as below. You can go to the `http://SERVER_URL:5080/WebRTCAppEE/player.html`, write stream id to the text box and click Play button.
 
 <img alt="Publish with WebRTC" src="https://antmedia.io/wp-content/uploads/2018/07/publishing_webrtc.png" height="800px" /> 
