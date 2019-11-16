@@ -30,4 +30,4 @@ As you see, the critical method is startWebSocket method which has three paramet
 * The third parameter is the stream id that will be published
 After you run this application, please visit the http://Your_Ant_Media_Server_Address:5080/WebRTCAppEE/peer.html and write stream id that you’ve used in your code(It’s stream1 in the sample code) and click the JoinButton. You will watch the IP Camera stream on your browser.
 
-I hope this brief introduction would help you in getting started. To access Embedded WebRTC SDK or any question please [https://antmedia.io/#contact](keep in touch)
+I hope this brief introduction would help you in getting started. To access Embedded WebRTC SDK or any question please [contact@antmedia.io](keep in touch)
