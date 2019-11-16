@@ -1,4 +1,4 @@
-Here is Listed in Ant Media Server WebRTC SDKs
+Ant Media Server WebRTC SDKs are Listed here.
 
 * [JavaScript SDK](https://github.com/mekya/antmedia-doc/wiki/WebRTC-JavaScript-SDK-Documentation)
 * [Android SDK](https://github.com/mekya/antmedia-doc/wiki/WebRTC-Android-SDK-Documentation)
