@@ -63,7 +63,7 @@ client.setOptions(url: server, streamId: room, mode: self.getMode())
 client.setVideoViews(local: localVideoView, remote: remoteVideoView)
 ```
 
-If you run the Ant Media Server (Enterprise Edition) on your computer, server URL should be localhost, if not IP address should be used. Please do not forget to the protocol (ws or wss).
+If you run the Ant Media Server (Enterprise Edition) on your computer, the server URL should be localhost, if not IP address should be used. Please do not forget to the protocol (ws or wss).
 
 Stream id is a kind of room name to make it easier finding each node. 
 
