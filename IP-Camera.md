@@ -30,4 +30,4 @@ The Ant Media Server can save IP Camera streams as MP4 format. In addition, it r
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/streams.png)
 
-We hope you will be happy about this feature and the good news is that it is offered in Community Edition. In other words, it is free! Please keep in touch because we are releasing new versions, of course, new features. If you have any questions or comments,  just send an email to contact at antmedia dot io or fill the <a href="https://antmedia.io/#contact">contact form..</a>
+We hope you will be happy about this feature and the good news is that it is offered in Community Edition. In other words, it is free! Please keep in touch because we are releasing new versions, of course, new features. If you have any questions or comments,  just send an email to contact at antmedia dot io or fill the <a href="https://antmedia.io/#contact">contact form.</a>
