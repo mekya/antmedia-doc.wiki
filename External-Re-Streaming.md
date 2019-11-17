@@ -9,4 +9,4 @@ Ant Media Server operates with different streaming flows. As well as accepting a
 * Then, Ant Media Server starts to pull streams.
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/restreaming-stream-pulling.png)
 * Now, you can watch it.
-https://github.com/mekya/antmedia-doc/blob/master/restreaming-watch-pulled-stream.png?raw=true
+![](https://github.com/mekya/antmedia-doc/blob/master/restreaming-watch-pulled-stream.png)
