@@ -11,7 +11,7 @@
 * [Peer to Peer Call](How-to-Create-Own-WebRTC-Peer-to-Peer-Communication)
 * [Re-streaming](Re-streaming)
   * [RTMP/HLS/RTSP Re-streaming](External-Re-Streaming)
-  * [IP Camera Re-streaming](IP Camera)
+  * IP Camera Re-streaming
 * Adaptive Bitrate(Multi-Bitrate) Streaming
 * Video on Demand Streaming
 * Simulcasting to Social Media Channels
