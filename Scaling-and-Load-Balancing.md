@@ -32,6 +32,60 @@ http://<ANT_MEDIA_SERVER_NODE_k_IP>:5080/#/cluster
 * When an instance starts to receive live stream, it register itself as origin of the stream.
 * When the load balancer forwards a play request to any of the instances in the cluster, instance get the origin from MondoDB. It fetches live stream from the origin and send to audience.
 
+# Load Balancer with HAProxy SSL Termination
+
+Load Balancer is the sister of cluster so If you make Ant Media Server instances run in Cluster Mode. Then a load balancer will be required to balance the load.
+
+In this documentation, you will learn how to install HAProxy Load Balancer with SSL termination
+
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/haproxyssltermination.png)
+
+The configuration below balances RTMP, HLS, HTTP/HTTPS and WebSocket(WS/WSS) connections so that it will be used for RTMP, HLS and WebRTC streaming.
+
+# Installation
+
+## Install HAProxy
+
+You can install HAProxy to both one of the instances that run on Ant Media Server or you can make it run on different instance. For our case, we assume that HAProxy runs on a specific instance. So let's install HAProxy
+
+apt-get install software-properties-common -y
+add-apt-repository ppa:vbernat/haproxy-2.0
+apt-get update
+apt-get install haproxy=2.0.\*
+
+## Install SSL Certificate
+
+If you need to support SSL in load balancer, install the certbot as follows. If you do not plan to support SSL, you can skip this section to Configuration HAProxy
+
+sudo apt-get update
+sudo apt-get install software-properties-common
+sudo add-apt-repository ppa:certbot/certbot
+sudo apt-get update
+sudo apt-get install certbot
+
+## Prepare the Certificate
+
+Run the command below to get the certificate, please change example.com with your domain name
+
+sudo certbot certonly --standalone -d example.com -d www.example.com
+
+Combine fullchain.pem and privkey.pem and save it to /etc/haproxy/certs folder
+
+sudo mkdir -p /etc/haproxy/certs
+DOMAIN='example.com' sudo -E bash -c 'cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem /etc/letsencrypt/live/$DOMAIN/privkey.pem > /etc/haproxy/certs/$DOMAIN.pem'
+sudo chmod -R go-rwx /etc/haproxy/certs
+
+Right now required pem file ready under /etc/haproxy/certs folder to use in HAProxy
+
+## Configuring HAProxy
+
+
+
+
+
+
+
+
 
 
 
