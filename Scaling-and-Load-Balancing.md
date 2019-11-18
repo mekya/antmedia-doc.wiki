@@ -118,7 +118,7 @@ defaults
 The configuration above makes maximum number of connections to 2000. Please change it according to your hardware and cluster size.
 
 ## Monitoring Parameters
-
+```
 listen stats # Define a listen section called "stats"
   bind :6080 
   mode http
@@ -127,11 +127,11 @@ listen stats # Define a listen section called "stats"
   stats realm Haproxy\ Statistics  # Title text for popup window
   stats uri /haproxy_stats  # Stats URI
   stats auth Username:Password  # Authentication credentials
-
+```
 With the configuration above when you go to http://HAPROXY_LB:6080/haproxy_stats URL, you can authenticate with Username and Password so that specify username and password.
 
 ## RTMP Load Balancing
-
+```
 frontend rtmp_lb
     bind *:1935 
     mode tcp
@@ -142,17 +142,18 @@ backend backend_rtmp
     server ams1 172.30.0.42:1935 check  # Ant Media Server instance 1
     server ams2 172.30.0.48:1935 check  # Ant Media Server instance 2
     # you can add more instances 
-
+```
 ## HTTP/HTTPS Load Balancing
-
+```
 frontend http_lb
   bind *:80
   bind *:5080
   mode http
   reqadd X-Forwarded-Proto:\ http
   default_backend backend_http
-
+```
 # if you install SSL above add below frontend_https
+```
 frontend frontend_https
   bind *:443 ssl crt  /etc/haproxy/certs/$DOMAIN.pem
   bind *:5443 ssl crt /etc/haproxy/certs/$DOMAIN.pem
@@ -168,9 +169,9 @@ backend backend_http
   server ams1 172.30.0.42:5080 check cookie ams1  #if you do not use session stickiness, remove cookie ams1
   server ams2 172.30.0.42:5080 check cookie ams2  #if you do not use session stickiness, remove cookie ams2
     # you can add more instances 
-
+```
 Note: Even if you don't want to use sticky sessions for http requests, you must use it for HLS playing (m3u8 and ts) requests due to performance issues and correctness of statistics. You can configure HAProxy as follows to make only HLS session sticky.
-
+```
 frontend http_lb
   bind *:80
   bind *:5080
@@ -189,12 +190,12 @@ backend backend_http_sticky
   cookie JSESSIONID prefix nocache  
   server ams1 172.17.0.2:5080 check cookie ams1  
   server ams2 172.17.0.3:5080 check cookie ams2  
-
+```
 ## Starting HAProxy
 
 When everything is comple restart the HAProxy
 
-systemctl restart haproxy
+`systemctl restart haproxy`
 
 and you can view status of the instance throught http://HAPROXY_LB:6080/haproxy_stats URL
 
