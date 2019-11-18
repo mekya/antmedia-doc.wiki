@@ -251,4 +251,4 @@ Then restart the app and it should open the camera and start streaming. You shou
 
 <img alt="Publish with WebRTC" src="https://antmedia.io/wp-content/uploads/2018/07/publishing_webrtc.png" height="800px" /> 
 
-If you have any question, please <a href="https://antmedia.io/#contact">keep in touch.</a>
+I hope this brief introduction would help you in getting started. To access Embedded WebRTC SDK or any question please [keep in touch](contact@antmedia.io).
