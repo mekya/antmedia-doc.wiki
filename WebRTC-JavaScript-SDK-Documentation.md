@@ -1,4 +1,4 @@
-Ant Media Server provides WebSocket interface in publishing and playing WebRTC streams. In this document, 
+Ant Media Server provides a WebSocket interface in publishing and playing WebRTC streams. In this document, 
 we will show both how to publish and play WebRTC streams by using JavaScript SDK. 
 
 ## How to Publish WebRTC stream with JavaScript SDK
@@ -20,7 +20,7 @@ Let's see how to make it step by step
 ```
 
 
-3. Initialize the `WebRTCAdaptor` object in script tag
+3. Initialize the `WebRTCAdaptor` object in the script tag
 
 ```javascript
 	var pc_config = null;
@@ -122,7 +122,7 @@ alert(errorMessage);
 4. Call `publish(streamName)` to Start Publishing
 
 
-In order to publish WebRTC stream to Ant Media Server, WebRTCAdaptor's `publish(streamName)` function should be called. 
+In order to publish the WebRTC stream to Ant Media Server, WebRTCAdaptor's `publish(streamName)` function should be called. 
 You can choose the call this function in *success callback function* when the info parameter is having value "initialized" 
 
 ```javascript
@@ -209,7 +209,7 @@ Please take a look at the WebRTCAppEE/index.html file in order to see How JavaSc
 4. Call `play(streamName)` to Start Playing
 
 
-In order to play WebRTC stream to Ant Media Server, WebRTCAdaptor's `play(streamName)` function should be called. 
+In order to play the WebRTC stream to Ant Media Server, WebRTCAdaptor's `play(streamName)` function should be called. 
 
 You can choose the call this function in *success callback function* when the info parameter is having value "initialized" 
 
@@ -241,7 +241,7 @@ This documentation is for developers who need to callbacks and their description
 
   * **`WebSocketNotSupported`**: WebSocket connection is not supported for environment or connection is not in the correct state.
 
-  * **`AbortError`**: Although the user and operating system both granted access to the hardware device, and no hardware issues occurred that would cause a NotReadableError, some problem occurred which prevented the device from being used.
+  * **`AbortError`**: Although the user and operating system both granted access to the hardware device, and no hardware issues occurred that would cause a NotReadableError, some problems occurred which prevented the device from being used.
 
  * **`NotAllowedError`**: The user has specified that the current browsing instance is not permitted access to the device, or the user has denied access for the current session, or the user has denied all access to user media devices globally.
 
@@ -263,17 +263,17 @@ This documentation is for developers who need to callbacks and their description
 
  * **`not_allowed_unregistered_streams`**: This is sent back to the user if the publisher wants to send a stream with an unregistered id and server is configured not to allow this kind of streams.
 
- * **`no_room_specified`**: This is sent back to the user when there is no room specified in  joining the video conference.
+ * **`no_room_specified`**: This is sent back to the user when there is no room specified in joining the video conference.
 
  * **`unauthorized_access`**: This is sent back to the user when the token is not validated.
 
  * **`no_encoder_settings`**: This is sent back to the user when there are no encoder settings available in publishing the stream.
 
- * **`no_peer_associated_before`**: This is peer to peer connection error definition.It is sent back to the user when there is no peer associated with the stream.
+ * **`no_peer_associated_before`**: This is peer to peer connection error definition. It is sent back to the user when there is no peer associated with the stream.
 
- * **`notSetLocalDescription`**: It is sent when local description is not set successfully.
+ * **`notSetLocalDescription`**: It is sent when the local description is not sent successfully.
 
- * **`screen_share_permission_denied`**: It is sent when user does not allow screen share
+ * **`screen_share_permission_denied`**: It is sent when the user does not allow screen share
 
 
 #### Sample
