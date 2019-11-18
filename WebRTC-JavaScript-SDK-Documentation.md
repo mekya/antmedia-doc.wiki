@@ -305,3 +305,5 @@ Please take a look at the https://test.antmedia.io:5443/WebRTCAppEE/player.html 
  * **`notSetLocalDescription`**: It is sent when the local description is not sent successfully.
 
  * **`screen_share_permission_denied`**: It is sent when the user does not allow screen share
+
+If you have any question, please <a href="https://antmedia.io/#contact">keep in touch.</a>
