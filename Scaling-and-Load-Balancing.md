@@ -11,19 +11,20 @@ To run Ant Media Server in DB Based Clustering please follow these steps.
 * Make Mongodb start at boot
 sudo systemctl enable mongod.service
 * Run the command to restart Ant Media Server in DB based cluster mode.
-sudo /usr/local/antmedia/change_server_mode.sh cluster <MONGO_SERVER_IP>
+
+`sudo /usr/local/antmedia/change_server_mode.sh cluster <MONGO_SERVER_IP>`
 
 Additionally, Do not forget to open 5000 TCP port for all nodes in order to nodes found each other
 
 Note: run the command to exit from cluster mode and restart Ant Media Server in standalone mode.
 
-sudo /usr/local/antmedia/change_server_mode.sh standalone
+`sudo /usr/local/antmedia/change_server_mode.sh standalone`
 
 # Autoscaling
 
 * As new Ant Media Server instances started in DB Based Cluster mode, they are automatically added to the cluster. You can check nodes from Management Console.
 
-http://<ANT_MEDIA_SERVER_NODE_k_IP>:5080/#/cluster
+`http://<ANT_MEDIA_SERVER_NODE_k_IP>:5080/#/cluster`
 
 # How DB Based Cluster Works?
 
@@ -47,48 +48,48 @@ The configuration below balances RTMP, HLS, HTTP/HTTPS and WebSocket(WS/WSS) con
 ## Install HAProxy
 
 You can install HAProxy to both one of the instances that run on Ant Media Server or you can make it run on different instance. For our case, we assume that HAProxy runs on a specific instance. So let's install HAProxy
-
-apt-get install software-properties-common -y
-add-apt-repository ppa:vbernat/haproxy-2.0
-apt-get update
-apt-get install haproxy=2.0.\*
-
+```
+sudo apt-get install software-properties-common -y
+sudo add-apt-repository ppa:vbernat/haproxy-2.0
+sudo apt-get update
+sudo apt-get install haproxy=2.0.\*
+```
 ## Install SSL Certificate
 
 If you need to support SSL in load balancer, install the certbot as follows. If you do not plan to support SSL, you can skip this section to Configuration HAProxy
-
+```
 sudo apt-get update
 sudo apt-get install software-properties-common
 sudo add-apt-repository ppa:certbot/certbot
 sudo apt-get update
 sudo apt-get install certbot
-
+```
 ## Prepare the Certificate
 
 Run the command below to get the certificate, please change example.com with your domain name
 
-sudo certbot certonly --standalone -d example.com -d www.example.com
+`sudo certbot certonly --standalone -d example.com -d www.example.com`
 
 Combine fullchain.pem and privkey.pem and save it to /etc/haproxy/certs folder
-
+```
 sudo mkdir -p /etc/haproxy/certs
 DOMAIN='example.com' sudo -E bash -c 'cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem /etc/letsencrypt/live/$DOMAIN/privkey.pem > /etc/haproxy/certs/$DOMAIN.pem'
 sudo chmod -R go-rwx /etc/haproxy/certs
-
+```
 Right now required pem file ready under /etc/haproxy/certs folder to use in HAProxy
 
 ## Configuring HAProxy
 
 Move the default configuration file
 
-mv /etc/haproxy/haproxy.cfg{,_backup}
+`mv /etc/haproxy/haproxy.cfg{,_backup}`
 
 Create and edit new configuration file
 
-nano /etc/haproxy/haproxy.cfg
+`nano /etc/haproxy/haproxy.cfg`
 
 ## Global and Default Parameters
-
+```
 global
     log 127.0.0.1 local0 notice
     maxconn 2000
@@ -113,7 +114,7 @@ defaults
     errorfile 502 /etc/haproxy/errors/502.http
     errorfile 503 /etc/haproxy/errors/503.http
     errorfile 504 /etc/haproxy/errors/504.http
-
+```
 The configuration above makes maximum number of connections to 2000. Please change it according to your hardware and cluster size.
 
 ## Monitoring Parameters
