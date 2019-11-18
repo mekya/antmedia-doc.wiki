@@ -332,4 +332,4 @@ Pong Response from Server
 }
 ```
 
-If you have any question, please <a href="https://antmedia.io/#contact">keep in touch.</a>
+We hope this tutorial will give an idea about WebRTC WebSocket Details. If you have a question, please let us know through contact@antmedia.io
