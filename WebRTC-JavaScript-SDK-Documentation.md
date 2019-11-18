@@ -306,4 +306,4 @@ Please take a look at the https://test.antmedia.io:5443/WebRTCAppEE/player.html 
 
  * **`screen_share_permission_denied`**: It is sent when the user does not allow screen share
 
-If you have any question, please <a href="https://antmedia.io/#contact">keep in touch.</a>
+We hope this tutorial will give an idea about WebRTC Javascript SDK. If you have a question, please let us know through contact@antmedia.io
