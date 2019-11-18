@@ -79,8 +79,40 @@ Right now required pem file ready under /etc/haproxy/certs folder to use in HAPr
 
 ## Configuring HAProxy
 
+Move the default configuration file
 
+mv /etc/haproxy/haproxy.cfg{,_backup}
 
+Create and edit new configuration file
+
+nano /etc/haproxy/haproxy.cfg
+
+## Global and Default Parameters
+
+`global`
+    `log 127.0.0.1 local0 notice`
+    `maxconn 2000`
+    `user haproxy`
+    `group haproxy`
+`defaults`
+    `log global`
+    `mode http`
+    `option forwardfor`
+    `option http-server-close`
+    `option httplog`
+    `option dontlognull`
+    `timeout connect 5000`
+    `timeout client  5000`
+    `timeout server  5000`
+    `timeout tunnel  2h  #this is for websocket connections, 2 hours inactivity timeout`
+    `timeout client-fin 5000`
+    `errorfile 400 /etc/haproxy/errors/400.http`
+    `errorfile 403 /etc/haproxy/errors/403.http`
+    `errorfile 408 /etc/haproxy/errors/408.http `
+    `errorfile 500 /etc/haproxy/errors/500.http`
+    `errorfile 502 /etc/haproxy/errors/502.http`
+    `errorfile 503 /etc/haproxy/errors/503.http`
+    `errorfile 504 /etc/haproxy/errors/504.http`
 
 
 
