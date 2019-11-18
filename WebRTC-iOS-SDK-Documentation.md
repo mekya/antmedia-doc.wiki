@@ -92,4 +92,4 @@ There are 6 methods on AntMediaClientDelegate:
 
 ## Support
 
-This SDK is still on the beta version. We appreciate it if you share any experience with us. Please do not hesitate to open an issue.
+This SDK is still on the beta version. We appreciate it if you share any experience with us. If you have any question, please <a href="https://antmedia.io/#contact">keep in touch.</a>
