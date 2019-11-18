@@ -1,8 +1,8 @@
 Ant Media Server provides a WebSocket interface in publishing and playing WebRTC streams. In this document, 
-we will show both how to publish and play WebRTC streams by using JavaScript SDK. 
+we will show both how to publish and play WebRTC streams by using JavaScript SDK. Also, you will see JavaScript Error Callbacks.
 
 ## How to Publish WebRTC stream with JavaScript SDK
-Let's see how to make it step by step
+Let's see how to make it step by step.
 
 1. Load the below scripts in head element of the html file
 ```html
@@ -143,7 +143,7 @@ webRTCAdaptor.stop()
 ```
 
 #### Sample
-Please take a look at the WebRTCAppEE/index.html file in order to see How JavaScript SDK can be used for publishing a stream
+Please take a look at the https://test.antmedia.io:5443/WebRTCAppEE/index.html file in order to see How JavaScript SDK can be used for publishing a stream
 
 ## How to Play WebRTC stream with JavaScript SDK
 
@@ -159,13 +159,13 @@ Please take a look at the WebRTCAppEE/index.html file in order to see How JavaSc
 
 2. Create remote video element somewhere in the body tag
 ```html
-<video id="remoteVideo" autoplay controls></video>
+<video id="remoteVideo" autoplay="" controls="" playsinline=""></video>
 ```
 
 
 3. Initialize the `WebRTCAdaptor` object like below in script tag
 ```javascript
-  var pc_config = null;
+	var pc_config = null;
 
 	var sdpConstraints = {
 		OfferToReceiveAudio : true,
@@ -173,36 +173,67 @@ Please take a look at the WebRTCAppEE/index.html file in order to see How JavaSc
 
 	};
 	var mediaConstraints = {
-		video : true,
-		audio : true
+		video : false,
+		audio : false
 	};
 	
+	var appName = location.pathname.substring(0, location.pathname.lastIndexOf("/")+1);
+	var path =  location.hostname + ":" + location.port + appName + "websocket";
+	var websocketURL =  "ws://" + path;
+	
+	if (location.protocol.startsWith("https")) {
+		websocketURL = "wss://" + path;
+	}
+
 	var webRTCAdaptor = new WebRTCAdaptor({
-		websocket_url : "ws://" + location.hostname + ":"+ location.port +"/WebRTCAppEE",
+		websocket_url : websocketURL,
 		mediaConstraints : mediaConstraints,
 		peerconnection_config : pc_config,
 		sdp_constraints : sdpConstraints,
 		remoteVideoId : "remoteVideo",
-		isPlayMode: true,
-		callback : function(info) {
+		isPlayMode : true,
+		debug : true,
+		callback : function(info, obj) {
 			if (info == "initialized") {
 				console.log("initialized");
-			
+				start_play_button.disabled = false;
+				stop_play_button.disabled = true;
 			} else if (info == "play_started") {
-				//play_started
+				//joined the stream
 				console.log("play started");
-			
+				start_play_button.disabled = true;
+				stop_play_button.disabled = false;
+
 			} else if (info == "play_finished") {
-				// play finishedthe stream
+				//leaved the stream
 				console.log("play finished");
-				
+				start_play_button.disabled = false;
+				stop_play_button.disabled = true;
+			} else if (info == "closed") {
+				//console.log("Connection closed");
+				if (typeof obj != "undefined") {
+					console.log("Connecton closed: "
+							+ JSON.stringify(obj));
+				}
+			}
+			else if (info == "updated_stats") {
+				//obj is the PeerStats which has fields
+				 //averageIncomingBitrate - kbits/sec
+				//currentIncomingBitrate - kbits/sec
+				//packetsLost - total number of packet lost
+				//fractionLost - fraction of packet lost
+				console.log("Average incoming kbits/sec: " + obj.averageIncomingBitrate 
+						+ " Current incoming kbits/sec: " + obj.currentIncomingBitrate
+						+ " packetLost: " + obj.packetsLost 
+						+ " fractionLost: " + obj.fractionLost);
+				 
 			}
 		},
 		callbackError : function(error) {
 			//some of the possible errors, NotFoundError, SecurityError,PermissionDeniedError
 
-			console.log("error callback: " + error);
-			alert(error);
+			console.log("error callback: " + JSON.stringify(error));
+			alert(JSON.stringify(error));
 		}
 	});
 ```  
@@ -218,8 +249,9 @@ You can choose the call this function in *success callback function* when the in
  {  
   // it is called with this parameter when it connects to                            
   // Ant Media Server and everything is ok 
-  console.log("initialized");
-  webRTCAdaptor.play("stream1");
+console.log("initialized");
+start_play_button.disabled = false;
+stop_play_button.disabled = true;
  }
 ```
 
@@ -231,13 +263,12 @@ You may want to stop play anytime by calling stop function of WebRTCAdaptor
 webRTCAdaptor.stop()
 ```
 
-_Take a look at [JavaScript Error Callbacks](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-Error-Callback-Messages) to handle callbacks gracefully_ 
-
-
 This documentation is for developers who need to callbacks and their descriptions for WebRTC operations.
 
+#### Sample
+Please take a look at the https://test.antmedia.io:5443/WebRTCAppEE/player.html file in order to see How JavaScript SDK can be used for playing a stream
 
-## JavaScript Error Callbacks 
+## WebRTC JavaScript Error Callbacks 
 
   * **`WebSocketNotSupported`**: WebSocket connection is not supported for environment or connection is not in the correct state.
 
@@ -274,7 +305,3 @@ This documentation is for developers who need to callbacks and their description
  * **`notSetLocalDescription`**: It is sent when the local description is not sent successfully.
 
  * **`screen_share_permission_denied`**: It is sent when the user does not allow screen share
-
-
-#### Sample
-Please take a look at the WebRTCAppEE/player.html file in order to see How JavaScript SDK can be used for playing a stream
