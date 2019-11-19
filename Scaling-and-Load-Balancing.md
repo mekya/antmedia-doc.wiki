@@ -201,7 +201,7 @@ and you can view status of the instance throught http://HAPROXY_LB:6080/haproxy_
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/haproxy_monitoring.png)
 
-If you have a question, please let us know through contact@antmedia.io
+If you have any questions or comments,  just send an email to contact at antmedia dot io or fill the <a href="https://antmedia.io/#contact">contact form.</a>
 
 
 
