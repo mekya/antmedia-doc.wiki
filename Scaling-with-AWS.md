@@ -2,7 +2,7 @@ In this blog post, we’re going to tell how to setup a Scalable Ant Media Serve
 
 * Implement your own ultra low latency solution.
 * Use one of the [ Platform as a Service (PaaS)](https://en.wikipedia.org/wiki/Platform_as_a_service) solutions.
-* Use a scalable software solution that you can run on your own cloud. You’ll just use your own [https://en.wikipedia.org/wiki/Infrastructure_as_a_service](Infrastructure as a Service (IaaS)) to create your streaming service.
+* Use a scalable software solution that you can run on your own cloud. You’ll just use your own [Infrastructure as a Service (IaaS)](https://en.wikipedia.org/wiki/Infrastructure_as_a_service) to create your streaming service.
 
 Actually first option is something like inventing the wheel again. It likely takes long time according to your expertise.  Second option is ok if you have good amount of budget. The third option seems best in terms of low cost and full control. It just requires some experience in cloud.
 
