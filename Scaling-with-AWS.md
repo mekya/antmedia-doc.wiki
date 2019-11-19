@@ -134,19 +134,19 @@ The form should be something like below
 
 * After launch configuration is created successfully, Click the “Create an Auto Scaling Group using this Launch Configuration”
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws15.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws16.png)
 
 * Give a name to scaling group. We give “AMS-Origin-Group”  as a name and choose “eu-central-1a” subnet. We choose only one instance to let all instances appear in the same subnet for having better connectivity.  And then click “Configure Scaling Policies”
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws16.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws17.png)
 
 * Choose your scaling policy. In our sample below, our origin group will scale up to 10 instances by providing Average CPU Utilization with %60. Then Click Next and Next.
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws17.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws18.png)
 
 * Lastly, Review screen will come and click the “Create Auto Scaling group”
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws18.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws19.png)
 
 ## Step 3: Install Scalable Edge Group
 
@@ -156,52 +156,52 @@ Installing scalable edge group almost same as scalable origin group.  Please go 
 
 * Click the “Load Balancings > Load Balancers”  on EC2 Service and Click the “Create” button under Application Load Balancer
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws19.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws20.png)
 
 * Give a name to your Load Balancer. Choose both HTTP and HTTPS by clicking “Add listener”. The port settings should be like in the image below.
 Lastly, choose eu-central-1a and eu-central-1b for availability zones. Then Click “Next: Configure Security Groups”
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws20.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws21.png)
 
 * Choose your domain certificate from the screen. Then click “Next: Configure Security Groups” . (If you don’t know how to create certificate for ACM, [please follow this guide](https://antmedia.io/ssl-from-aws-certificate-manager-for-domain-name/). )
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws21.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws22.png)
 
 * Create Security Group as shown in the image and then Click Next
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws22.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws23.png)
 
 * Specify Routing as follows. Create a new target group and forward with HTTP through 5080 port
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws23.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws24.png)
 
 * In the Register Targets group, do nothing, just proceed because we bind target later. Proceed to Review section and Click the Create button
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws24.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws25.png)
 
 * Right now. All groups should be created, we just need to bind load balancer to the origin and edge scaling groups. Firstly, Go to the “Auto Scaling Groups” and Select the AMS Origin Group and Choose Edit in Actions drop down menu. Then choose the Origin-Target-Group in Target Group as follows in the image. Click “Save” button.
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws25.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws26.png)
 
 * The setting above lets Origin Group be in “Origin-Target-Group” so that Load Balancer can forward requests to the Origin Group. Right now it’s time for Edge Group.   We assume that you already created AMS-Edge-Group in Step 3. So that right now just Create a Target from “Load Balancing > Target Groups” as follows
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws26.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws27.png)
 
 * Then Go to AMS-Edge-Group in “Auto Scaling > Auto Scaling Groups” and Click the Edit item in the Actions button and add Edge-Target-Group as Target Group as in the image below
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws27.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws28.png)
 
 * Here is the last items for Load Balancer.  Go to Load Balancer. Add new Listener for 5080 and 5443 that forward requests to Edge-Target-Group. Firstly Click “Add Listener”
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws28.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws29.png)
 
 * Add Listener for HTTP(5080) and HTTPS(5443) as follows.
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws29.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws30.png)
 
 * Click “Save” button. It returns the Load Balancer screen then Click “Add Listener” again and add HTTPS(5443) as in the image below
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws30.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/aws31.png)
 
 * Click “Save” button again.
 
