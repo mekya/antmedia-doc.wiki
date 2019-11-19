@@ -98,7 +98,7 @@ Here you will see the settings you have made in other sections. Checking all the
 
 After creating the instance, wait for installation and reach management console from the URL: http://<Server_IP_Address>:5080 .
 
-If you have any question, contact us from the website.I hope this tutorial has been useful to you.
+I hope this tutorial has been useful to you. If you have any questions or comments,  just send an email to contact at antmedia dot io or fill the <a href="https://antmedia.io/#contact">contact form.</a>
 
 
 
