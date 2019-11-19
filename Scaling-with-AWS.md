@@ -230,7 +230,7 @@ For playing please visit the https://your-domain-name:5443/WebRTCAppEE/ and clic
 
 As you figure out, we connect default https port(443) for publishing and 5443 port for playing. Because we configure load balancer to forward default port(443) to origin group and 5443 to edge group.
 
-I hope this guide will help some guys to get started in clustering. It’s good to understand the general picture. Later, we have some plans to provide easier ways to install cluster in AWS. You can also have a look at the blog post about [Global Cluster](https://antmedia.io/cluster-on-aws-from-different-geolocations/) setup. If you have any question, please let us know through contact@antmedia.io
+I hope this guide will help some guys to get started in clustering. It’s good to understand the general picture. Later, we have some plans to provide easier ways to install cluster in AWS. You can also have a look at the blog post about [Global Cluster](https://antmedia.io/cluster-on-aws-from-different-geolocations/) setup. If you have any questions or comments,  just send an email to contact at antmedia dot io or fill the <a href="https://antmedia.io/#contact">contact form.</a>
 
 
 
