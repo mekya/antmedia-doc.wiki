@@ -16,7 +16,7 @@
 * Video on Demand Streaming
 * Simulcasting to Social Media Channels
 * Clustering & Scaling
-  * Installation
+  * [Installation](https://github.com/mekya/antmedia-doc/wiki/Scaling-and-Load-Balancing)
   * Scaling with AWS
   * Scaling with Azure 
 * [WebRTC SDKs](WebRTC-SDKs)
