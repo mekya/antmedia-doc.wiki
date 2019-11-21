@@ -4,7 +4,13 @@
 
 To run Ant Media Server in DB Based Clustering please follow these steps.
 
-* Install MongoDB into a server. You can look at here.
+* Install MongoDB into a server. 
+```
+wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
+echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu `lsb_release -cs`/mongodb-org/4.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.2.list
+sudo apt-get update
+sudo apt-get install -y mongodb-org
+```
 * Set bind_ip value as 0.0.0.0 in /etc/mongod.conf file to let all connections to the MongoDB.
 * Restart Mongodb and make sure that you can connect to the MongoDB with something like `sudo systemctl restart mongod`
 
