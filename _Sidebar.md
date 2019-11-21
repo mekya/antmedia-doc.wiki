@@ -25,10 +25,10 @@
   * [iOS SDK](WebRTC-iOS-SDK-Documentation)
   * [Embedded SDK](WebRTC-Embedded-SDK-Documentation)
   * [WebSocket Details](WebRTC-WebSocket-Details-Documentation)
-* Security
-  * Stream Security
-  * SSL Setup for Ant Media Server
-  * REST API Security
+* [Security](Security-Documentation)
+  * [Stream Security](Stream-Security-Documentation)
+  * [SSL Setup for Ant Media Server](SSL-Setup-Documentation)
+  * [REST API Security](REST-API-Security-Documentation)
 * Integration with your Project
   * Ant Media Server REST API
   * Web Hooks
