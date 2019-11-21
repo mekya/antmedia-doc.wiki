@@ -4,7 +4,7 @@ Ant Media continues to provide convenience to users with new features. To create
 
 Let's have a look at the steps.
 
-### 1-Stop Ant Media Service
+### 1- Stop Ant Media Service
 
 `sudo service antmedia stop`
 
@@ -17,7 +17,7 @@ create_app.sh usage in below
 For example:
 `sudo ./create_app.sh streamHive /usr/local/antmedia`
 
-### 3-Start Ant Media Service
+### 3- Start Ant Media Service
 
 `sudo service antmedia start`
 
