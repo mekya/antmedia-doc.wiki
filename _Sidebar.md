@@ -18,7 +18,7 @@
 * Clustering & Scaling
   * [Installation](https://github.com/mekya/antmedia-doc/wiki/Scaling-and-Load-Balancing)
   * [Scaling with AWS](https://github.com/mekya/antmedia-doc/wiki/Scaling-with-AWS)
-  * Scaling with Azure 
+  * [Scaling with Azure](https://github.com/mekya/antmedia-doc/wiki/Scaling-with-Azure)
 * [WebRTC SDKs](WebRTC-SDKs)
   * [JavaScript SDK](WebRTC-JavaScript-SDK-Documentation)
   * [Android SDK](WebRTC-Android-SDK-Documentation)
