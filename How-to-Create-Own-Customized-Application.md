@@ -33,7 +33,7 @@ Customize the app according to your needs. Configure your app according to below
 * Change websocket URL with your app name. Example: 	
 `var path =  location.hostname + ":" + location.port + "/<AppName>/websocket";`
 
-**Step 4:** 
+**Step 3:** 
 
 Restart Ant Media Service
 
