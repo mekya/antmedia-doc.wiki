@@ -1,4 +1,4 @@
-Ant Media continues to provide convenience to users with new features. Create a new application so basic with create_app.sh script. There are two options for create a new application. 
+Ant Media continues to provide convenience to users with new features. Create a new application so simple with create_app.sh script. There are two options to create a new application. 
 
 Let's have a look at the options for creating a new app.
 
