@@ -44,8 +44,6 @@ Restart Ant Media Service
 
 ### Create app with create_app.sh
 
-Create a new application so simple with create_app.sh script.
-
 **Step 1:**
 
 create_app.sh usage in below.
