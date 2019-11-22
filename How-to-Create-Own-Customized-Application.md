@@ -1,4 +1,4 @@
-Ant Media continues to provide convenience to users with new features. Create a new application so basic with create_app.sh script. There are two options for Create a new application. 
+Ant Media continues to provide convenience to users with new features. Create a new application so basic with create_app.sh script. There are two options for create a new application. 
 
 Let's have a look at the options for creating a new app.
 
@@ -36,6 +36,7 @@ create_app.sh usage in below.
 `sudo ./create_app.sh applicationName AMS-Folder-Path`
 
 For example:
+
 `sudo ./create_app.sh streamHive /usr/local/antmedia`
 
 **Step 2:**
