@@ -1,6 +1,6 @@
-Ant Media continues to provide convenience to users with new features. Create a new application so simple with create_app.sh script. There are two options to create a new application. 
+Ant Media continues to provide convenience to users with new features. There are two options to create a new application. Additionally, 2 ways are also easy to create a new app.
 
-Let's have a look at the options for creating a new app.
+Let's have a look at the ways to create a new app.
 
 ## Available in Ant Media Server below version of 1.8.1
 
@@ -43,6 +43,8 @@ Restart Ant Media Service
 ## Available in Ant Media Server above version of 1.8.1
 
 ### Create app with create_app.sh
+
+Create a new application so simple with create_app.sh script.
 
 **Step 1:**
 
