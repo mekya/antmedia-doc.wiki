@@ -2,7 +2,7 @@ Ant Media continues to provide convenience to users with new features. Here is t
 
 Let's have a look at the way to create a new app.
 
-> Important Detail: This feature Available in Ant Media Server Community/Enterprise Edition 1.9.0 and above.
+> Important Note: This feature Available in Ant Media Server Community/Enterprise Edition 1.9.0 and above.
 
 **Step 1:**
 
