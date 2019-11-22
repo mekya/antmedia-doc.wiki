@@ -1,48 +1,8 @@
 Ant Media continues to provide convenience to users with new features. There are two options to create a new application. Additionally, 2 ways are also easy to create a new app.
 
-Let's have a look at the ways to create a new app.
+Let's have a look at the way to create a new app.
 
-## Available in Ant Media Server below version of 1.8.1
-
-### Recreate from Existing Apps
-
-**Step 1:** 
-
-Copy Application(LiveApp or etc.) folder located under /webapps folder and paste with your application name.
-
-**Step 2:** 
-
-Customize the app according to your needs. Configure your app according to below Configuration.
-
-**Change the app names in the webapps/<AppName>/WEB-INF/web.xml (if you build, find it in /src/main/webapp)**
-
-* `<display-name><AppName></display-name>`
-* `<context-param>
-	<param-name>webAppRootKey</param-name>
-	<param-value>/<AppName></param-value>
-   </context-param>`
-
-**Change the app names in the webapps/<AppName>/WEB-INF/red5-web.properties (if you build, find it in /src/main/webapp)**
-
-* `webapp.contextPath=/<AppName>`
-* `db.app.name=<AppName>`
-* `db.name=<AppName>`
-
-**Edit related HTML files: index.html, play.html (for WebRTCApps)**
-
-* Change websocket URL with your app name. Example: 	
-`var path =  location.hostname + ":" + location.port + "/<AppName>/websocket";`
-
-**Step 3:** 
-
-Restart Ant Media Service
-
-`sudo service antmedia restart`
-
-
-## Available in Ant Media Server above version of 1.8.1
-
-### Create app with create_app.sh
+> Important Detail: This feature Available in Ant Media Server Community/Enterprise Edition 1.9.0 and above.
 
 **Step 1:**
 
