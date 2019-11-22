@@ -6,6 +6,12 @@ Let's have a look at the way to create a new app.
 
 **Step 1:**
 
+Go to Ant Media Folder.
+
+`cd /usr/local/antmedia`
+
+**Step 2:**
+
 create_app.sh usage in below.
 
 `sudo ./create_app.sh applicationName AMS-Folder-Path`
@@ -14,7 +20,7 @@ For example:
 
 `sudo ./create_app.sh streamHive /usr/local/antmedia`
 
-**Step 2:**
+**Step 3:**
 
 Restart Ant Media Service
 
