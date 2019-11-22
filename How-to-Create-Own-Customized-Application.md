@@ -12,11 +12,26 @@ Copy Application(LiveApp or etc.) folder located under /webapps folder and paste
 
 **Step 2:** 
 
-Customize the app according to your needs.
+Customize the app according to your needs. Configure your app according to below Configuration.
 
-**Step 3:** 
+**Change the app names in the webapps/<AppName>/WEB-INF/web.xml (if you build, find it in /src/main/webapp)**
 
-Configure your app according to described in the Configuration section of this document.
+* `<display-name><AppName></display-name>`
+* `<context-param>
+	<param-name>webAppRootKey</param-name>
+	<param-value>/<AppName></param-value>
+   </context-param>`
+
+**Change the app names in the webapps/<AppName>/WEB-INF/red5-web.properties (if you build, find it in /src/main/webapp)**
+
+* `webapp.contextPath=/<AppName>`
+* `db.app.name=<AppName>`
+* `db.name=<AppName>`
+
+**Edit related HTML files: index.html, play.html (for WebRTCApps)**
+
+* Change websocket URL with your app name. Example: 	
+`var path =  location.hostname + ":" + location.port + "/<AppName>/websocket";`
 
 **Step 4:** 
 
