@@ -1,4 +1,4 @@
-Ant Media continues to provide convenience to users with new features. There are two options to create a new application. Additionally, 2 ways are also easy to create a new app.
+Ant Media continues to provide convenience to users with new features. Here is the basic way to create a new application. 
 
 Let's have a look at the way to create a new app.
 
@@ -20,7 +20,7 @@ Restart Ant Media Service
 
 `sudo service antmedia restart`
 
-## Conclusion
+**Conclusion**
 
 If everything is OK, you will see your new application in Dashboard like the below image.
 
