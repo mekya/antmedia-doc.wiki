@@ -1,25 +1,50 @@
-Ant Media continues to provide convenience to users with new features. To create a new application so basic with create_app.sh script. 
+Ant Media continues to provide convenience to users with new features. Create a new application so basic with create_app.sh script. There are two options for Create a new application. 
 
-> **Important Detail: This feature Available in Ant Media Server Community/Enterprise Edition 1.9.0 and above.**
+Let's have a look at the options for creating a new app.
 
-Let's have a look at the steps.
+## Below in Ant Media Server 1.8.1 version
 
-### 1- Stop Ant Media Service
+### Recreate from Existing Apps
 
-`sudo service antmedia stop`
+**Step 1:** 
 
-### 2- Run create_app.sh in AMS Folder
+Copy Application(LiveApp or etc.) folder located under /webapps folder and paste with your application name.
 
-create_app.sh usage in below
+**Step 2:** 
+
+Customize the app according to your needs.
+
+**Step 3:** 
+
+Configure your app according to described in the Configuration section of this document.
+
+**Step 4:** 
+
+Restart Ant Media Service
+
+`sudo service antmedia restart`
+
+
+## Above in Ant Media Server 1.8.1 version
+
+### Create app with create_app.sh
+
+**Step 1:**
+
+create_app.sh usage in below.
 
 `sudo ./create_app.sh applicationName AMS-Folder-Path`
 
 For example:
 `sudo ./create_app.sh streamHive /usr/local/antmedia`
 
-### 3- Start Ant Media Service
+**Step 2:**
 
-`sudo service antmedia start`
+Restart Ant Media Service
+
+`sudo service antmedia restart`
+
+## Conclusion
 
 If everything is OK, you will see your new application in Dashboard like the below image.
 
