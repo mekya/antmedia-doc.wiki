@@ -6,7 +6,7 @@ Let's have a look at the way to create a new app.
 
 **Step 1:**
 
-Go to Ant Media Folder.
+Go to the folder where Ant-Media-Server is installed. Default directory is /usr/local/antmedia
 
 `cd /usr/local/antmedia`
 
