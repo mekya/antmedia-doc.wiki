@@ -2,7 +2,7 @@ Ant Media continues to provide convenience to users with new features. Create a 
 
 Let's have a look at the options for creating a new app.
 
-## Below in Ant Media Server 1.8.1 version
+## Available in Ant Media Server below 1.8.1 version
 
 ### Recreate from Existing Apps
 
@@ -40,7 +40,7 @@ Restart Ant Media Service
 `sudo service antmedia restart`
 
 
-## Above in Ant Media Server 1.8.1 version
+## Available in Ant Media Server above 1.8.1 version
 
 ### Create app with create_app.sh
 
