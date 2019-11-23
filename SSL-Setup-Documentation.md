@@ -1,6 +1,6 @@
 
 HTTPS and WSS(WebSocket Secure) is mandatory for Google Chrome to run WebRTC and WebSocket applications.
-In addition, developers want to serve their content with secure connection as well. The script in this document
+In addition, developers want to serve their content with a secure connection as well. The script in this document
 install Let's Encrypt SSL certificate
 
 
@@ -17,7 +17,7 @@ _If there is a service that uses 80 port, you need to disable it. If your system
 sudo service apache2 stop
 ```
 
-There should be a `enable_ssl.sh` file in the installation directory. 
+There should be an `enable_ssl.sh` file in the installation directory. 
 Call the enable_ssl.sh with your domain name
 
 ```
