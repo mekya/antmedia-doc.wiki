@@ -1,4 +1,4 @@
-This guide explains how to control Stream Security on Ant Media Server. Briefly, our stream security procedures are; Accept Undefined Streams, Token Control in Streaming Sources, CORS Filter in Streaming Sources, Hash-Based Token in Streaming Sources, Publisher IP Filter. 
+This guide explains how to control Stream Security on Ant Media Server. Briefly, our stream security procedures are; Accept Undefined Streams, One Time Token Control in Streaming Sources, CORS Filter in Streaming Sources, Hash-Based Token in Streaming Sources, Publisher IP Filter. 
 
 ## 1- Accept Undefined Streams
 
