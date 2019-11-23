@@ -2,9 +2,9 @@ This guide explains how to Control REST API Security on Ant Media Server. We hav
 
 ### IP Filter in REST API
 
-IP Filter feature usage is in Dashboard / Application(LiveApp or etc.) / Use IP Filtering for RESTful API section.
-
 > Important Note: IP Filter feature is available for later versions of the 1.6.2+ version.
+
+IP Filter feature usage is in Dashboard / Application(LiveApp or etc.) / Use IP Filtering for RESTful API section.
 
 ![REST API Filter](https://antmedia.io/wp-content/uploads/2019/03/RESTFUL-API-in-settings.png)
 
