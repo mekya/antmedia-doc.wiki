@@ -1,6 +1,6 @@
 This guide explains how to Control REST API Security on Ant Media Server. We have prepared a REST IP Filter for REST API security.
 
-### IP Filter in REST API
+## IP Filter in REST API
 
 > Important Note: IP Filter feature is available for later versions of the 1.6.2+ version.
 
