@@ -79,21 +79,21 @@ curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.li
   sudo tee /etc/apt/sources.list.d/nvidia-docker.list
 sudo apt-get update
 ```
-# Install nvidia-docker2 and reload the Docker daemon configuration
-Ubuntu 16.04 and Ubuntu 18.04
+## Install nvidia-docker2 and reload the Docker daemon configuration
+* Ubuntu 16.04 and Ubuntu 18.04
 ```
 sudo apt-get install -y nvidia-docker2
 sudo pkill -SIGHUP dockerd
 ```
 Start a docker container with following command
-Ubuntu 16.04
+* Ubuntu 16.04
 ```
 sudo docker run --runtime=nvidia \
  --privileged --network host --name cuda-docker2 \
  -e NVIDIA_VISIBLE_DEVICES=all -e NVIDIA_DRIVER_CAPABILITIES=compute,utility,video \
  -it nvidia/cuda:10.0-runtime-ubuntu16.04
 ```
-Ubuntu 18.04
+* Ubuntu 18.04
 ```
 sudo docker run --runtime=nvidia \
  --privileged --network host --name cuda-docker2 \
