@@ -32,6 +32,8 @@ Import CUDA Public GPG Key
 
 `sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub`
 
+### Ubuntu 16.04 and Ubuntu 18.04
+
 Update repository cache
 
 `sudo apt-get update`
