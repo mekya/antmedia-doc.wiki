@@ -37,7 +37,7 @@
   * User-defined Scripts
 * Advanced
   * GPU 
-    * Driver Installation
+    * [Driver Installation](GPU-Driver-Installation)
     * Docker GPU Installation
   * Server Configuration
   * App Configuration
