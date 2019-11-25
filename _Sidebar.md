@@ -36,7 +36,7 @@
   * Azure Blob
   * User-defined Scripts
 * Advanced
-  * GPU 
+  * [GPU](GPU) 
     * [Driver Installation](GPU-Driver-Installation)
     * [Docker GPU Installation](Docker-GPU-Installation)
   * Server Configuration
