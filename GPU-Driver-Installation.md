@@ -61,7 +61,7 @@ On host(Ubuntu 16.04)
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
 curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | \
   sudo tee /etc/apt/sources.list.d/nvidia-docker.list
-sudo apt-get update
+sudo apt-get update```
 
 # Install nvidia-docker2 and reload the Docker daemon configuration
 ```sudo apt-get install -y nvidia-docker2
@@ -79,20 +79,6 @@ In this docker container, you can install Ant-Media-Server Enterprise edition. I
 If you need more information for installing on other systems, please check [NVIDIA](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) docs and [CUDA downloads](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1604&target_type=debnetwork) pages
 
 If you have any questions or comments,  just send an email to contact at antmedia dot io or fill the <a href="https://antmedia.io/#contact">contact form.</a>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
