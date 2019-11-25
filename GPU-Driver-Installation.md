@@ -10,7 +10,7 @@ Answer is Performance. Performance increases 5x over x264(CPU) encoder. Btw, x26
 
 After you are sure that your GPU contains hardware-based encoder, the only thing is installing CUDA toolkit to your system.
 
-# Installation on Ubuntu 16.04 x86_64 and 18.04 x86_64
+# Installation on Ubuntu 16.04 and Ubuntu 18.04
 
 ### Ubuntu 16.04
 
