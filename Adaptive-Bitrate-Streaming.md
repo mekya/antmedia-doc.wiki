@@ -22,6 +22,10 @@ Lowering the resolutions of videos for recorded streams is not a big deal. Howev
 
 Lastly, we know that this feature makes some enterprises interested because this kind of service generally costs much and Ant Media Server provides cost-effective solutions for enterprises
 
+# How it works?
+
+AMS continuously measure the bitratevalue between AMS and player. According to the measured bitrate value, AMS publish the stream to the player with the most suitable setting that is added from the Management Panel.
+
 # How to use Adaptive Bit-rate?
 
 ## Web Panel
@@ -34,9 +38,8 @@ The configuration above will create videos at 1080p, 720p and 360p resolutions i
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/iosmediacaptureresolutions.png)
 
 ## Configuration file
-* `{INSTALL_DIR}/webapps/{APP_NAME}/WEB-INF/red5-web.properties`
-`settings.encoderSettingsString=360,800000,64000,240,500000,32000`
-         Resolution height,Video bitrate per second, Audio bitrate per second
+* `vim {INSTALL_DIR}/webapps/{APP_NAME}/WEB-INF/red5-web.properties`
+`settings.encoderSettingsString=360,800000,64000,240,500000,32000` Resolution height,Video bitrate per second, Audio bitrate per second
 
 ############################################################################################################
 
