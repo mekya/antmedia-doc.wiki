@@ -1,7 +1,5 @@
 
-
-# Introduction
-
+# Ant Media Server
 Ant Media Server is a software that can stream live and VoD streams. It supports scalable, adaptive streaming on the fly and records live videos in several formats like HLS, MP4, etc. The most competitive feature of Ant Media Server is having Ultra Low Latency Streaming with 0.5 seconds latency for one-to-many broadcasting.
 
 
@@ -46,11 +44,13 @@ Enterprise Edition can be purchased [on antmedia.io](https://antmedia.io)
 
 ## Licenses
 
-Ant Media Server has basically two types of licenses. First one is free for Ant Media Server Community Edition.  Second one is the paid license for Ant Media Server Enterprise Edition. Paid license is per instance. Paid license options are hourly, monthly, annually and perpetual. You can get licenses from antmedia.io and you can use hourly license from Marketplaces such as AWS Marketplace, Azure Marketplace, etc. 
+Ant Media Server has basically two types of licenses. 
+1. Ant Media Server Community Edition is free to use.  
+2. Ant Media Server Enterprise Edition has a paid license per instance. Paid license options are hourly, monthly, annually and perpetual. You can get licenses from [antmedia.io](https://antmedia.io) and you can use hourly license from Marketplaces such as [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=Ant+Media+Server&page=1&ref_=nav_search_box), [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=Ant%20Media%20Server&page=1), etc. 
 
-If you need to install cluster, please contact with Sales. Because you can catch some discount advantages according to the scale of your cluster. 
+If you need to have cluster, please contact with Sales. Because you can catch some discount advantages according to the scale of your cluster. 
 
-Ant Media also provides free Enterprise Licenses for the students, academics, communities and early stage startup companies. To get advantage of this opportunity, just send an email (from your institution, company or community e-mail address) by indicating use of Ant Media Server. You can get one-year license free of charge.
+Ant Media provides *free Enterprise Licenses** for the *students, academics, communities and early stage startup companies*. To get advantage of this opportunity, just send an email (from your institution, company or community e-mail address) to contact@antmedia.io
 
 ## Architectural Overview
 
@@ -70,8 +70,6 @@ Meanwhile, users can use any deep models to execute for the live streams on the 
 
 ## Community
 There is a user community available in google group. You can join the google group, ask or answer questions:
-  
 https://groups.google.com/forum/#!forum/ant-media-server
-
 You can also ask your questions at StackOverflow with the `ant-media-server` tag.
 
