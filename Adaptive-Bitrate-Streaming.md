@@ -20,9 +20,25 @@ Lowering the resolutions of videos for recorded streams is not a big deal. Howev
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/HLSsegmentedvideodelivery.png)
 
-
-
 Lastly, we know that this feature makes some enterprises interested because this kind of service generally costs much and Ant Media Server provides cost-effective solutions for enterprises
+
+# How to use Adaptive Bit-rate?
+
+## Web Panel
+* `App > Settings > Adaptive Bitrate`
+
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/abssettings_2.png)
+
+The configuration above will create videos at 1080p, 720p and 360p resolutions if the video’s resolution is higher than 1080p. If there will be a live stream with a 480p resolution, then 480p and 360p versions of this video will be created on the fly.
+
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/iosmediacaptureresolutions.png)
+
+## Configuration file
+* `{INSTALL_DIR}/webapps/{APP_NAME}/WEB-INF/red5-web.properties`
+`settings.encoderSettingsString=360,800000,64000,240,500000,32000`
+         Resolution height,Video bitrate per second, Audio bitrate per second
+
+############################################################################################################
 
 - What is Adaptive Bitrate Streaming?
 Terminology: Multibitrate, Adaptive bitrate, dynamic streaming
