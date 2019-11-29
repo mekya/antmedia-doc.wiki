@@ -2,8 +2,7 @@
 # Ant Media Server
 Ant Media Server is a software that can stream live and VoD streams. It supports scalable, ultra low latency (0.5 seconds) adaptive streaming and records live videos in several formats like HLS, MP4, etc.
 
-
-To give an overview of the Ant Media, features can be summarized as follows:
+Here are the fundamental features of Ant Media Server:
 
 * Ultra Low Latency Adaptive One to Many WebRTC Live Streaming in Enterprise Edition
 * Adaptive Bitrate for Live Streams (WebRTC, MP4, HLS) in Enterprise Edition
@@ -46,10 +45,14 @@ Enterprise Edition can be purchased [on antmedia.io](https://antmedia.io)
 
 Ant Media Server has basically two types of licenses. 
 1. Ant Media Server Community Edition is free to use.  
-2. Ant Media Server Enterprise Edition has a paid license per instance. Paid license options are hourly, monthly, annually and perpetual. You can get licenses from [antmedia.io](https://antmedia.io) and you can use hourly license from Marketplaces such as [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=Ant+Media+Server&page=1&ref_=nav_search_box), [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=Ant%20Media%20Server&page=1), etc. 
+2. Ant Media Server Enterprise Edition has a paid license per instance. Paid license options are hourly, monthly, annually and perpetual. You can get licenses from [antmedia.io](https://antmedia.io) or you can use hourly licenses from Marketplaces in [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=Ant+Media+Server&page=1&ref_=nav_search_box), [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=Ant%20Media%20Server&page=1). 
 
-If you need to have cluster, please contact with Sales. Because you can catch some discount advantages according to the scale of your cluster. 
+#### Enterprise Cluster License
+Enterprise Cluster License is almost same as the Enterprise License. Enterprise Cluster License supports many instances run simultaneously with the same license key. On the other hand, Enterprise License key only supports one instance at a time. 
 
+If you're planning to have a large deployment for your Enterprise Cluster, please contact with Sales in order to  have some discounts. 
+
+#### Free Enterprise License for Education, Tech Communities and Startups
 Ant Media provides *free Enterprise Licenses** for the *students, academics, communities and early stage startup companies*. To get advantage of this opportunity, just send an email (from your institution, company or community e-mail address) to contact@antmedia.io
 
 ## Architectural Overview
