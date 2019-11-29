@@ -2,7 +2,7 @@
 
 # Introduction
 
-Welcome to the Ant Media Server guidelines. Ant Media Server is a software that can stream live and VoD streams. It supports scalable, adaptive streaming on the fly and records live videos in several formats like HLS, MP4, etc. The most competitive feature of Ant Media Server is having Ultra Low Latency Streaming with 0.5 seconds latency for one-to-many broadcasting.
+Ant Media Server is a software that can stream live and VoD streams. It supports scalable, adaptive streaming on the fly and records live videos in several formats like HLS, MP4, etc. The most competitive feature of Ant Media Server is having Ultra Low Latency Streaming with 0.5 seconds latency for one-to-many broadcasting.
 
 
 To give an overview of the Ant Media, features can be summarized as follows:
@@ -18,10 +18,11 @@ To give an overview of the Ant Media, features can be summarized as follows:
 * One-Time Token Control in Enterprise Edition
 * Object Detection in Enterprise Edition
 
-Ant Media Server has two versions. One of them is the Community Edition(Free) and the other one is Enterprise Edition. Community Edition is available to [download on Github](https://github.com/ant-media/Ant-Media-Server)
+## Community Edition & Enterprise Edition
+Ant Media Server has two versions. One of them is the Community Edition(Free) and the other one is Enterprise Edition. Community Edition is available to [download on Github.](https://github.com/ant-media/Ant-Media-Server)
 Enterprise Edition can be purchased [on antmedia.io](https://antmedia.io) 
 
-[Compare Community Edition and Enterprise Edition](community-vs-enterprise)
+[Compare Community and Enterprise Edition](community-vs-enterprise)
 
 ## Installation
 
