@@ -22,7 +22,7 @@ To give an overview of the Ant Media, features can be summarized as follows:
 Ant Media Server has two versions. One of them is the Community Edition(Free) and the other one is Enterprise Edition. Community Edition is available to [download on Github.](https://github.com/ant-media/Ant-Media-Server)
 Enterprise Edition can be purchased [on antmedia.io](https://antmedia.io) 
 
-[Compare Community and Enterprise Edition](community-vs-enterprise)
+[Compare Community and Enterprise Edition](Community-Edition-vs-Enterprise-Edition)
 
 ## Installation
 
