@@ -49,4 +49,5 @@
 * Streaming Protocols
 
 ## FAQ
-Pixelating issue?
+* Pixelating issue?
+* [Compare Community & Enterprise](Community-Edition-vs-Enterprise-Edition) 
