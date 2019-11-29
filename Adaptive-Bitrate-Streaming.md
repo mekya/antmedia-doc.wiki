@@ -1,3 +1,29 @@
+# What is Adaptive Bit-rate Streaming?
+
+Adaptive bit-rate streaming allows you to deliver the perfect quality to your viewers.  This ensures that most any viewer will be able to load the stream regardless of their internet connection speed or device.
+
+The video player analyzes the viewer's device and connection and automatically chooses the appropriate quality with no intervention from the viewer required.
+
+# Why to Use Adaptive Bit-rate?
+
+More people are getting connected to the internet and more videos are being watched on each day. In other words, each of us watching more videos on each day and according to Cisco, video watching times will become fourfold by 2020.
+
+But there may be an issue about watching video on internet because internet connection speeds usually does not let watching videos in high quality so that player needs buffering and this make you to wait while watching video.
+
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/buffering.jpg)
+
+In order to give better user experience,  service providers create lower resolutions of the videos to make people watch videos seamlessly even if their network condition is not good enough to watch HD videos. This is called adaptive streaming or adaptive bitrate streaming or dynamic adaptive streaming. So that you do not wait player to buffer.
+
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/AP658325161480_131.jpg)
+
+Lowering the resolutions of videos for recorded streams is not a big deal. However, doing the same job for live streams on the fly is not as easy as recorded streams. Nevertheless, Ant Media Server supports adaptive bitrate streaming in Enterprise Edition and live streams can be played with HLS(Http Live Streaming).
+
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/HLSsegmentedvideodelivery.png)
+
+
+
+Lastly, we know that this feature makes some enterprises interested because this kind of service generally costs much and Ant Media Server provides cost-effective solutions for enterprises
+
 - What is Adaptive Bitrate Streaming?
 Terminology: Multibitrate, Adaptive bitrate, dynamic streaming
 
