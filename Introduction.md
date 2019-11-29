@@ -52,13 +52,15 @@ chmod 755 install_ant-media-server.sh
 
 ##### 4. Run the Installation Script
 
-  ###### Update over Older Version 
+  _Update over Older Version_
+ 
   You need to add "true" to the end of the command line if you want to keep your settings from previous installation.
   ```
   sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] true
   ```
 
-  ###### Fresh Installation
+  _Fresh Installation_
+
   For a clean new installation:
   ```
   sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] 
@@ -84,7 +86,7 @@ Open your browser and type `http://SERVER_IP_ADDRESS:5080` to go to the web pane
 
 ### Docker Installation
 
-* First of all we create a text file with name of Dockerfile as follows:
+##### 1. Create a text file with name of `Dockerfile` as follows:
 
 ```
 FROM ubuntu:16.04
@@ -110,18 +112,18 @@ ENTRYPOINT service antmedia restart && bash
 ```
 
 
-* Download or save Ant Media Server ZIP file in the same directory with Dockerfile. Then run the docker build command from command line
+2. Download or save Ant Media Server ZIP file in the same directory with `Dockerfile`. Then run the docker build command from command line
 ```
 docker build --network=host -t <image_tag> --build-arg AntMediaServer=<Replace_With_Ant_Media_Server_Zip_File> .
 ```
 
-* Now we have a docker container with Ant Media Server. Lets run it.
+3. Now we have a docker container with Ant Media Server. Run it.
 ```
 docker run --privileged=true -it <container_name>
 ```
 
 ### Cluster Installation
-Cluster installation is a advance topic. Please visit this link to learn Cluster Installation.
+Cluster installation is a advance topic. Please visit [Clustering & Scaling](Clustering-&-Scaling).
 
 ## Server Ports
 In order to server run properly you need to open some network ports. Here are the ports server uses.
@@ -164,11 +166,11 @@ sudo sh -c "iptables-save > /etc/iptables/rules.v4"
 
 ## Licenses
 
-Ant Media Server has basically two types of licenses. First one is the free for Ant Media Server Community Edition.  Second one is the paid license for Ant Media Server Enterprise Edition. Paid license is per instance. Paid license options are hourly, monthly, annually and perpetual. You can get monthly, annually and perpetual license from antmedia.io and you can use hourly license from Marketplaces such as AWS Marketplace, Azure Marketplace, etc. 
+Ant Media Server has basically two types of licenses. First one is free for Ant Media Server Community Edition.  Second one is the paid license for Ant Media Server Enterprise Edition. Paid license is per instance. Paid license options are hourly, monthly, annually and perpetual. You can get licenses from antmedia.io and you can use hourly license from Marketplaces such as AWS Marketplace, Azure Marketplace, etc. 
 
 If you need to install cluster, please contact with Sales. Because you can catch some discount advantages according to the scale of your cluster. 
 
-Ant Media also provides free Enterprise Licenses for the students, academics, communities and early stage startup companies. To get advantage of this opportunity, just send an email (if possible from your institution, company or community e-mail address) by indicating use of Ant Media Server. You can use your one-year license free of charge after your belonging has been approved.
+Ant Media also provides free Enterprise Licenses for the students, academics, communities and early stage startup companies. To get advantage of this opportunity, just send an email (from your institution, company or community e-mail address) by indicating use of Ant Media Server. You can get one-year license free of charge.
 
 ## Architectural Overview
 
@@ -176,7 +178,7 @@ Ant Media also provides free Enterprise Licenses for the students, academics, co
 
 ## Supported Environments
 Ant Media Server runs on Linux(Ubuntu) and MacOS operating systems and it supports only x64 architecture. 
-Ubuntu 16.04 is officially supported and auxiliary scripts are provided for Ubuntu 16.04. In addition, It's known that Ant Media Server is used on Centos, SUSE from the community.
+Ubuntu 16.04 is officially supported and auxiliary scripts are provided for Ubuntu 16.04. In addition, It's known that Ant Media Server is used on Centos, SUSE, Debian distributions as well.
 
 ## Extensions
 ### Object Recognition with TensorFlow
