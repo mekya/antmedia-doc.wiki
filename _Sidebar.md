@@ -51,4 +51,3 @@
 
 ## FAQ
 * Pixelating issue?
-* [Compare Community & Enterprise](Community-Edition-vs-Enterprise-Edition) 
