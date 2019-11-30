@@ -1,5 +1,25 @@
 The Ant Media Server configurations can be made directly from the files as well as through the management console. Configurations int the file are more detailed.
 
+
+| Setting                 	| Description                                                     	|
+|-------------------------	|-----------------------------------------------------------------	|
+| policy.host             	| This is policy host Ex. 56.17.244.124                           	|
+| policy.port             	| This is policy port. If you use this, port should open. Ex. 843 	|
+| server.name             	|                                                                 	|
+| server.licence_key      	|                                                                 	|
+| server.market_build     	|                                                                 	|
+| server.heartbeatEnabled 	|                                                                 	|
+| server.kafka_brokers    	|                                                                 	|
+| server.cpu_limit        	|                                                                 	|
+|                         	|                                                                 	|
+|                         	|                                                                 	|
+|                         	|                                                                 	|
+|                         	|                                                                 	|
+|                         	|                                                                 	|
+|                         	|                                                                 	|
+
+
+
 ### Settings File Under Applications
 
 These settings are set for each applications and stored in the file <AMS_DIR>/webapps/<AppName>/WEB_INF/red5-web.properties.
