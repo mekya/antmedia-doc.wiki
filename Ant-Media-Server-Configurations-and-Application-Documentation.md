@@ -1,6 +1,5 @@
 The Ant Media Server configurations can be made directly from the files as well as through the management console. Configurations int the file are more detailed.
 
-
 | Setting                 	| Description                                                     	|
 |-------------------------	|-----------------------------------------------------------------	|
 | policy.host             	| This is policy host Ex. 56.17.244.124                           	|
@@ -17,8 +16,6 @@ The Ant Media Server configurations can be made directly from the files as well 
 |                         	|                                                                 	|
 |                         	|                                                                 	|
 |                         	|                                                                 	|
-
-
 
 ### Settings File Under Applications
 
