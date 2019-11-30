@@ -8,7 +8,7 @@
   * [Re-streaming](Re-streaming)
     * [RTMP/HLS/RTSP](External-Re-Streaming)
     * [IP Camera](IP-Camera)
-* Playing Live Streams
+* [Playing Live Streams](Playing-Live-Streams)
   * [WebRTC Playing](WebRTC-Playing)
   * HLS Playing
 * [Conference Call](How-to-Create-Own-WebRTC-Conference-Room)
