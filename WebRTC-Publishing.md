@@ -1,6 +1,4 @@
-# WebRTC Publish with Web Browser
-
-WebRTC Publish is available both Community Edition(CE) and Enterprise Edition(EE). 
+WebRTC Publishing is available both Community Edition(CE) and Enterprise Edition(EE). 
 In order to publish with WebRTC in remote server, you need to install SSL to your server. 
 
 [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
