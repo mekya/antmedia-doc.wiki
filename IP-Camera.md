@@ -1,28 +1,28 @@
-Ant Media Server can pull IP Camera streams easily and it can be configured on the management panel. In other words, you don’t need to write any commands or use the terminal to add IP Cameras.
+Ant Media Server can pull RTSP streams from IP Cameras easily and it can be configured on the management panel. In other words, you don’t need to write any commands or use the terminal to add IP Cameras.
 
-The main critical point is that the IP Cameras should support the ONVIF standard. In fact, the majority of manufacturers already support this standard because ONVIF makes it easy to manage IP Cameras. All CRUD(Create-Read-Update-Delete) and PTZ(Pan-Tilt-Zoom) operations are based on well-defined SOAP messages.
+The main point is that the Ant Media Server is compatible with IP Cameras that supports ONVIF standard. In fact, almost all IP Cameras in the market supports ONVIF because it creates a common way manage IP Cameras from different manufacturers.
 
 ![Onvif](https://raw.githubusercontent.com/mekya/antmedia-doc/master/onvif.jpeg)
 
 Let’s have a look at how to pull stream from IP Camera.
 
-# Add IP Camera
+## 1. Add IP Camera
 
-Select `LiveApp` from applications on the left side menu, then click `New Live Stream` and select “IP Camera”. Fill camera name, camera username, and camera password. You should define the ONVIF URL of IP Camera. Generally, it is http://IP-ADDRESS-OF-IPCAMERA:8080.  Another promising feature comes :) You can use “auto-discovery” feature! If cameras and servers are in the same subnet, Ant Media Server automatically discovers them. The screenshot of the auto-discovery result is shown below.
+Select `LiveApp` from applications on the left side menu, then click `New Live Stream` and select “IP Camera”. Fill camera name, camera username, and camera password. You should add the ONVIF URL of the IP Camera. Generally, it is `http://IP-ADDRESS-OF-IPCAMERA:8080`. 
+You can also use `Auto-Discovery` feature! If IP cameras and Ant Media Server are in the same network, Ant Media Server can automatically discovers them. The screenshot of the Auto-Discovery result is shown below.
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/addipcamera.png)
 
-# TODO: Add auto-discovery screenshot
+# TODO: Add auto-discovery screenshot?
 
-If the IP cameras are reachable and configured correctly, Ant Media Server adds their streams as live streams and starts to pull streams from them. You can see its status on the management panel.
+If the IP cameras are reachable and configured correctly, Ant Media Server starts the pull live streams from them. You can see its status on the management panel.
 
-To watch the stream, just click the Play button on Actions.
+Watch the IP Camera, just click the Play button on Actions.
 
+# TODO: Change the screenshot with a more realistic IP Camera Stream
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/watchipcameras.png)
 
-Also, you can switch to Grid view if you have more than one camera and want to see them simultaneously.
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/grid.png)
 
 # Record IP Camera Streams
 
