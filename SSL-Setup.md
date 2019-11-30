@@ -24,10 +24,8 @@ Call the enable_ssl.sh with your domain name
 sudo ./enable_ssl.sh -d example.com
 ```
 
-#### v1.5+, `enable_ssl.sh` script supports external fullchain.pem and privkey.pem files. It's usage has been changed to
+`enable_ssl.sh` script supports external fullchain.pem and privkey.pem files as in the following format
 ```
-Usage:
-sudo ./enable_ssl.sh -d {DOMAIN_NAME}
 sudo ./enable_ssl.sh -f {FULL_CHAIN_FILE} -p {PRIVATE_KEY_FILE} -d {DOMAIN_NAME} 
 ```	
 	
