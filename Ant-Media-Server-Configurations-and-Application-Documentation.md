@@ -2,7 +2,7 @@ The Ant Media Server configurations can be made directly from the files as well 
 
 | Setting                                                                                      	| Description                                                     	|
 |----------------------------------------------------------------------------------------------	|-----------------------------------------------------------------	|
-| policy.host                                                                                  	| This is policy host Ex. 56.17.244.124                           	|
+| policy.host                                                                                  	| This is policy host <br> Ex. 56.17.244.124                           	|
 | policy.port                                                                                  	| This is policy port. If you use this, port should open. Ex. 843 	|
 | server.name                                                                                  	|                                                                 	|
 | server.licence_key                                                                           	|                                                                 	|
