@@ -30,7 +30,7 @@
   * [iOS SDK](WebRTC-iOS-SDK-Documentation)
   * [Embedded SDK](WebRTC-Embedded-SDK-Documentation)
   * [WebSocket Details](WebRTC-WebSocket-Details-Documentation)
-* [RTMP SDKs]
+* RTMP SDKs
   * Android SDK
   * iOS SDK
 * [Security](Security-Documentation)
