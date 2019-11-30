@@ -6,8 +6,8 @@
   * [WebRTC Publishing](WebRTC-Publishing)
   * [RTMP Publishing](RTMP-Publishing)
   * [Re-streaming](Re-streaming)
-    * [RTMP/HLS/RTSP Re-streaming](External-Re-Streaming)
-    * [IP Camera Re-streaming](IP-Camera)
+    * [RTMP/HLS/RTSP](External-Re-Streaming)
+    * [IP Camera](IP-Camera)
 * Playing Live Streams
   * WebRTC Playing
   * HLS Playing
