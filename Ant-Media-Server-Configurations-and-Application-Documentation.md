@@ -1,22 +1,151 @@
 The Ant Media Server configurations can be made directly from the files as well as through the management console. Configurations int the file are more detailed.
 
-| Setting                 	| Description                                                     	|
-|-------------------------	|-----------------------------------------------------------------	|
-| policy.host             	| This is policy host Ex. 56.17.244.124                           	|
-| policy.port             	| This is policy port. If you use this, port should open. Ex. 843 	|
-| server.name             	|                                                                 	|
-| server.licence_key      	|                                                                 	|
-| server.market_build     	|                                                                 	|
-| server.heartbeatEnabled 	|                                                                 	|
-| server.kafka_brokers    	|                                                                 	|
-| server.cpu_limit        	|                                                                 	|
-|                         	|                                                                 	|
-|                         	|                                                                 	|
-|                         	|                                                                 	|
-|                         	|                                                                 	|
-|                         	|                                                                 	|
-|                         	|                                                                 	|
-
+| Setting                                                                                      	| Description                                                     	|
+|----------------------------------------------------------------------------------------------	|-----------------------------------------------------------------	|
+| policy.host                                                                                  	| This is policy host Ex. 56.17.244.124                           	|
+| policy.port                                                                                  	| This is policy port. If you use this, port should open. Ex. 843 	|
+| server.name                                                                                  	|                                                                 	|
+| server.licence_key                                                                           	|                                                                 	|
+| server.market_build                                                                          	|                                                                 	|
+| server.heartbeatEnabled                                                                      	|                                                                 	|
+| server.kafka_brokers                                                                         	|                                                                 	|
+| server.cpu_limit                                                                             	|                                                                 	|
+| server.min_free_ram                                                                          	|                                                                 	|
+| logLevel                                                                                     	|                                                                 	|
+| useGlobalIp                                                                                  	|                                                                 	|
+| http.host                                                                                    	|                                                                 	|
+| http.port                                                                                    	|                                                                 	|
+| https.port                                                                                   	|                                                                 	|
+| http.URIEncoding                                                                             	|                                                                 	|
+| http.max_keep_alive_requests                                                                 	|                                                                 	|
+| http.max_threads                                                                             	|                                                                 	|
+| http.acceptor_thread_count                                                                   	|                                                                 	|
+| http.processor_cache                                                                         	|                                                                 	|
+| rtmp.host                                                                                    	|                                                                 	|
+| rtmp.port                                                                                    	|                                                                 	|
+| rtmp.io_threads                                                                              	|                                                                 	|
+| rtmp.send_buffer_size                                                                        	|                                                                 	|
+| rtmp.receive_buffer_size                                                                     	|                                                                 	|
+| rtmp.ping_interval                                                                           	|                                                                 	|
+| rtmp.max_inactivity                                                                          	|                                                                 	|
+| rtmp.max_handshake_time                                                                      	|                                                                 	|
+| rtmp.tcp_nodelay                                                                             	|                                                                 	|
+| rtmp.tcp_keepalive                                                                           	|                                                                 	|
+| rtmp.default_server_bandwidth                                                                	|                                                                 	|
+| rtmp.default_client_bandwidth                                                                	|                                                                 	|
+| rtmp.client_bandwidth_limit_type                                                             	|                                                                 	|
+| rtmp.bandwidth_detection                                                                     	|                                                                 	|
+| rtmp.encoder_base_tolerance                                                                  	|                                                                 	|
+| rtmp.encoder_drop_live_future                                                                	|                                                                 	|
+| rtmp.traffic_class                                                                           	|                                                                 	|
+| rtmp.backlog                                                                                 	|                                                                 	|
+| rtmp.thoughput_calc_interval                                                                 	|                                                                 	|
+| rtmp.default_acceptor                                                                        	|                                                                 	|
+| rtmp.initial_pool_size                                                                       	|                                                                 	|
+| rtmp.max_pool_size                                                                           	|                                                                 	|
+| rtmp.max_processor_pool_size                                                                 	|                                                                 	|
+| rtmp.executor_keepalive_time                                                                 	|                                                                 	|
+| mina.logfilter.enable                                                                        	|                                                                 	|
+| rtmp.scheduler.pool_size                                                                     	|                                                                 	|
+| rtmp.deadlockguard.sheduler.pool_size                                                        	|                                                                 	|
+| rtmp.executor.core_pool_size                                                                 	|                                                                 	|
+| rtmp.executor.max_pool_size                                                                  	|                                                                 	|
+| rtmp.executor.queue_capacity                                                                 	|                                                                 	|
+| rtmp.executor.queue_size_to_drop_audio_packets                                               	|                                                                 	|
+| rtmp.max_handling_time                                                                       	|                                                                 	|
+| rtmp.channel.initial.capacity                                                                	|                                                                 	|
+| rtmp.channel.concurrency.level                                                               	|                                                                 	|
+| rtmp.stream.initial.capacity                                                                 	|                                                                 	|
+| rtmp.stream.concurrency.level                                                                	|                                                                 	|
+| rtmp.pending.calls.initial.capacity                                                          	|                                                                 	|
+| rtmp.stream.concurrency.level                                                                	|                                                                 	|
+| rtmp.pending.calls.initial.capacity                                                          	|                                                                 	|
+| rtmp.pending.calls.concurrency.level                                                         	|                                                                 	|
+| rtmp.reserved.streams.initial.capacity                                                       	|                                                                 	|
+| rtmp.reserved.streams.concurrency.level                                                      	|                                                                 	|
+| rtmp.max_packet_size                                                                         	|                                                                 	|
+| #RTMPS                                                                                       	|                                                                 	|
+| rtmps.host                                                                                   	|                                                                 	|
+| rtmps.port                                                                                   	|                                                                 	|
+| rtmps.ping_interval                                                                          	|                                                                 	|
+| rtmps.max_inactivity                                                                         	|                                                                 	|
+| rtmps.max_keep_alive_requests                                                                	|                                                                 	|
+| rtmps.max_threads                                                                            	|                                                                 	|
+| rtmps.acceptor_thread_count                                                                  	|                                                                 	|
+| rtmps.processor_cache                                                                        	|                                                                 	|
+| # RTMPS Key and Trust store parameters                                                       	|                                                                 	|
+| rtmps.keystorepass                                                                           	|                                                                 	|
+| rtmps.keystorefile                                                                           	|                                                                 	|
+| rtmps.truststorepass                                                                         	|                                                                 	|
+| rtmps.truststorefile                                                                         	|                                                                 	|
+| # RTMPT                                                                                      	|                                                                 	|
+| rtmpt.host                                                                                   	|                                                                 	|
+| rtmpt.port                                                                                   	|                                                                 	|
+| rtmpt.ping_interval                                                                          	|                                                                 	|
+| rtmpt.max_inactivity                                                                         	|                                                                 	|
+| rtmpt.max_handshake_time                                                                     	|                                                                 	|
+| rtmpt.max_keep_alive_requests                                                                	|                                                                 	|
+| rtmpt.max_threads                                                                            	|                                                                 	|
+| rtmpt.acceptor_thread_count                                                                  	|                                                                 	|
+| rtmpt.processor_cache                                                                        	|                                                                 	|
+| rtmpt.encoder_base_tolerance                                                                 	|                                                                 	|
+| rtmpt.encoder_drop_live_future                                                               	|                                                                 	|
+| # better setting for streaming media                                                         	|                                                                 	|
+| rtmpt.target_reponse_size                                                                    	|                                                                 	|
+| # best setting for small messages or shared objects                                          	|                                                                 	|
+| #rtmpt.target_reponse_size                                                                   	|                                                                 	|
+| # max incoming messages to process at a time. the most that FP appears to send is 166        	|                                                                 	|
+| rtmpt.max_in_msg_process                                                                     	|                                                                 	|
+| # max time in millis that we will wait when offering data to the in or out queue             	|                                                                 	|
+| rtmpt.max_queue_offer_time                                                                   	|                                                                 	|
+| # max offer attempts                                                                         	|                                                                 	|
+| rtmpt.max_queue_offer_attempts                                                               	|                                                                 	|
+| # Debug proxy (needs to be activated in red5-core.xml)                                       	|                                                                 	|
+| proxy.source_host                                                                            	|                                                                 	|
+| proxy.source_port                                                                            	|                                                                 	|
+| proxy.destination_host                                                                       	|                                                                 	|
+| proxy.destination_port                                                                       	|                                                                 	|
+| # JMX                                                                                        	|                                                                 	|
+| jmx.rmi.host                                                                                 	|                                                                 	|
+| jmx.rmi.port                                                                                 	|                                                                 	|
+| jmx.rmi.sport                                                                                	|                                                                 	|
+| jmx.rmi.port.remoteobjects                                                                   	|                                                                 	|
+| jmx.keystorepass                                                                             	|                                                                 	|
+| jmx.mina.monitor.enable                                                                      	|                                                                 	|
+| jmx.mina.poll.interval                                                                       	|                                                                 	|
+| # Whether to always create the registry in-process, not attempting to                        	|                                                                 	|
+| # locate an existing registry at the specified port. Set to "true" in order                  	|                                                                 	|
+| # to avoid the overhead of locating an existing registry when you always intend              	|                                                                 	|
+| # to create a new registry in any case.                                                      	|                                                                 	|
+| jmx.registry.create                                                                          	|                                                                 	|
+| # Whether or not the MBeanServerFactoryBean should attempt to locate a running               	|                                                                 	|
+| # MBeanServer before creating one                                                            	|                                                                 	|
+| jmx.reuse.existing.server                                                                    	|                                                                 	|
+| # Whether to register the MBeanServer with the MBeanServerFactory, making it                 	|                                                                 	|
+| # available through MBeanServerFactory.findMBeanServer()                                     	|                                                                 	|
+| jmx.register.factory                                                                         	|                                                                 	|
+| # Whether any threads started for the JMXConnectorServer should be started as daemon threads 	|                                                                 	|
+| jmx.daemon                                                                                   	|                                                                 	|
+| # Whether the JMXConnectorServer should be started in a separate thread                      	|                                                                 	|
+| jmx.threaded                                                                                 	|                                                                 	|
+| # Server properties                                                                          	|                                                                 	|
+| # max events to send in a single update                                                      	|                                                                 	|
+| so.max.events.per.update                                                                     	|                                                                 	|
+| so.scheduler.pool_size                                                                       	|                                                                 	|
+| keyframe.cache.entry.max                                                                     	|                                                                 	|
+| war.deploy.server.check.interval                                                             	|                                                                 	|
+| fileconsumer.delayed.write                                                                   	|                                                                 	|
+| fileconsumer.queue.size                                                                      	|                                                                 	|
+| subscriberstream.buffer.check.interval                                                       	|                                                                 	|
+| subscriberstream.underrun.trigger                                                            	|                                                                 	|
+| broadcaststream.auto.record                                                                  	|                                                                 	|
+| #mp4 and hls auto record                                                                     	|                                                                 	|
+| broadcastream.auto.record.mp4                                                                	|                                                                 	|
+| broadcastream.auto.record.hls                                                                	|                                                                 	|
+| #cluster db properties                                                                       	|                                                                 	|
+| clusterdb.host                                                                               	|                                                                 	|
+| clusterdb.user                                                                               	|                                                                 	|
+| clusterdb.password                                                                           	|                                                                 	|
 ### Settings File Under Applications
 
 These settings are set for each applications and stored in the file <AMS_DIR>/webapps/<AppName>/WEB_INF/red5-web.properties.
