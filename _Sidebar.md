@@ -5,7 +5,7 @@
 * [Publishing Live Streams](Publishing-Live-Streams)
   * [WebRTC Publishing](WebRTC-Publishing)
   * [RTMP Publishing](RTMP-Publishing)
-    * [Open Broadcaster Software](OBS-Publishing)
+    * [Open Broadcaster Software](Open-Broadcaster-Software-Publishing)
     * [Teradek Vidiu Pro](Teradek-Publishing)
     * Mobile App
   * [Re-streaming](Re-streaming)
