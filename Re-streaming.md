@@ -1,2 +1,2 @@
-* [IP Camera](https://github.com/mekya/antmedia-doc/wiki/IP-Camera)
-* [RTMP/HLS/RTSP Re-streaming](https://github.com/mekya/antmedia-doc/wiki/External-Re-Streaming)
+* [RTMP/HLS/RTSP Re-streaming](External-Re-Streaming)
+* [IP Camera](IP-Camera)
