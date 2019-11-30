@@ -1,4 +1,4 @@
-* [Publish with a Desktop Software (OBS, XSplit, Wirecast)](#publish-with-a-desktop-software---open-broadcaster-software)
+* [Publish with a Desktop Software (OBS, XSplit, Wirecast)](Open-Broadcaster-Software-Publishing)
 * [Publish with a Hardware Encoder (Teradek, Tricaster, Gosolo)](#publish-with-a-hardware-encoder---teradek-vidiu-pro)
 * [Publish with a Mobile App - (Android, iOS)]()
 
