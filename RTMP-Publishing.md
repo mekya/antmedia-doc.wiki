@@ -31,6 +31,8 @@ We're assuming that your Ant Media Server accepts all streams. (There is no any 
 ### 4: Start Streaming
 Close `Settings` window and just click the “Start Streaming” button in the main window of OBS.
 
+![OBS (Open Broadcaster Software) interface](https://ant-media.github.io/Ant-Media-Server/doc/images/obs_screenshot.jpg)
+
 Congrats. You're publishing Live Stream with OBS. 
 
 > Quick Link: [Learn How to Play Live Streams](Playing-Live-Streams)
