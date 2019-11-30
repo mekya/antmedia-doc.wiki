@@ -1,2 +1,2 @@
-* [RTMP/HLS/RTSP Re-streaming](External-Re-Streaming)
+* [External Stream Sources (RTMP/HLS/RTSP)](External-Stream-Source)
 * [IP Camera](IP-Camera)
