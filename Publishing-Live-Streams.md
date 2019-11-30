@@ -13,13 +13,19 @@ There are three ways for WebRTC Publishing:
 
 There are three ways for RTMP Publishing:
 
-1. Publish with a Desktop Software like OBS, XSplit, Wirecast, etc.
-2. Publish with a Hardware Encoder (Teradek, Tricaster, Gosolo, etc)
-3. Publish with a Mobile App - (Android, iOS, etc.)
+1. Publish with a Desktop Software (OBS, XSplit, Wirecast)
+2. Publish with a Hardware Encoder (Teradek, Tricaster, Gosolo)
+3. Publish with a Mobile App - (Android, iOS)
 
 ## Re-streaming(RTSP, RTMP)
 
-Re-streaming means that Ant Media Server can pull a RTSP/RTMP stream from a RTSP/RTMP Server(IP Camera, Linear Stream Source) and can broadcast to many with WebRTC (Ultra Low Latency: 0.5 seconds) or HLS(Low Latency: 6 - 12 Seconds). 
+Re-streaming means that Ant Media Server can pull a RTSP/RTMP stream from a RTSP/RTMP Server(IP Camera, Linear Stream Source) and can broadcast to many with WebRTC (Ultra Low Latency: 0.5 seconds) or HLS(Low Latency: 6 - 12 Seconds). There are mainly two ways for Re-streaming.
+
+1. ONVIF IP Camera
+2. Stream Source
+
+
+
 
 
 
