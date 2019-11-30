@@ -3,16 +3,17 @@
 * [Introduction](Introduction)
 * [Installation](Installation)
 * [Publishing Live Streams](Publishing-Live-Streams)
-  * WebRTC Publishing
-  * RTMP Publishing
+  * [WebRTC Publishing](WebRTC-Publishing)
+  * [RTMP Publishing](RTMP-Publishing)
+  * [Re-streaming](Re-streaming)
+    * [RTMP/HLS/RTSP Re-streaming](External-Re-Streaming)
+    * [IP Camera Re-streaming](IP-Camera)
 * Playing Live Streams
   * WebRTC Playing
   * HLS Playing
 * [Conference Call](How-to-Create-Own-WebRTC-Conference-Room)
 * [Peer to Peer Call](How-to-Create-Own-WebRTC-Peer-to-Peer-Communication)
-* [Re-streaming](Re-streaming)
-  * [RTMP/HLS/RTSP Re-streaming](External-Re-Streaming)
-  * [IP Camera Re-streaming](IP-Camera)
+
 * [Adaptive Bitrate(Multi-Bitrate) Streaming](Adaptive-Bitrate-Streaming)
 * Video on Demand Streaming
 * Simulcasting to Social Media Channels
