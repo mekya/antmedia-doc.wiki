@@ -13,7 +13,6 @@
   * HLS Playing
 * [Conference Call](How-to-Create-Own-WebRTC-Conference-Room)
 * [Peer to Peer Call](How-to-Create-Own-WebRTC-Peer-to-Peer-Communication)
-
 * [Adaptive Bitrate(Multi-Bitrate) Streaming](Adaptive-Bitrate-Streaming)
 * Video on Demand Streaming
 * Simulcasting to Social Media Channels
