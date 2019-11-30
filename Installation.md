@@ -1,8 +1,7 @@
+
+
 # Installation
-
-
-### Standalone Installation
-#### Linux (Ubuntu)
+### Linux (Ubuntu)
 
 ##### 1. Download Ant Media Server 
 Download and save the Ant Media Server Community/Enterprise Edition from http://antmedia.io to your disk.
