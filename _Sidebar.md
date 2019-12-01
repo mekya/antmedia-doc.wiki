@@ -9,7 +9,7 @@
     * [Teradek Vidiu Pro](Teradek-Publishing)
     * Mobile App
   * [Re-streaming](Re-streaming)
-    * [RTMP/HLS/RTSP](External-Re-Streaming)
+    * [RTMP/HLS/RTSP](External-Stream-Sources)
     * [IP Camera](IP-Camera)
 * [Playing Live Streams](Playing-Live-Streams)
   * [WebRTC Playing](WebRTC-Playing)
