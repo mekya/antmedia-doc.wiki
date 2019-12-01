@@ -1,10 +1,10 @@
-# What is Adaptive Bit-rate Streaming?
+# What is Adaptive Bitrate Streaming?
 
-Adaptive bit-rate streaming allows you to deliver the perfect quality to your viewers.  This ensures that most any viewer will be able to load the stream regardless of their internet connection speed or device.
+Adaptive bitrate streaming allows you to deliver the perfect quality to your viewers.  This ensures that most any viewer will be able to load the stream regardless of their internet connection speed or device.
 
 The video player analyzes the viewer's device and connection and automatically chooses the appropriate quality with no intervention from the viewer required.
 
-# Why to Use Adaptive Bit-rate?
+# Why to Use Adaptive Bitrate?
 
 More people are getting connected to the internet and more videos are being watched on each day. In other words, each of us watching more videos on each day and according to Cisco, video watching times will become fourfold by 2020.
 
@@ -26,7 +26,7 @@ Lastly, we know that this feature makes some enterprises interested because this
 
 AMS continuously measure the bitratevalue between AMS and player. According to the measured bitrate value, AMS publish the stream to the player with the most suitable setting that is added from the Management Panel.
 
-# How to use Adaptive Bit-rate?
+# How to use Adaptive Bitrate?
 
 ## Web Panel
 * `App > Settings > Adaptive Bitrate`
@@ -41,8 +41,8 @@ The configuration above will create videos at 1080p, 720p and 360p resolutions i
 * `vim {INSTALL_DIR}/webapps/{APP_NAME}/WEB-INF/red5-web.properties`
 `settings.encoderSettingsString=360,800000,64000,240,500000,32000` Resolution height,Video bitrate per second, Audio bitrate per second
 
-360,800000,64000 > Resolution height,Video bit-rate per second, Audio bit-rate per second
-240,500000,32000 > Resolution height,Video bit-rate per second, Audio bit-rate per second
+360,800000,64000 > Resolution height,Video bitrate per second, Audio bitrate per second
+240,500000,32000 > Resolution height,Video bitrate per second, Audio bitrate per second
 
 ############################################################################################################
 
