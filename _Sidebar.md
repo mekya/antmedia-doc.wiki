@@ -30,7 +30,6 @@
   * [Android SDK](WebRTC-Android-SDK-Documentation)
   * [-iOS SDK](WebRTC-iOS-SDK-Documentation)
   * [-Embedded SDK](WebRTC-Embedded-SDK-Documentation)
-  * [WebSocket Details](WebRTC-WebSocket-Details-Documentation)
 * RTMP SDKs
   * Android SDK
   * iOS SDK
@@ -53,8 +52,8 @@
 * Load Testing
 
 ## Reference
-* REST API Reference
-* WebRTC Messaging Reference
+* [REST API Reference](https://antmedia.io/rest)
+* [WebRTC - WebSocket Messaging Reference](WebRTC-WebSocket-Messaging-Reference)
 * Streaming Protocols
 
 ## FAQ
