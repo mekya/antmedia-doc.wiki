@@ -1,4 +1,5 @@
 The Ant Media Server configurations can be made directly from the files as well as through the management console. Configurations int the file are more detailed.
+
 | Setting                                                                                          	| Description                                                                                                  	|
 |--------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------	|
 | policy.host                                                                                      	| This is a Socket Policy host.<br>Default value: 0.0.0.0                                                      	|
