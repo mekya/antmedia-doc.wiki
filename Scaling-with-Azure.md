@@ -1,3 +1,6 @@
+> * As far as I remember, this doc related blog post is not even finished because author of post needs some help
+> * Resolution of the images seems low. Please replace them with higher resolution 
+
 This guide describes how to install and set up Ant Media Server on a Microsoft Azure Marketplace Ubuntu 16.04 virtual machine instance. This tutorial assumes that you have an Azure account, or a trial account.
 
 ## Step 1: Create a Virtual Machine
