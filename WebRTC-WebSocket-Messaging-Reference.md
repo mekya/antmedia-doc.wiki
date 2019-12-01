@@ -331,5 +331,3 @@ Pong Response from Server
     command : "pong",
 }
 ```
-
-We hope this tutorial will give an idea about WebRTC WebSocket Details. If you have a question, please let us know through contact@antmedia.io
