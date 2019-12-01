@@ -1,5 +1,7 @@
 
-HTTPS and WSS(WebSocket Secure) is mandatory for Google Chrome to run WebRTC and WebSocket applications.
+> TODO: It's not mandatory for all cases. It's mandatory when requesting access to mic and camera. 
+> It's not  mandatory for playing streams
+`HTTPS` and `WSS` (WebSocket Secure) is mandatory for Google Chrome to run WebRTC and WebSocket applications.
 In addition, developers want to serve their content with a secure connection as well. The script in this document
 install Let's Encrypt SSL certificate
 
@@ -44,9 +46,8 @@ https://example.com:5443
 ```
 
 **ATTENTION:** If port 80 is used by some other process or it's forwarded to some other port, 
-`enable_ssl.sh` will not be successful. Please disable the process or delete the port forwarding temporarily in running the `enable_ssl.sh` script above  
+`enable_ssl.sh` will not be successful. Please disable the process or delete the port forwarding temporarily  before running the `enable_ssl.sh` script above  
 
-If you are still having issues, please let us know that. [contact@antmedia.io](mailto:contact@antmedia.io) 
 
 #### References
 - [Blog Post: Enable SSL with Just One Command](https://antmedia.io/enable-ssl-on-ant-media-server/)
