@@ -1,5 +1,11 @@
 # DB Based Clustering and Autoscaling
 
+> - No need to do emphasize DB Based Clustering. Because we only support DB based now. Please remove DB terms
+> - Please give a simple explanation about the contents and give table of contents. 
+>    1. Installing MongoDB
+>    2. Changing instances mode to Cluster
+>    3. Installing Load Balancer 
+
 ### Enable DB Based Cluster Mode
 
 To run Ant Media Server in DB Based Clustering please follow these steps.
@@ -27,6 +33,8 @@ sudo apt-get install -y mongodb-org
 `sudo /usr/local/antmedia/change_server_mode.sh standalone`
 
 # Autoscaling
+
+> This is not actually Auto-Scaling. This is scaling. 
 
 * As new Ant Media Server instances started in DB Based Cluster mode, they are automatically added to the cluster. You can check nodes from Management Console.
 
@@ -203,7 +211,7 @@ When everything is comple restart the HAProxy
 
 `systemctl restart haproxy`
 
-and you can view status of the instance throught http://HAPROXY_LB:6080/haproxy_stats URL
+and you can view status of the instance through http://HAPROXY_LB:6080/haproxy_stats URL
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/haproxy_monitoring.png)
 
