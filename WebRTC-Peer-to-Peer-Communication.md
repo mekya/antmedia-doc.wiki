@@ -1,18 +1,14 @@
-This guide describes How to Create Own WebRTC Peer to Peer Communication. You can implement a WebRTC Peer to Peer (1-1) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
+> Add subtitles or info
+> 1. How to join room
+> 2. How to leave room
+> 3. Turn on / turn off camera , mute/unmute mic
+> 4. TURN server may be required for P2P.  Coturn can be used
 
-At the end of this tutorial, you will learn how to create a basic WebRTC Peer to Peer Communication. This tutorial scope is basics in WebRTC Peer to Peer Communication. For the detailed technical information follow [this link](https://antmedia.io/how-to-create-webrtc-peer-to-peer-communication/).
+You can implement a WebRTC Peer to Peer (1-1) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
 
-You need some requirements to build the WebRTC Peer to Peer Communication. Requirements listed below.
+Firstly, you need Ant Media Server Enterprise Edition in this solution. Also, you need SSL for your Ant Media Server Instance. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
 
-```
-Requirements:
-Ant Media Server Enterprise Edition
-SSL for both of Website & Ant Media Server
-```
-
-Firstly, you need Ant Media Server Enterprise Edition in this solution. Also, you need SSL in your Website & Ant Media Server. Because of Google Chrome Security rules. If you haven’t got any domain for your Ant Media Server, you can get a free domain in Freenom.
-
-If everything is OK, then we skip to the next step.
+> Quick Link: [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
 
 ### Prepare the HTML Page
 
@@ -68,6 +64,8 @@ var websocketURL = "wss://domain-name.com:5443/WebRTCAppEE/websocket";
 
 var webRTCAdaptor = new WebRTCAdaptor(
 
+## There is something missing here
+
 }
 ...
 </script>
@@ -75,4 +73,4 @@ var webRTCAdaptor = new WebRTCAdaptor(
 
 You can analyze and follow the [Peer to Peer Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html) in the Github also.
 
-We hope this tutorial will give an idea about WebRTC Peer to Peer Communication applications. You can analyze the example [at the Test Server](https://test.antmedia.io:5443/WebRTCAppEE/peer.html). If you have a question, please let us know through contact@antmedia.io
+We hope this tutorial will give an idea about WebRTC Peer to Peer Communication applications. You can analyze the [source code of the example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html).  If you have a question, please let us know through contact@antmedia.io
