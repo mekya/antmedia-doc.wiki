@@ -15,7 +15,7 @@
   * [WebRTC Playing](WebRTC-Playing)
   * HLS Playing
   * Embedded Web Player
-* [Conference Call](How-to-Create-Own-WebRTC-Conference-Room)
+* [Conference Call](WebRTC-Conference-Call)
 * [Peer to Peer Call](How-to-Create-Own-WebRTC-Peer-to-Peer-Communication)
 * [Adaptive Bitrate(Multi-Bitrate) Streaming](Adaptive-Bitrate-Streaming)
 * Video on Demand Streaming
