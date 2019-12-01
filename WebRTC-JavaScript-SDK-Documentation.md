@@ -1,3 +1,7 @@
+> * Do not add test server link because it's not a large server and it's already being used in demo and other 
+> users. In addition, most of the users use the default streams and it causes errors. Instead give the link to 
+> start an instance in AWS or Azure and let them know the related sample in the project.
+
 Ant Media Server provides a WebSocket interface in publishing and playing WebRTC streams. In this document, 
 we will show both how to publish and play WebRTC streams by using JavaScript SDK. Also, you will see JavaScript Error Callbacks.
 
@@ -142,9 +146,6 @@ You may want to stop publishing anytime by calling stop function of WebRTCAdapto
 webRTCAdaptor.stop()
 ```
 
-#### Sample
-Please take a look at the https://test.antmedia.io:5443/WebRTCAppEE/index.html file in order to see How JavaScript SDK can be used for publishing a stream
-
 ## How to Play WebRTC stream with JavaScript SDK
 
 1. Load the below scripts in head element of the html file
@@ -265,8 +266,6 @@ webRTCAdaptor.stop()
 
 This documentation is for developers who need to callbacks and their descriptions for WebRTC operations.
 
-#### Sample
-Please take a look at the https://test.antmedia.io:5443/WebRTCAppEE/player.html file in order to see How JavaScript SDK can be used for playing a stream
 
 ## WebRTC JavaScript Error Callbacks 
 
@@ -305,5 +304,3 @@ Please take a look at the https://test.antmedia.io:5443/WebRTCAppEE/player.html 
  * **`notSetLocalDescription`**: It is sent when the local description is not sent successfully.
 
  * **`screen_share_permission_denied`**: It is sent when the user does not allow screen share
-
-We hope this tutorial will give an idea about WebRTC Javascript SDK. If you have a question, please let us know through contact@antmedia.io
