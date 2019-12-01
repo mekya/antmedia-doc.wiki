@@ -1,18 +1,6 @@
-This guide describes How to Create Own WebRTC Conference Room. You can implement a WebRTC conference (N-N) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
+You can implement a WebRTC conference (N-N) solution with Ant Media Server Javascript SDK in Enterprise Edition. Let’s have a look at that step by step. Before starts make sure that you've installed SSL to your Ant Media Server Enterprise Edition. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
 
-At the end of this tutorial, you will learn how to create a basic WebRTC Conference Room. This tutorial scope is basics in WebRTC Conference Room. For the detailed technical information follow [this link](https://antmedia.io/how-to-create-a-webrtc-conference-room/).
-
-You need some requirements to build the Conference Room. Requirements listed below.
-
-```
-Requirements:
-Ant Media Server Enterprise Edition
-SSL for both of Website & Ant Media Server
-```
-
-Firstly, you need Ant Media Server Enterprise Edition in this solution. Also, you need SSL in your Website & Ant Media Server. Because of Google Chrome Security rules. If you haven’t got any domain for your Ant Media Server, you can get a free domain in Freenom.
-
-If everything is OK, then we skip to the next step.
+> Quick Link: [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
 
 ### Prepare the HTML Page
 
