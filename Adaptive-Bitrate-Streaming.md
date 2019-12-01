@@ -17,16 +17,10 @@ Lowering the resolutions of videos for recorded streams is not a big deal. Howev
 
 ![HLS Adaptive Streaming Schema](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/HLSsegmentedvideodelivery.png)
 
-### WebRTC and HLS Adaptive Streaming
+## How WebRTC and HLS Adaptive Streaming Works?
+Ant Media Server supports adaptive streaming in both WebRTC and HLS formats. On the other hand, there is a _slight difference between WebRTC and HLS adaptive streaming_. In WebRTC, Ant Media Server measures the player's bandwidth and selects the optimum quality according to the player's bandwidth. On the contrary, in HLS, player measures the its bandwidth and fetches the optimum quality from the server.    
 
-
-
-
-## How it works?
-
-AMS continuously measure the bitratevalue between AMS and player. According to the measured bitrate value, AMS publish the stream to the player with the most suitable setting that is added from the Management Panel.
-
-## How to use Adaptive Bitrate?
+## How to enable Adaptive Bitrate?
 
 ### Web Panel
 * `App > Settings > Adaptive Bitrate`
