@@ -26,10 +26,10 @@
   * [-Installation in AWS](Scaling-with-AWS)
   * [-Installation in Azure](Scaling-with-Azure)
 * [WebRTC SDKs](WebRTC-SDKs)
-  * [JavaScript SDK](WebRTC-JavaScript-SDK-Documentation)
+  * [-JavaScript SDK](WebRTC-JavaScript-SDK-Documentation)
   * [Android SDK](WebRTC-Android-SDK-Documentation)
-  * [iOS SDK](WebRTC-iOS-SDK-Documentation)
-  * [Embedded SDK](WebRTC-Embedded-SDK-Documentation)
+  * [-iOS SDK](WebRTC-iOS-SDK-Documentation)
+  * [-Embedded SDK](WebRTC-Embedded-SDK-Documentation)
   * [WebSocket Details](WebRTC-WebSocket-Details-Documentation)
 * RTMP SDKs
   * Android SDK
