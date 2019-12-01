@@ -16,23 +16,25 @@ You can find in more detail in here
  
 http://docs.antmedia.io/en/latest/Configurations.html#settings-file-under-applications settings.acceptOnlyStreamsInDataStore value
 
-> Please also show the related web panel screen for this setting
+> TODO: Please also show the related web panel screen for this setting
 
 ## 2. One Time Token Control 
 
 One Time Token Control feature usage is in Dashboard / Application(LiveApp or etc.) / Publish/Play with One-time Tokens section.
 
+> TODO: Please make screenshot has a larger view. It's not being understandable where it's
+
 ![One Time Token](https://antmedia.io/wp-content/uploads/2019/03/One-time-token-in-AMS.png)
 
-By enabling this option, one-time tokens are required for publishing and playing(WebRTC, RTRMP or etc). Publish/Play requests without tokens will not be streamed.
+By enabling this option, one-time tokens are required for publishing and playing. Publish/Play requests without tokens will not be streamed.
 
-If One-Time Token control option is active, then all publish and play requests should be sent with a token parameter.
+If One-Time Token control is enabled, then all publish and play requests should be sent with a token parameter.
 
 **RTMP URL usage:**
 
     rtmp://[IP_Address]/<Application_Name>/streamID?token=tokenId
 
-**Live Stream / VOD URL usage:**
+**Live Stream / VoD URL usage:**
 
     http://[IP_Address]/<Application_Name>/streams/streamID.mp4?token=tokenId
 
@@ -40,16 +42,22 @@ If One-Time Token control option is active, then all publish and play requests s
 
 **-Playing usage:** Again the token parameter should be inserted to play WebSocket message. Also please have a look at the principles described in the [WebRTC playing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#playing-webrtc-stream).
 
-    Secure WebSocket: wss://SERVER_NAME:5443/WebRTCAppEE/websocket
+> TODO: Please tell or give link how to get token from Ant Media Server
+> TODO: Please give the JavaScript method for that. Don't give from reference
+
+Secure WebSocket: wss://SERVER_NAME:5443/WebRTCAppEE/websocket
     WebSocket without Secure: ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 
     {
     command : "play",
     streamId : "stream1",
     token : "tokenId",
-    }
+}
 
-**-Publishing usage:** Again the token parameter should be inserted to play WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
+**-Publishing usage:** Again the token parameter should be inserted to WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
+
+> TODO: Please tell or give link how to get token from Ant Media Server
+> TODO: Please give the JavaScript method for that. Don't give from reference
 
     Secure WebSocket: wss://SERVER_NAME:5443/WebRTCAppEE/websocket
     WebSocket without Secure: ws://SERVER_NAME:5080/WebRTCAppEE/websocket
@@ -62,23 +70,27 @@ If One-Time Token control option is active, then all publish and play requests s
 
 ## 3. CORS Filter
 
-CORS(Cross-Origin Resource Sharing) Filter is active by default.
+CORS(Cross-Origin Resource Sharing) Filter is enabled and accepts request from everywhere by default.
 
-If you remove CORS Filters in Applications(LiveApp or etc.), you should remove CORS Filters section in ServerFolder / webapps / Application(LiveApp or etc.) / WEB-INF / web.xml
+> TODO: It does not make sense to remove CORS filter. It should be customized. 
 
+If you want to remove CORS Filters in Applications(LiveApp or etc.), you should remove CORS Filters section in ServerFolder / webapps / Application(LiveApp or etc.) / WEB-INF / web.xml
+
+> TODO: Don't give image, please copy paste the code. 
 ![CORS Filter in Application](https://antmedia.io/wp-content/uploads/2019/03/CORS-Filter-in-Application.png)
 
 If you remove CORS Filters in root, you should remove CORS Filters section in ServerFolder / webapps / root / WEB-INF / web.xml
 
+> TODO: Don't give image, please copy paste the code. 
 ![CORS Filter in Root](https://antmedia.io/wp-content/uploads/2019/03/CORS-Filter-in-root.png)
 
 > If you remove CORS Filter, everyone can use your resources (m3u8, mp4 or etc) files and URL’s
+> TODO: This is not true. If there is no CORS filter, browsers does not make request via ajax.  
 
 ## 4. Hash-Based Token
 
-> Hash-Based Token feature is available for later versions of the 1.6.2+ version.
-
 Firstly, the settings should be enabled from the settings file of the application.
+> TODO: Please give settings file path of the application. 
 
     settings.hashControlPublishEnabled=false
     settings.hashControlPlayEnabled=false
@@ -148,7 +160,7 @@ Then compare this generated hash value with the client's hash value during authe
 
 Once the hash is successfully validated by Ant Media Server, the client is granted either to publish or play according to application setting and user request.
 
-## 5- Publisher IP Filter
+## 5. Publisher IP Filter
 
 > Publisher IP Filter feature is available for later versions of the 1.9.0+ version.
 
@@ -159,7 +171,3 @@ To enable publisher IP filtering you must set `settings.allowedPublisherIps` in 
     Example: settings.allowedPublisherIps=10.20.30.40/24,127.0.0.1/32 allows IPs 10.20.30.[0-255] and 127.0.0.1.
 
 You can [read more](https://whatismyipaddress.com/cidr/) about CIDR notation.
-
-## Conclusion
-
-You can use the contact form at antmedia.io or contact @ antmedia dot io e-mail to send your feedback.
