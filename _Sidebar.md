@@ -1,5 +1,6 @@
 ## User Guide
 * Quick Start
+  * Samples List
 * [Introduction](Introduction)
 * [Installation](Installation)
 * [Publishing Live Streams](Publishing-Live-Streams)
