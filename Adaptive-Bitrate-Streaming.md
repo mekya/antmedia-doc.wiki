@@ -22,16 +22,25 @@ Ant Media Server supports adaptive streaming in both WebRTC and HLS formats. On 
 
 ## How to enable Adaptive Bitrate?
 
-### Web Panel
+### 1. Web Panel
 * `App > Settings > Adaptive Bitrate`
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/abssettings_2.png)
 
-The configuration above will create videos at 1080p, 720p and 360p resolutions if the video’s resolution is higher than 1080p. If there will be a live stream with a 480p resolution, then 480p and 360p versions of this video will be created on the fly.
+## TODO: Görselde bu kadar çok adaptive bitrate eklemeyelim. Bunu görenler direk bu kadar eklerler sonra çok 
+## CPU tüketir derler. Bir veya iki tane ekleyelim. Bir yerede adaptive bitrate çok kaynak tüketen bir işlem 
+## olduğunu söyleyip GPU önerelim ve GPU kurulum dökümanına Quick link vereim
+Quick link şöyle veriyorum. 
+> Quick Link: [Learn How to Enable GPU for Ant Media Server](GPU)  
+
+The configuration above will create videos at 1080p, 720p and 360p resolutions if the incoming stream’S resolution is higher than 1080p. If the incoming stream's resolution is 480p, then 480p and 360p versions of the stream will be created on the fly.
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/iosmediacaptureresolutions.png)
 
-### Configuration file
+### 2. Configuration file
+
+## TODO: Biraz burada açıklamalar yapsak. Şu dosyayı açın, şunu özelliği ekleyin, şöyle yapın gibi kısa kısa cümleler anlamayı kolaylaştırır. 
+
 * `vim {INSTALL_DIR}/webapps/{APP_NAME}/WEB-INF/red5-web.properties`
 `settings.encoderSettingsString=360,800000,64000,240,500000,32000` Resolution height,Video bitrate per second, Audio bitrate per second
 
@@ -39,6 +48,8 @@ The configuration above will create videos at 1080p, 720p and 360p resolutions i
 240,500000,32000 > Resolution height,Video bitrate per second, Audio bitrate per second
 
 ############################################################################################################
+
+## TODO: sanırım aşağısı silinecek?
 
 - What is Adaptive Bitrate Streaming?
 Terminology: Multibitrate, Adaptive bitrate, dynamic streaming
