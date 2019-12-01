@@ -1,34 +1,34 @@
-# What is Adaptive Bitrate Streaming?
+Adaptive bitrate streaming(aka. dynamic adaptive streaming, multi-bitrate streaming) allows you to deliver the optimum video quality according to the network bandwidth between you and media server. This enables users can play the videos smoothly regardless of their internet connection speed or device.
 
-Adaptive bitrate streaming allows you to deliver the perfect quality to your viewers.  This ensures that most any viewer will be able to load the stream regardless of their internet connection speed or device.
+## Why to Use Adaptive Bitrate?
 
-The video player analyzes the viewer's device and connection and automatically chooses the appropriate quality with no intervention from the viewer required.
-
-# Why to Use Adaptive Bitrate?
-
-More people are getting connected to the internet and more videos are being watched on each day. In other words, each of us watching more videos on each day and according to Cisco, video watching times will become fourfold by 2020.
+More people are getting connected to the internet and more videos are being watched on each day. In other words, each of us watching more videos on each day.
 
 But there may be an issue about watching video on internet because internet connection speeds usually does not let watching videos in high quality so that player needs buffering and this make you to wait while watching video.
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/buffering.jpg)
 
-In order to give better user experience,  service providers create lower resolutions of the videos to make people watch videos seamlessly even if their network condition is not good enough to watch HD videos. This is called adaptive streaming or adaptive bitrate streaming or dynamic adaptive streaming. So that you do not wait player to buffer.
+In order to give better user experience,  service providers create lower resolutions of the videos to make people watch videos seamlessly even if their network condition is not good enough to watch HD videos. So that you do not wait player to buffer in adaptive streaming.
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/AP658325161480_131.jpg)
 
-Lowering the resolutions of videos for recorded streams is not a big deal. However, doing the same job for live streams on the fly is not as easy as recorded streams. Nevertheless, Ant Media Server supports adaptive bitrate streaming in Enterprise Edition and live streams can be played with HLS(Http Live Streaming).
+## Adaptive Bitrate on the Fly
+Lowering the resolutions of videos for recorded streams is not a big deal. However, doing the same job for live streams on the fly is not as easy as recorded streams. Nevertheless, Ant Media Server supports adaptive bitrate streaming in Enterprise Edition and live streams can be played with WebRTC and HLS(Http Live Streaming).
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/HLSsegmentedvideodelivery.png)
+![HLS Adaptive Streaming Schema](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/HLSsegmentedvideodelivery.png)
 
-Lastly, we know that this feature makes some enterprises interested because this kind of service generally costs much and Ant Media Server provides cost-effective solutions for enterprises
+### WebRTC and HLS Adaptive Streaming
 
-# How it works?
+
+
+
+## How it works?
 
 AMS continuously measure the bitratevalue between AMS and player. According to the measured bitrate value, AMS publish the stream to the player with the most suitable setting that is added from the Management Panel.
 
-# How to use Adaptive Bitrate?
+## How to use Adaptive Bitrate?
 
-## Web Panel
+### Web Panel
 * `App > Settings > Adaptive Bitrate`
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/abssettings_2.png)
@@ -37,7 +37,7 @@ The configuration above will create videos at 1080p, 720p and 360p resolutions i
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/iosmediacaptureresolutions.png)
 
-## Configuration file
+### Configuration file
 * `vim {INSTALL_DIR}/webapps/{APP_NAME}/WEB-INF/red5-web.properties`
 `settings.encoderSettingsString=360,800000,64000,240,500000,32000` Resolution height,Video bitrate per second, Audio bitrate per second
 
