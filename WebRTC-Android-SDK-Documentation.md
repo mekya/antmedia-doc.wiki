@@ -1,9 +1,11 @@
+
 WebRTC Native Android SDK lets developers build their own native WebRTC applications that with just some clicks. WebRTC Android SDK has built-in functions such as publishing to Ant Media Server for one-to-many streaming, playing a stream in Ant Media Server and lastly P2P communication by using Ant Media Server as a signaling server. Anyway, no need to say too many things let's make our hands dirty. 
 
 ### Download the WebRTC Native Android SDK
 We provide WebRTC Native Android SDK to [Ant Media Server Enterprise](https://antmedia.io) users for free. Please [keep in touch](https://antmedia.io) for getting WebRTC Native Android SDK. As a result, download the SDK and open it to a directory that we will import it to Android App Project
     
 ## Creating Android Project
+ 
 ### Open Android Studio and Create a New Android Project
 Just Click **`File > New > New Project`** . A window should open as shown below for the project details. Fill the form according to your Organization and Project Name
 <img alt="Create Android Studio Project For WebRTC Native Android SDK" src="https://antmedia.io/wp-content/uploads/2018/07/Screen-Shot-2018-07-27-at-08.05.59.png" width="800px" />
@@ -17,6 +19,10 @@ Lastly Choose **`Empty Activity`** in the next window
 Let the default settings for activity name and layout. Click Next and finish creating the project.
 
 ## Import WebRTC SDK to Android Project 
+
+> * Add the other import way(Import as AAR) as well.   
+
+
 After creating the project. Let's import the WebRTC Android SDK to the project. For doing that click
 **`File > New > Import Module`** . Choose the directory of the WebRTC Android SDK and click the Finish button.
 <img alt="Import Native WebRTC Android SDK" src="https://antmedia.io/wp-content/uploads/2018/07/Screen-Shot-2018-07-27-at-08.11.49.png" width="800px" />
