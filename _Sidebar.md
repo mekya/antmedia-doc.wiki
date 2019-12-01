@@ -34,7 +34,7 @@
   * Android SDK
   * iOS SDK
 * [Security](Security-Documentation)
-  * [Stream Security](Stream-Security-Documentation)
+  * [-Stream Security](Stream-Security-Documentation)
   * [SSL Setup for Ant Media Server](SSL-Setup)
   * [REST API Security](REST-API-Security-Documentation)
 * Integration with your Project
