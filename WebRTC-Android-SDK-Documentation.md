@@ -1,3 +1,4 @@
+> * Add the other import way(Import as AAR) as well.   
 
 WebRTC Native Android SDK lets developers build their own native WebRTC applications that with just some clicks. WebRTC Android SDK has built-in functions such as publishing to Ant Media Server for one-to-many streaming, playing a stream in Ant Media Server and lastly P2P communication by using Ant Media Server as a signaling server. Anyway, no need to say too many things let's make our hands dirty. 
 
@@ -19,9 +20,6 @@ Lastly Choose **`Empty Activity`** in the next window
 Let the default settings for activity name and layout. Click Next and finish creating the project.
 
 ## Import WebRTC SDK to Android Project 
-
-> * Add the other import way(Import as AAR) as well.   
-
 
 After creating the project. Let's import the WebRTC Android SDK to the project. For doing that click
 **`File > New > Import Module`** . Choose the directory of the WebRTC Android SDK and click the Finish button.
