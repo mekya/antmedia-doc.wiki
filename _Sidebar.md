@@ -9,13 +9,13 @@
     * [Teradek Vidiu Pro](Teradek-Publishing)
     * Mobile App
   * [Re-streaming](Re-streaming)
-    * [RTMP/HLS/RTSP](External-Stream-Sources)
-    * [IP Camera](IP-Camera)
+    * [-RTMP/HLS/RTSP](External-Stream-Sources)
+    * [-IP Camera](IP-Camera)
 * [Playing Live Streams](Playing-Live-Streams)
   * [WebRTC Playing](WebRTC-Playing)
   * HLS Playing
   * Embedded Web Player
-* [Conference Call](WebRTC-Conference-Call)
+* [-Conference Call](WebRTC-Conference-Call)
 * [Peer to Peer Call](How-to-Create-Own-WebRTC-Peer-to-Peer-Communication)
 * [Adaptive Bitrate(Multi-Bitrate) Streaming](Adaptive-Bitrate-Streaming)
 * Video on Demand Streaming
