@@ -22,9 +22,9 @@
 * Video on Demand Streaming
 * Simulcasting to Social Media Channels
 * Clustering & Scaling
-  * [Generic Installation](Scaling-and-Load-Balancing)
-  * [Installation in AWS](Scaling-with-AWS)
-  * [Installation in Azure](Scaling-with-Azure)
+  * [-Generic Installation](Scaling-and-Load-Balancing)
+  * [-Installation in AWS](Scaling-with-AWS)
+  * [-Installation in Azure](Scaling-with-Azure)
 * [WebRTC SDKs](WebRTC-SDKs)
   * [JavaScript SDK](WebRTC-JavaScript-SDK-Documentation)
   * [Android SDK](WebRTC-Android-SDK-Documentation)
