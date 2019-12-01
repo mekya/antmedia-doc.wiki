@@ -73,4 +73,4 @@ var webRTCAdaptor = new WebRTCAdaptor(
 
 You can analyze and follow the [Peer to Peer Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html) in the Github also.
 
-We hope this tutorial will give an idea about WebRTC Peer to Peer Communication applications. You can analyze the [source code of the example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html).  If you have a question, please let us know through contact@antmedia.io
+We hope this tutorial will give an idea about WebRTC Peer to Peer Communication applications.
