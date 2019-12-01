@@ -1,19 +1,24 @@
-This guide explains how to control Stream Security on Ant Media Server. Briefly, our stream security procedures are; Accept Undefined Streams, One Time Token Control in Streaming Sources, CORS Filter in Streaming Sources, Hash-Based Token in Streaming Sources, Publisher IP Filter. 
+This guide explains stream security options in Ant Media Server. Briefly, Stream Security options are; 
+1. Enable/Disable Accepting Undefined Streams
+2. One Time Token Control
+3. CORS Filter 
+4. Hash-Based Token
+5. Publisher IP Filter. 
 
-## 1- Accept Undefined Streams
+## 1. Enable/Disable Accepting Undefined Streams
 
-> Accept Undefined Streams feature is available for later versions of the 1.3.4+ version.
+This setting shortly is checking if live stream is registered in Ant Media Server.
 
-This setting shortly; Checking Live Stream is registered in Ant Media Server.
-
-For example: If Stream Publishing enabled Allow All option, everyone can send Live Streaming(RTMP, WebRTC or etc) in Ant Media Server. If Stream Publishing enabled Allow Only In Database option, only registered streaming accept Ant Media Server. Registered mean, Dashboard/App/Live Streams/New Live Streams.
+For example: If Ant Media Server accepts undefined streams, it accepts any incoming streams. If accepting undefined Streams is disabled, only streams with their stream id in the database are being accepted by Ant Media Server.
 
 You can find in more detail in here 
+> TODO: Please give the new configuration file. Not the old one. 
+ 
 http://docs.antmedia.io/en/latest/Configurations.html#settings-file-under-applications settings.acceptOnlyStreamsInDataStore value
 
-## 2- One Time Token Control in Streaming Sources
+> Please also show the related web panel screen for this setting
 
-> Token Control feature is available for later versions of the 1.5.0+ version.
+## 2. One Time Token Control 
 
 One Time Token Control feature usage is in Dashboard / Application(LiveApp or etc.) / Publish/Play with One-time Tokens section.
 
@@ -55,7 +60,7 @@ If One-Time Token control option is active, then all publish and play requests s
     token : "tokenId",
     }
 
-## 3- CORS Filter in Streaming Sources
+## 3. CORS Filter
 
 CORS(Cross-Origin Resource Sharing) Filter is active by default.
 
@@ -69,7 +74,7 @@ If you remove CORS Filters in root, you should remove CORS Filters section in Se
 
 > If you remove CORS Filter, everyone can use your resources (m3u8, mp4 or etc) files and URL’s
 
-## 4- Hash-Based Token in Streaming Sources
+## 4. Hash-Based Token
 
 > Hash-Based Token feature is available for later versions of the 1.6.2+ version.
 
