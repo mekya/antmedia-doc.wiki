@@ -1,7 +1,7 @@
 # DB Based Clustering and Autoscaling
 
 > - No need to do emphasize DB Based Clustering. Because we only support DB based now. Please remove DB terms
-> - Please give a simple explanation about the contents and give table of contents. 
+> - Please give a simple explanation about the content of the doc and give table of contents. 
 >    1. Installing MongoDB
 >    2. Changing instances mode to Cluster
 >    3. Installing Load Balancer 
