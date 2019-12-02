@@ -47,8 +47,8 @@
   * [GPU](GPU) 
     * [Driver Installation](GPU-Driver-Installation)
     * [Docker GPU Installation](Docker-GPU-Installation)
-  * [Server Configuration](Ant-Media-Server-Configurations-and-Application-Documentation) 
-  * App Configuration
+  * [Server Configuration](Ant-Media-Server-Server-Configuration-Documentation) 
+  * [App Configuration](Ant-Media-Server-App-Configuration-Documentation)
 * Load Testing
 
 ## Reference
