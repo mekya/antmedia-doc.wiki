@@ -1,7 +1,4 @@
-> - Please remove the blog post related stuff because this is not a blog post
-> 
-
-In this blog post, we’re going to tell how to setup a Scalable Ant Media Server Cluster in Amazon Web Services. This solution that really cut the costs for projects that need scalable ultra low latency streaming. Let me explain how. Assume that your project needs scalable ultra low latency streaming. There are a few options to start.
+We’re going to tell how to setup a Scalable Ant Media Server Cluster in Amazon Web Services. This solution that really cut the costs for projects that need scalable ultra low latency streaming. Let me explain how. Assume that your project needs scalable ultra low latency streaming. There are a few options to start.
 
 * Implement your own ultra low latency solution.
 * Use one of the [ Platform as a Service (PaaS)](https://en.wikipedia.org/wiki/Platform_as_a_service) solutions.
