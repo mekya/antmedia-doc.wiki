@@ -47,7 +47,6 @@ Add following lines
 
 save and close file.
 
-### explanation
 360,800000,64000 > Resolution height,Video bitrate per second, Audio bitrate per second
 240,500000,32000 > Resolution height,Video bitrate per second, Audio bitrate per second
 
