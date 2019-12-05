@@ -28,6 +28,7 @@ Ant Media Server supports adaptive streaming in both WebRTC and HLS formats. On 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/abs.png)
 
 > **Note :** Adaptive streaming detects the bandwidth and CPU capacity of the device and adjusts the streaming rate and video quality appropriately. Therefore it will be high cpu load. We recommend to use GPU.
+
 > Quick Link: [Learn How to Enable GPU for Ant Media Server](GPU)  
 
 The configuration above will create videos at 1080p, 720p and 360p resolutions if the incoming stream’S resolution is higher than 1080p. If the incoming stream's resolution is 480p, then 480p and 360p versions of the stream will be created on the fly.
@@ -46,7 +47,7 @@ Add following lines
 
 save and close file.
 
-### settings.encoderSettingsString explanation
+### explanation
 360,800000,64000 > Resolution height,Video bitrate per second, Audio bitrate per second
 240,500000,32000 > Resolution height,Video bitrate per second, Audio bitrate per second
 
