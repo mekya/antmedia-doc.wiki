@@ -16,11 +16,11 @@ To set up the apt repository for stable nginx packages, run the following comman
 echo "deb http://nginx.org/packages/`lsb_release -d | awk '{print $2}' | tr '[:upper:]' '[:lower:]'` `lsb_release -cs` nginx" \
     | sudo tee /etc/apt/sources.list.d/nginx.list
 ```
-Next, import an official nginx signing key so apt could verify the packages authenticity:
+import an official nginx signing key
 
 `curl -fsSL https://nginx.org/keys/nginx_signing.key | sudo apt-key add -`
 
-To install nginx, run the following commands
+run the following commands to install nginx
 ```
 apt update 
 apt install nginx -y
@@ -33,7 +33,7 @@ certbot --nginx -d yourdomain.com -d www.yourdomain.com
 # edit crontab file
 crontab -e
 
-## renew certificate each 80 days.
+## add below line to renew certificate each 80 days.
 `0 0 */80 * * root certbot -q renew --nginx`
 
 ## Configure NGINX as a Load Balancer
