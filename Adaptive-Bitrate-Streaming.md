@@ -25,7 +25,7 @@ Ant Media Server supports adaptive streaming in both WebRTC and HLS formats. On 
 ### 1. Web Panel
 * `App > Settings > Adaptive Bitrate`
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/abssettings_2.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/abs.png)
 
 ## TODO: Görselde bu kadar çok adaptive bitrate eklemeyelim. Bunu görenler direk bu kadar eklerler sonra çok 
 ## CPU tüketir derler. Bir veya iki tane ekleyelim. Bir yerede adaptive bitrate çok kaynak tüketen bir işlem 
