@@ -2,8 +2,6 @@
 
 Nginx started out as a open source web server designed for maximum performance and stability. Today, however, it also serves as a reverse proxy, HTTP load balancer, and email proxy for IMAP, POP3, and SMTP.
 
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/ams_nginx_lb.png)
-
 > This document compatible all debian based os (Debian, Ubuntu etc.)
 
 ## Nginx Installation
@@ -145,7 +143,7 @@ server {
 ```
 Save and close that file.
 
-On our server, we have to remove the symbolic link to default, in the /etc/nginx/sites-enabled folder. Do this with the command:
+On our server, we have to remove the symbolic link to default, in the /etc/nginx/sites-enabled folder.
 
 `sudo rm /etc/nginx/sites-enabled/default`
 
