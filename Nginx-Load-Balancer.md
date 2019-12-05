@@ -6,38 +6,38 @@ Nginx started out as a open source web server designed for maximum performance a
 
 ##Nginx Installation
 
-sudo apt install curl ca-certificates lsb-release -y
+`sudo apt install curl ca-certificates lsb-release -y`
 
-echo "deb http://nginx.org/packages/ubuntu `lsb_release -cs` nginx" \
-    | sudo tee /etc/apt/sources.list.d/nginx.list
+`echo "deb http://nginx.org/packages/ubuntu `lsb_release -cs` nginx" \
+    | sudo tee /etc/apt/sources.list.d/nginx.list`
     
-curl -fsSL https://nginx.org/keys/nginx_signing.key | sudo apt-key add -
-
+`curl -fsSL https://nginx.org/keys/nginx_signing.key | sudo apt-key add -`
+```
 apt update 
 apt install nginx -y
-
+```
 ## Let's Encrypt for Nginx SSL Termination
-
+```
 apt install certbot python-certbot-nginx
 certbot --nginx -d yourdomain.com -d www.yourdomain.com
-
+```
 # edit crontab file
 crontab -e
 
 # renew certificate each 80 days.
-0 0 */80 * * root certbot -q renew --nginx
+`0 0 */80 * * root certbot -q renew --nginx`
 
 ## Configure NGINX as a Load Balancer
 
 #Backup default nginx configuration
-mv /etc/nginx/nginx.conf{,_bck}
+`mv /etc/nginx/nginx.conf{,_bck}`
 
 create new a nginx.conf file with your favorite editor
 
-vim /etc/nginx/nginx.conf
+`vim /etc/nginx/nginx.conf`
 
 In that file, copy the following contents
-
+```
 # rtmp stream configuration
 stream {
     upstream stream_backend {
@@ -128,12 +128,13 @@ server {
 
     include /etc/nginx/conf.d/*.conf;
 }
-
+```
 #Check your configuration for any Error using the following command.
 
-nginx -t
+`nginx -t`
 
 #And Finally Enable and Restart nginx service
-
+```
 systemctl enable nginx
 systemctl restart nginx
+```
