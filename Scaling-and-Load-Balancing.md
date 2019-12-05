@@ -6,7 +6,6 @@
 >    2. Changing instances mode to Cluster
 >    3. Installing Load Balancer 
 
-### Enable DB Based Cluster Mode
 
 To run Ant Media Server in DB Based Clustering please follow these steps.
 
