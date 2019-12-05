@@ -25,7 +25,7 @@ run the following commands to install nginx
 apt update 
 apt install nginx -y
 ```
-## Let's Encrypt for Nginx SSL Termination
+### Let's Encrypt for Nginx SSL Termination
 run the following commands to install certbot
 ```
 apt install certbot python-certbot-nginx
@@ -34,15 +34,15 @@ run the following commands to create certificate
 ```
 certbot --nginx -d yourdomain.com -d www.yourdomain.com
 ```
-## edit crontab file
+### edit crontab file
 crontab -e
 
-## add below line to renew certificate each 80 days.
+### add below line to renew certificate each 80 days.
 `0 0 */80 * * root certbot -q renew --nginx`
 
 ## Configure NGINX as a Load Balancer
 
-#Backup default nginx configuration
+### Backup default nginx configuration
 `mv /etc/nginx/nginx.conf{,_bck}`
 
 create new a nginx.conf file with your favorite editor
@@ -149,11 +149,11 @@ On our server, we have to remove the symbolic link to default, in the /etc/nginx
 
 `sudo rm /etc/nginx/sites-enabled/default`
 
-#Check your configuration for any Error using the following command.
+### Check your configuration for any Error using the following command.
 
 `nginx -t`
 
-#And Finally Enable and Restart nginx service
+### And Finally Enable and Restart nginx service
 ```
 systemctl enable nginx
 systemctl restart nginx
