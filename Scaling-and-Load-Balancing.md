@@ -1,4 +1,4 @@
-# DB Based Clustering and Autoscaling
+# Clustering and Autoscaling
 
 > - No need to do emphasize DB Based Clustering. Because we only support DB based now. Please remove DB terms
 > - Please give a simple explanation about the content of the doc and give table of contents. 
@@ -32,9 +32,7 @@ sudo apt-get install -y mongodb-org
 
 `sudo /usr/local/antmedia/change_server_mode.sh standalone`
 
-# Autoscaling
-
-> This is not actually Auto-Scaling. This is scaling. 
+# Scaling
 
 * As new Ant Media Server instances started in DB Based Cluster mode, they are automatically added to the cluster. You can check nodes from Management Console.
 
