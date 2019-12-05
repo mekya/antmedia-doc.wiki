@@ -4,6 +4,8 @@ Nginx started out as a open source web server designed for maximum performance a
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/ams_nginx_lb.png)
 
+> This document compatible all debian based os (Debian, Ubuntu etc.)
+
 ## Nginx Installation
 
 `sudo apt install curl ca-certificates lsb-release -y`
@@ -91,22 +93,23 @@ server {
 #https configuration
     server {
 	listen 443 ssl;
-	ssl_certificate /etc/letsencrypt/live/ant1.murat.ws/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/ant1.murat.ws/privkey.pem;
-    #ssl security
-    ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
-    ssl_ciphers         HIGH:!aNULL:!MD5;
-    ssl_prefer_server_ciphers  on;
-    ssl_session_cache    shared:SSL:10m; # a 1mb cache can hold about 4000 sessions, so we can hold 40000 sessions
-    ssl_session_timeout  24h;
-	server_name ant1.murat.ws;
-    location / {
-        proxy_pass http://ams_backend;
+	ssl_certificate /etc/letsencrypt/live/yourdomain.com/fullchain.pem;
+        ssl_certificate_key /etc/letsencrypt/live/yourdomain.com/privkey.pem;
+        #ssl security
+        ssl_protocols       TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers         HIGH:!aNULL:!MD5;
+        ssl_prefer_server_ciphers  on;
+        ssl_session_cache    shared:SSL:10m;
+        ssl_session_timeout  24h;
+	server_name yourdomain.com;
+
+        location / {
+            proxy_pass http://ams_backend;
 	    proxy_http_version 1.1;
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header Host $host;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection "Upgrade";
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header Host $host;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection "Upgrade";
                 }
     }
     include       /etc/nginx/mime.types;
