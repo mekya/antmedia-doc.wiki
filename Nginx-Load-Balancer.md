@@ -4,7 +4,7 @@ Nginx started out as a open source web server designed for maximum performance a
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/ams_nginx_lb.png)
 
-##Nginx Installation
+## Nginx Installation
 
 `sudo apt install curl ca-certificates lsb-release -y`
 
@@ -24,7 +24,7 @@ certbot --nginx -d yourdomain.com -d www.yourdomain.com
 # edit crontab file
 crontab -e
 
-# renew certificate each 80 days.
+## renew certificate each 80 days.
 `0 0 */80 * * root certbot -q renew --nginx`
 
 ## Configure NGINX as a Load Balancer
