@@ -7,13 +7,20 @@ Nginx started out as a open source web server designed for maximum performance a
 > This document compatible all debian based os (Debian, Ubuntu etc.)
 
 ## Nginx Installation
+Install the prerequisites:
 
 `sudo apt install curl ca-certificates lsb-release -y`
 
-`echo "deb http://nginx.org/packages/ubuntu `lsb_release -cs` nginx" \
-    | sudo tee /etc/apt/sources.list.d/nginx.list`
-    
+To set up the apt repository for stable nginx packages, run the following command:
+```
+echo "deb http://nginx.org/packages/`lsb_release -d | awk '{print $2}' | tr '[:upper:]' '[:lower:]'` `lsb_release -cs` nginx" \
+    | sudo tee /etc/apt/sources.list.d/nginx.list
+```
+Next, import an official nginx signing key so apt could verify the packages authenticity:
+
 `curl -fsSL https://nginx.org/keys/nginx_signing.key | sudo apt-key add -`
+
+To install nginx, run the following commands
 ```
 apt update 
 apt install nginx -y
