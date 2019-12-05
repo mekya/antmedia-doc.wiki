@@ -132,6 +132,12 @@ server {
     include /etc/nginx/conf.d/*.conf;
 }
 ```
+Save and close that file.
+
+On our server, we have to remove the symbolic link to default, in the /etc/nginx/sites-enabled folder. Do this with the command:
+
+`sudo rm /etc/nginx/sites-enabled/default`
+
 #Check your configuration for any Error using the following command.
 
 `nginx -t`
