@@ -7,7 +7,7 @@ Nginx started out as a open source web server designed for maximum performance a
 > This document compatible all debian based os (Debian, Ubuntu etc.)
 
 ## Nginx Installation
-Install the prerequisites:
+Install the prerequisites
 
 `sudo apt install curl ca-certificates lsb-release -y`
 
@@ -26,11 +26,15 @@ apt update
 apt install nginx -y
 ```
 ## Let's Encrypt for Nginx SSL Termination
+run the following commands to install certbot
 ```
 apt install certbot python-certbot-nginx
+```
+run the following commands to create certificate
+```
 certbot --nginx -d yourdomain.com -d www.yourdomain.com
 ```
-# edit crontab file
+## edit crontab file
 crontab -e
 
 ## add below line to renew certificate each 80 days.
