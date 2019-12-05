@@ -44,8 +44,8 @@ In that file, copy the following contents
 stream {
     upstream stream_backend {
 	hash least_conn;
-        server 54.37.76.229:1935;
-        server 54.37.77.226:1935;
+        server AMS1_SERVER:1935;
+        server AMS2_SERVER:1935;
     }
     
     
@@ -78,8 +78,8 @@ http {
     #backend conf.
     upstream ams_backend {
 	hash least_conn;
-        server 54.37.76.229:5080;
-        server 54.37.77.226:5080;
+        server AMS1_SERVER:5080;
+        server AMS2_SERVER:5080;
     }
 
 #redirect all http requests to https
