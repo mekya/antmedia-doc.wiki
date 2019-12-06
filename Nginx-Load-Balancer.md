@@ -3,6 +3,10 @@
 Nginx started out as a open source web server designed for maximum performance and stability. Today, however, it also serves as a reverse proxy, HTTP load balancer, and email proxy for IMAP, POP3, and SMTP.
 
 > This document compatible all debian based os (Debian, Ubuntu etc.)
+## Installation Steps
+1. Install Nginx
+2. Install LetsEncrypt
+3. Nginx Load balancer with ssl termination
 
 ## Nginx Installation
 > We prefer to install latest nginx version
