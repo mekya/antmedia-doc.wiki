@@ -19,7 +19,6 @@ If the IP cameras are reachable and configured correctly, Ant Media Server start
 
 Watch the IP Camera, just click the Play button on Actions.
 
-# TODO: Change the screenshot with a more realistic IP Camera Stream
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/watchipcamera.png)
 
 ## Record IP Camera Streams
