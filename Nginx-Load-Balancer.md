@@ -5,6 +5,7 @@ Nginx started out as a open source web server designed for maximum performance a
 > This document compatible all debian based os (Debian, Ubuntu etc.)
 
 ## Nginx Installation
+> We prefer to install latest nginx version
 Install the prerequisites
 
 `sudo apt install curl ca-certificates lsb-release -y`
