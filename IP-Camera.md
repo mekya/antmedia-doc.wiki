@@ -13,14 +13,14 @@ You can also use `Auto-Discovery` feature! If IP cameras and Ant Media Server ar
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/addipcamera.png)
 
-# TODO: Add auto-discovery screenshot?
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/autodiscovery.png)
 
 If the IP cameras are reachable and configured correctly, Ant Media Server starts the pull live streams from them. You can see its status on the management panel.
 
 Watch the IP Camera, just click the Play button on Actions.
 
 # TODO: Change the screenshot with a more realistic IP Camera Stream
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/watchipcameras.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/watchipcamera.png)
 
 ## Record IP Camera Streams
 
