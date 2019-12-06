@@ -55,7 +55,7 @@ https://your-domain-address.com:5443/WebRTCAppEE/index.html
 WebRTC Play page:
 https://your-domain-address.com:5443/WebRTCAppEE/player.html
 
-> Note: You should care, publish and play pages stream names are same.
+> Note: Don't forget that the stream names on the publish and play pages should be the same.
 
 **Conclusion:**
 
