@@ -6,6 +6,7 @@ Nginx started out as a open source web server designed for maximum performance a
 
 ## Nginx Installation
 > We prefer to install latest nginx version
+
 Install the prerequisites
 
 `sudo apt install curl ca-certificates lsb-release -y`
