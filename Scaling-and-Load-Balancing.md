@@ -38,7 +38,7 @@ db.createUser(
 
 sed -i 's/#security:/security:\n  authorization: "enabled"/g' /etc/mongod.conf
 
-4. Finally restart mongodb service
+4. Finally restart mongod service
 
 systemctl restart mongod
 
