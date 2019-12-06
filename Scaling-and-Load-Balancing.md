@@ -17,6 +17,33 @@ sudo apt-get update
 sudo apt-get install -y mongodb-org
 ```
 * Set bind_ip value as 0.0.0.0 in /etc/mongod.conf file to let all connections to the MongoDB.
+
+> 0.0.0.0 that means "listen on every available network interface" If you dont have a firewall, you will accept all connection from everywhere to your mongodb server. We recommend to put on following commands.
+
+```
+1. run mongo command on terminal
+mongo 
+
+2. Run the following query to create admin user and password (please change user and pwd lines)
+
+db.createUser(
+  {
+    user: "superadmin",
+    pwd: "admin",
+    roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+  }
+)
+
+3. Run the following command 
+
+sed -i 's/#security:/security:\n  authorization: "enabled"/g' /etc/mongod.conf
+
+4. Finally restart mongodb service
+
+systemctl restart mongod
+
+```
+
 * Restart Mongodb and make sure that you can connect to the MongoDB with something like `sudo systemctl restart mongod`
 
 * Make Mongodb start at boot
