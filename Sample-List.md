@@ -70,7 +70,7 @@ You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/conf
     For example:
     https://domain-name.com:5443/WebRTCAppEE/conference.html
 
-You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/conference.html). For detailed information, please follow the [link](WebRTC-Conference-Call).
+You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/conference.html). For technical detailed information, please follow the [link](WebRTC-Conference-Call).
 
 ### WebRTC Peer to Peer
 
@@ -80,7 +80,7 @@ You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/peer
     For example:
     https://domain-name.com:5443/WebRTCAppEE/peer.html
 
-You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/peer.html). For detailed information, please follow the [link](WebRTC-Peer-to-Peer-Communication).
+You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/peer.html). For technical detailed information, please follow the [link](WebRTC-Peer-to-Peer-Communication).
 
 **Conclusion**
 
