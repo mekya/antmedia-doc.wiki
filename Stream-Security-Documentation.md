@@ -11,12 +11,12 @@ This setting shortly is checking if live stream is registered in Ant Media Serve
 
 For example: If Ant Media Server accepts undefined streams, it accepts any incoming streams. If accepting undefined Streams is disabled, only streams with their stream id in the database are being accepted by Ant Media Server.
 
-You can find in more detail in here 
-> TODO: Please give the new configuration file. Not the old one. 
- 
-http://docs.antmedia.io/en/latest/Configurations.html#settings-file-under-applications settings.acceptOnlyStreamsInDataStore value
+You can find in more detail in [here](Application-Configuration-Documentation)
+<!-- > TODO: Please give the new configuration file. Not the old one. -->
 
-> TODO: Please also show the related web panel screen for this setting
+<!-- > TODO: Please also show the related web panel screen for this setting -->
+
+![](https://antmedia.io/wp-content/uploads/2019/12/antmedia-dashboard-accept-undefined-streams.png)
 
 ## 2. One Time Token Control 
 
