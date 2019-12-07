@@ -4,9 +4,9 @@ Ant Media Server applications have Sample pages for solutions to different needs
 
 * WebRTC Video/Audio Publish
 * WebRTC Video/Audio Play
+* WebRTC Publish with Camera
 * WebRTC Audio Publish
 * WebRTC Audio Play
-* WebRTC Publish with Camera
 * WebRTC Conference 
 * WebRTC Peer to Peer
 
@@ -32,6 +32,16 @@ You can access this file in [AMS-DIR]/webapps/application(LiveApp or etc.)/playe
 
 You can analyze the WebRTC Video/Audio play example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/player.html).
 
+### WebRTC Publish with Camera
+
+You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/camera_plus_screen.html
+
+    https://domain-name.com:5443/application/camera_plus_screen.html
+    For example:
+    https://domain-name.com:5443/WebRTCAppEE/camera_plus_screen.html
+
+You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/camera_plus_screen.html).
+
 ### WebRTC Audio Publish
 
 You can access this file in [AMS-DIR]/webapps/application(LiveApp or etc.)/audio_publish.html
@@ -52,16 +62,6 @@ You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/audi
 
 You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/audio_player.html).
 
-### WebRTC Publish with Camera
-
-You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/camera_plus_screen.html
-
-    https://domain-name.com:5443/application/camera_plus_screen.html
-    For example:
-    https://domain-name.com:5443/WebRTCAppEE/camera_plus_screen.html
-
-You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/camera_plus_screen.html).
-
 ### WebRTC Conference 
 
 You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/conference.html
@@ -70,7 +70,7 @@ You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/conf
     For example:
     https://domain-name.com:5443/WebRTCAppEE/conference.html
 
-You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/conference.html).
+You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/conference.html). For detailed information, please follow the [link](WebRTC-Conference-Call).
 
 ### WebRTC Peer to Peer
 
@@ -80,7 +80,7 @@ You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/peer
     For example:
     https://domain-name.com:5443/WebRTCAppEE/peer.html
 
-You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/peer.html).
+You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/peer.html). For detailed information, please follow the [link](WebRTC-Peer-to-Peer-Communication).
 
 **Conclusion**
 
