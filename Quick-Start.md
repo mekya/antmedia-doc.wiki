@@ -1,4 +1,4 @@
-Quick start guide to get you set up Ant Media Server and try Ultra-Low Latency in few mins. For a step-by-step guide, please follow the steps below. 
+Quick start guide to get you set up Ant Media Server and try Ultra-Low Latency in few mins. Please follow the steps below. 
 
 > This documentation is for the Ubuntu Linux distribution.
 
@@ -33,6 +33,8 @@ Install Ant Media Server with an install script as follows.
     For example:
     sudo ./install_ant-media-server.sh ant-media-server-enterprise-1.9.0-20191127_1810.zip
 
+> Installation script and AMS file should be same folder.
+
 ### Step - 4 - Install SSL in your Ant Media Server domain
 
 Go to the folder where Ant-Media-Server is installed. Default directory is /usr/local/antmedia
@@ -54,6 +56,8 @@ https://your-domain-address.com:5443/WebRTCAppEE/index.html
 
 WebRTC Play page:
 https://your-domain-address.com:5443/WebRTCAppEE/player.html
+
+![](https://i1.wp.com/antmedia.io/wp-content/uploads/2018/04/webrtc_low_latency.jpeg)
 
 > Note: Don't forget that the stream names on the publish and play pages should be the same.
 
