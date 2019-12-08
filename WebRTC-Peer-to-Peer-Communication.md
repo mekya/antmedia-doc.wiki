@@ -1,7 +1,8 @@
-1. How to join room
-2. How to leave room
-3. Turn on / turn off camera , mute/unmute mic
-4. TURN server may be required for P2P.  Coturn can be used
+1. Prepare the HTML Page
+2. How to join room
+3. How to leave room
+4. Turn on / turn off camera , mute/unmute mic
+5. TURN server may be required for P2P.  Coturn can be used
 
 You can implement a WebRTC Peer to Peer (1-1) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
 
