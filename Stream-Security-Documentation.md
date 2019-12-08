@@ -16,15 +16,15 @@ You can find in more detail in [here](Application-Configuration-Documentation)
 
 <!-- > TODO: Please also show the related web panel screen for this setting -->
 
-![](https://antmedia.io/wp-content/uploads/2019/12/antmedia-dashboard-accept-undefined-streams.png)
+![Accepting Undefined Streams](https://antmedia.io/wp-content/uploads/2019/12/antmedia-dashboard-accept-undefined-streams.png)
 
 ## 2. One Time Token Control 
 
 One Time Token Control feature usage is in Dashboard / Application(LiveApp or etc.) / Publish/Play with One-time Tokens section.
 
-> TODO: Please make screenshot has a larger view. It's not being understandable where it's
+<!-- > TODO: Please make screenshot has a larger view. It's not being understandable where it's -->
 
-![One Time Token](https://antmedia.io/wp-content/uploads/2019/03/One-time-token-in-AMS.png)
+![One Time Token](https://antmedia.io/wp-content/uploads/2019/12/antmedia-dashboard-publish-one-time-token.png)
 
 By enabling this option, one-time tokens are required for publishing and playing. Publish/Play requests without tokens will not be streamed.
 
@@ -42,17 +42,17 @@ If One-Time Token control is enabled, then all publish and play requests should 
 
 **-Playing usage:** Again the token parameter should be inserted to play WebSocket message. Also please have a look at the principles described in the [WebRTC playing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#playing-webrtc-stream).
 
-> TODO: Please tell or give link how to get token from Ant Media Server
-> TODO: Please give the JavaScript method for that. Don't give from reference
+<!--> TODO: Please tell or give link how to get token from Ant Media Server -->
+<!-- > TODO: Please give the JavaScript method for that. Don't give from reference -->
 
-Secure WebSocket: wss://SERVER_NAME:5443/WebRTCAppEE/websocket
+    Secure WebSocket: wss://SERVER_NAME:5443/WebRTCAppEE/websocket
     WebSocket without Secure: ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 
     {
     command : "play",
     streamId : "stream1",
     token : "tokenId",
-}
+    }
 
 **-Publishing usage:** Again the token parameter should be inserted to WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
 
@@ -70,7 +70,7 @@ Secure WebSocket: wss://SERVER_NAME:5443/WebRTCAppEE/websocket
 
 ## 3. CORS Filter
 
-CORS(Cross-Origin Resource Sharing) Filter is enabled and accepts request from everywhere by default.
+CORS(Cross-Origin Resource Sharing) Filter is enabled and accepts requests from everywhere by default.
 
 > TODO: It does not make sense to remove CORS filter. It should be customized. 
 
