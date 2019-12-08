@@ -1,4 +1,4 @@
-1. Prepare the HTML Page
+1. [Prepare the HTML Page](#1-prepare-the-html-page)
 2. How to join room
 3. How to leave room
 4. Turn on / turn off camera , mute/unmute mic
