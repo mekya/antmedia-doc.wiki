@@ -1,9 +1,9 @@
 This guide explains stream security options in Ant Media Server. Briefly, Stream Security options are; 
-1. Enable/Disable Accepting Undefined Streams
-2. One Time Token Control
-3. CORS Filter 
-4. Hash-Based Token
-5. Publisher IP Filter. 
+1. [Enable/Disable Accepting Undefined Streams](#1-enabledisable-accepting-undefined-streams)
+2. [One Time Token Control](#2-one-time-token-control)
+3. [CORS Filter](#3-cors-filter) 
+4. [Hash-Based Token](#4-hash-based-token)
+5. [Publisher IP Filter](#5-publisher-ip-filter)
 
 ## 1. Enable/Disable Accepting Undefined Streams
 
@@ -29,6 +29,19 @@ One Time Token Control feature usage is in Dashboard / Application(LiveApp or et
 By enabling this option, one-time tokens are required for publishing and playing. Publish/Play requests without tokens will not be streamed.
 
 If One-Time Token control is enabled, then all publish and play requests should be sent with a token parameter.
+
+**Create a Token in Publish&Play Scenario**
+
+The Server creates tokens with [getToken](https://github.com/ant-media/Ant-Media-Server/blob/master/src/main/java/io/antmedia/rest/BroadcastRestService.java#L723) Rest Service getting streamId, expireDate and type parameters with query parameters. Service returns tokenId and other parameters. It is important that streamId and type parameters should be defined properly. Because tokenId needs to match with both streamId and type.
+
+The sample token creation service URL in Publish Scenario:
+
+    http://[IP_Address]:5080/<Application_Name>/rest/broadcast/getToken?id=<Stream_Id>&expireDate=<Expire_Date>&type=publish
+
+The sample token creation service URL in Play Scenario:
+
+    http://[IP_Address]:5080/<Application_Name>/rest/broadcast/getToken?id=<Stream_Id>&expireDate=<Expire_Date>&type=play
+
 
 **RTMP URL usage:**
 
@@ -56,9 +69,9 @@ If One-Time Token control is enabled, then all publish and play requests should 
 
 **-Publishing usage:** Again the token parameter should be inserted to WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
 
-> TODO: Please tell or give link how to get token from Ant Media Server
+<!-- > TODO: Please tell or give link how to get token from Ant Media Server
 > TODO: Please give the JavaScript method for that. Don't give from reference
-
+-->
     Secure WebSocket: wss://SERVER_NAME:5443/WebRTCAppEE/websocket
     WebSocket without Secure: ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 
@@ -72,25 +85,61 @@ If One-Time Token control is enabled, then all publish and play requests should 
 
 CORS(Cross-Origin Resource Sharing) Filter is enabled and accepts requests from everywhere by default.
 
-> TODO: It does not make sense to remove CORS filter. It should be customized. 
+<!-- > TODO: It does not make sense to remove CORS filter. It should be customized.  -->
 
-If you want to remove CORS Filters in Applications(LiveApp or etc.), you should remove CORS Filters section in ServerFolder / webapps / Application(LiveApp or etc.) / WEB-INF / web.xml
+If you want to customize by yourself CORS Filters in Application, you can access in `SERVER_FOLDER` / `webapps` / `{Application}` / `WEB-INF` / web.xml
 
-> TODO: Don't give image, please copy paste the code. 
+<!-- > TODO: Don't give image, please copy paste the code. 
 ![CORS Filter in Application](https://antmedia.io/wp-content/uploads/2019/03/CORS-Filter-in-Application.png)
+-->
 
-If you remove CORS Filters in root, you should remove CORS Filters section in ServerFolder / webapps / root / WEB-INF / web.xml
+	<filter>
+		<filter-name>CorsFilter</filter-name>
+		<filter-class>io.antmedia.filter.CorsHeaderFilter</filter-class>
+		<init-param>
+		    <param-name>cors.allowed.origins</param-name>
+		    <param-value>*</param-value>
+		 </init-param>
+		 <init-param>
+		 	<param-name>cors.allowed.methods</param-name>
+		 	<param-value>GET,POST,HEAD,OPTIONS,PUT,DELETE</param-value>
+		 </init-param>
+	</filter>
+	<filter-mapping>
+		<filter-name>CorsFilter</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping>
 
-> TODO: Don't give image, please copy paste the code. 
-![CORS Filter in Root](https://antmedia.io/wp-content/uploads/2019/03/CORS-Filter-in-root.png)
+If you want to customize by yourself CORS Filters in Root, you can access in `SERVER_FOLDER` / `webapps` / `root` / `WEB-INF` / web.xml
 
-> If you remove CORS Filter, everyone can use your resources (m3u8, mp4 or etc) files and URL’s
+	<filter>
+		<filter-name>CorsFilter</filter-name>
+		<filter-class>io.antmedia.filter.CorsHeaderFilter</filter-class>
+		<init-param>
+		  <param-name>cors.allowed.origins</param-name>
+		  <param-value>*</param-value>
+		</init-param>
+		<init-param>
+		  <param-name>cors.allowed.methods</param-name>
+		  <param-value>GET,POST,HEAD,OPTIONS,PUT,DELETE</param-value>
+		</init-param>
+	</filter>
+	<filter-mapping>
+		<filter-name>CorsFilter</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping>
+
+<!-- > If you remove CORS Filter, everyone can use your resources (m3u8, mp4 or etc) files and URL’s
 > TODO: This is not true. If there is no CORS filter, browsers does not make request via ajax.  
+-->
+
+> Quick Learn: [Tomcat CORS Filter](https://tomcat.apache.org/tomcat-8.0-doc/api/index.html?org/apache/catalina/filters/CorsFilter.html)
 
 ## 4. Hash-Based Token
 
-Firstly, the settings should be enabled from the settings file of the application.
-> TODO: Please give settings file path of the application. 
+Firstly, settings should be enabled from the settings file of the application in `SERVER_FOLDER` / `webapp` / `{Application}` / `WEB-INF` / `red5-web.properties`
+
+<!-- > TODO: Please give settings file path of the application. -->
 
     settings.hashControlPublishEnabled=false
     settings.hashControlPlayEnabled=false
