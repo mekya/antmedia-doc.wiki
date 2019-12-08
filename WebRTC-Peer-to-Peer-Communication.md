@@ -103,7 +103,7 @@ When a new participant leaves the peer to peer connection, the server sends a no
 
 {
 command : "leave",
-streamId: "streamId"
+streamId: "{streamId}"
 }
 
 ### 3. Turn on / turn off camera , mute/unmute mic
@@ -137,8 +137,8 @@ You can use TURN Server in WebRTC Peer to Peer Connection. If you want to use TU
     'urls' : 'turnServerURL',
     'username' : 'turnServerUsername',
     'credential' : 'turnServerCredential'
-     } ]
-     };
+    } ]
+    };
 
 You can analyze and follow the [Peer to Peer Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html) in the Github also.
 
