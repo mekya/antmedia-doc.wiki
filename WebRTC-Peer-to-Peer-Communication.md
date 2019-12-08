@@ -4,6 +4,11 @@
 > 3. Turn on / turn off camera , mute/unmute mic
 > 4. TURN server may be required for P2P.  Coturn can be used
 
+1. How to join room
+2. How to leave room
+3. Turn on / turn off camera , mute/unmute mic
+4. TURN server may be required for P2P.  Coturn can be used
+
 You can implement a WebRTC Peer to Peer (1-1) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
 
 Firstly, you need Ant Media Server Enterprise Edition in this solution. Also, you need SSL for your Ant Media Server Instance. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
@@ -70,6 +75,42 @@ var webRTCAdaptor = new WebRTCAdaptor(
 ...
 </script>
 ```
+
+### 1. How to join peer to peer connection
+
+When WebRTCAdaptor is initialized successfully, it creates a web socket connection. After a successful connection, the client gets the “initialized” notification from the server. The server basically sends below WebSocket message to the client.
+
+    {
+    command: "notification",
+    definition: "initialized"
+    }
+
+Then clients can send join WebSocket messages to join a peer to peer connection with `join` method. In this example, "join” method performs this operation
+
+    webRTCAdaptor.join(streamId);
+
+join method sends the below WebSocket message to the server.
+
+    {
+    command: "join",
+    streamId: "{streamId}" 
+    }
+
+If join method sends a successful, the server responds below message to the client.
+
+    {
+    command: "notification",
+    definition: "joined"
+    }
+
+### 2. How to leave peer to peer connection
+
+
+
+### 3. Turn on / turn off camera , mute/unmute mic
+
+
+### 4. TURN server may be required for P2P.  Coturn can be used
 
 You can analyze and follow the [Peer to Peer Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html) in the Github also.
 
