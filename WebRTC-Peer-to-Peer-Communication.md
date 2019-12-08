@@ -141,6 +141,8 @@ You can use TURN Server in WebRTC Peer to Peer Connection. If you want to use TU
     } ]
     };
 
-You can analyze and follow the [Peer to Peer Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html) in the Github also.
-
 This tutorial will give an idea about WebRTC Peer to Peer Communication applications.
+
+You can analyze and follow the [Peer to Peer Communication Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html) in the Github also.
+
+You can analyze the example [at the Test Server](https://test.antmedia.io:5443/WebRTCAppEE/peer.html).
