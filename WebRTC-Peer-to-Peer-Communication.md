@@ -10,7 +10,7 @@ Firstly, you need Ant Media Server Enterprise Edition in this solution. Also, yo
 
 > Quick Link: [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
 
-### Prepare the HTML Page
+### 1. Prepare the HTML Page
 
 In this section you need some CSS & JS in HTML pages.
 
@@ -71,7 +71,7 @@ var webRTCAdaptor = new WebRTCAdaptor(
 </script>
 ```
 
-### 1. How to join peer to peer connection
+### 2. How to join peer to peer connection
 
 When WebRTCAdaptor is initialized successfully, it creates a web socket connection. After a successful connection, the client gets the “initialized” notification from the server. The server basically sends below WebSocket message to the client.
 
@@ -98,7 +98,7 @@ If join method sends a successful, the server responds below message to the clie
     definition: "joined"
     }
 
-### 2. How to leave peer to peer connection
+### 3. How to leave peer to peer connection
 
 When a new participant leaves the peer to peer connection, the server sends a notification message so that current participants can stop and remove it. This notification also triggers WebRTCAdaptor callback method for the below WebSocket message is;
 
@@ -107,7 +107,7 @@ command : "leave",
 streamId: "{streamId}"
 }
 
-### 3. Turn on / turn off camera , mute/unmute mic
+### 4. Turn on / turn off camera , mute/unmute mic
 
 You can fully control in client-side with WebRTC Adaptor Javascript SDK. 
 
@@ -127,7 +127,7 @@ When you call below function, Client mic will unmute
 
     webRTCAdaptor.unmuteLocalMic();
 
-### 4. TURN server may be required for P2P.  Coturn can be used
+### 5. TURN server may be required for P2P.  Coturn can be used
 
 You can use TURN Server in WebRTC Peer to Peer Connection. If you want to use TURN Server, you should define `pc_config` in peer.html page.
 
