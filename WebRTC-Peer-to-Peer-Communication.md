@@ -1,10 +1,10 @@
+You can implement a WebRTC Peer to Peer (1-1) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
+
 1. [Prepare the HTML Page](#1-prepare-the-html-page)
 2. [How to join peer to peer connection](#2-how-to-join-peer-to-peer-connection)
 3. [How to leave peer to peer connection](#3-how-to-leave-peer-to-peer-connection)
 4. [Turn on/turn off camera, mute/unmute mic](#4-turn-on--turn-off-camera--muteunmute-mic)
 5. [TURN server may be required for P2P.  Coturn can be used](#5-turn-server-may-be-required-for-p2p--coturn-can-be-used)
-
-You can implement a WebRTC Peer to Peer (1-1) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
 
 Firstly, you need Ant Media Server Enterprise Edition in this solution. Also, you need SSL for your Ant Media Server Instance. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
 
