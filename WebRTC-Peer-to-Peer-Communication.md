@@ -102,12 +102,12 @@ If join method sends a successful, the server responds below message to the clie
 
 When a new participant leaves the peer to peer connection, the server sends a notification message so that current participants can stop and remove it. This notification also triggers WebRTCAdaptor callback method for the below WebSocket message is;
 
-{
-command : "leave",
-streamId: "{streamId}"
-}
+    {
+    command : "leave",
+    streamId: "{streamId}"
+    }
 
-### 4. Turn on / turn off camera , mute/unmute mic
+### 4. Turn on/turn off camera, mute/unmute mic
 
 You can fully control in client-side with WebRTC Adaptor Javascript SDK. 
 
