@@ -7,11 +7,11 @@
 
 You can implement a WebRTC conference (N-N) solution with Ant Media Server Javascript SDK. 
 
-1. Prepare the HTML Page
-2. How to join room
-3. How to publish streams in the room
-4. How to play streams in the room
-* Server notifications about new stream joined/leaved
+1. [Prepare the HTML Page](#1--prepare-the-html-page)
+2. [How to join room](#2-how-to-join-room)
+3. [How to publish streams in the room](#3-how-to-publish-stream-in-the-room)
+4. [How to play streams in the room](#4-how-to-play-stream-in-the-room)
+5. [Server notifications about new stream joined/leaved]()
 
 You can implement a WebRTC conference (N-N) solution with Ant Media Server Javascript SDK in Enterprise Edition. Let’s have a look at that step by step. Before starts make sure that you've installed SSL to your Ant Media Server Enterprise Edition. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
 
@@ -131,7 +131,7 @@ Play method sends the below WebSocket message to the server.
     room: "the_id_of_room"
     }
 
-**Server notifications about new stream joined/leaved**
+### 5. Server notifications about new stream joined/leaved
 
 When a new participant joins the room after the client, the server sends a notification message so that current participants can play it. WebRTCAdaptor callback method is invoked for the below WebSocket message;
 
