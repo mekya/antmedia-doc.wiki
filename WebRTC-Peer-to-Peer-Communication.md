@@ -1,9 +1,3 @@
-> Add subtitles or info
-> 1. How to join room
-> 2. How to leave room
-> 3. Turn on / turn off camera , mute/unmute mic
-> 4. TURN server may be required for P2P.  Coturn can be used
-
 1. How to join room
 2. How to leave room
 3. Turn on / turn off camera , mute/unmute mic
