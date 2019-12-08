@@ -5,7 +5,7 @@
 >   * Server notifications about new stream joined/leaved
 -->
 
-You can implement a WebRTC conference (N-N) solution with Ant Media Server Javascript SDK. 
+You can implement a WebRTC conference (N-N) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
 
 1. [Prepare the HTML Page](#1--prepare-the-html-page)
 2. [How to join room](#2-how-to-join-room)
