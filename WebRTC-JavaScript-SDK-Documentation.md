@@ -1,274 +1,57 @@
-> * Do not add test server link because it's not a large server and it's already being used in demo and other 
-> users. In addition, most of the users use the default streams and it causes errors. Instead give the link to 
-> start an instance in AWS or Azure and let them know the related sample in the project.
-> * Do not tell installation both publishing and playing
+<!--  * Do not add test server link because it's not a large server and it's already being used in demo and other 
+ users. In addition, most of the users use the default streams and it causes errors. Instead give the link to 
+ start an instance in AWS or Azure and let them know the related sample in the project.
+ * Do not tell installation both publishing and playing
+-->
 
 Ant Media Server provides a WebSocket interface in publishing and playing WebRTC streams. In this document, 
-we will show both how to publish and play WebRTC streams by using JavaScript SDK. Also, you will see JavaScript Error Callbacks.
+you will learn the basics of WebRTC JavaScript SDK. Also, you will learn JavaScript Error Callbacks.
 
-## How to Publish WebRTC stream with JavaScript SDK
-Let's see how to make it step by step.
-
-1. Load the below scripts in head element of the html file
-```html
-<head>
-...
-<script src="https://webrtc.github.io/adapter/adapter-latest.js"></script>
-<script src="js/webrtc_adaptor.js" ></script>
-...
-</head>
-```
-
-2. Create local video element somewhere in the body tag
-```html
-<video id="localVideo" autoplay muted controls playsinline></video>
-```
-
-
-3. Initialize the `WebRTCAdaptor` object in the script tag
-
-```javascript
-	var pc_config = null;
-
-	var sdpConstraints = {
-		OfferToReceiveAudio : false,
-		OfferToReceiveVideo : false
-
-	};
-	var mediaConstraints = {
-		video : true,
-		audio : true
-	};
-
-	var webRTCAdaptor = new WebRTCAdaptor({
-		websocket_url : websocketURL,
-		mediaConstraints : mediaConstraints,
-		peerconnection_config : pc_config,
-		sdp_constraints : sdpConstraints,
-		localVideoId : "localVideo",
-		debug:true,
-		callback : function(info, obj) {
-			if (info == "initialized") {
-				console.log("initialized");
-				start_publish_button.disabled = false;
-				stop_publish_button.disabled = true;
-			} else if (info == "publish_started") {
-	//stream is being published
-	console.log("publish started");
-	start_publish_button.disabled = true;
-	stop_publish_button.disabled = false;
-	startAnimation();
-} else if (info == "publish_finished") {
-//stream is being finished
-console.log("publish finished");
-start_publish_button.disabled = false;
-stop_publish_button.disabled = true;
-}
-else if (info == "screen_share_extension_available") {
-	screen_share_checkbox.disabled = false;
-	console.log("screen share extension available");
-	install_extension_link.style.display = "none";
-}
-else if (info == "screen_share_stopped") {
-	console.log("screen share stopped");
-}
-else if (info == "closed") {
-//console.log("Connection closed");
-if (typeof obj != "undefined") {
-	console.log("Connecton closed: " + JSON.stringify(obj));
-}
-}
-else if (info == "pong") {
-//ping/pong message are sent to and received from server to make the connection alive all the time
-//It's especially useful when load balancer or firewalls close the websocket connection due to inactivity
-}
-else if (info == "refreshConnection") {
-	startPublishing();
-}
-else if (info == "updated_stats") {
-//obj is the PeerStats which has fields
-//averageOutgoingBitrate - kbits/sec
-//currentOutgoingBitrate - kbits/sec
-console.log("Average outgoing bitrate " + obj.averageOutgoingBitrate + " kbits/sec"
-	+ " Current outgoing bitrate: " + obj.currentOutgoingBitrate + " kbits/sec");
-
-}
-},
-callbackError : function(error, message) {
-//some of the possible errors, NotFoundError, SecurityError,PermissionDeniedError
-
-console.log("error callback: " +  JSON.stringify(error));
-var errorMessage = JSON.stringify(error);
-if (typeof message != "undefined") {
-	errorMessage = message;
-}
-var errorMessage = JSON.stringify(error);
-if (error.indexOf("NotFoundError") != -1) {
-	errorMessage = "Camera or Mic are not found or not allowed in your device";
-}
-else if (error.indexOf("NotReadableError") != -1 || error.indexOf("TrackStartError") != -1) {
-	errorMessage = "Camera or Mic is being used by some other process that does not let read the devices";
-}
-else if(error.indexOf("OverconstrainedError") != -1 || error.indexOf("ConstraintNotSatisfiedError") != -1) {
-	errorMessage = "There is no device found that fits your video and audio constraints. You may change video and audio constraints"
-}
-else if (error.indexOf("NotAllowedError") != -1 || error.indexOf("PermissionDeniedError") != -1) {
-	errorMessage = "You are not allowed to access camera and mic.";
-}
-else if (error.indexOf("TypeError") != -1) {
-	errorMessage = "Video/Audio is required";
-}
-
-alert(errorMessage);
-}
-});
-```
-
-4. Call `publish(streamName)` to Start Publishing
-
-
-In order to publish the WebRTC stream to Ant Media Server, WebRTCAdaptor's `publish(streamName)` function should be called. 
-You can choose the call this function in *success callback function* when the info parameter is having value "initialized" 
-
-```javascript
- if (info == "initialized")  
- {  
-  // it is called with this parameter when it connects to                            
-  // Ant Media Server and everything is ok 
-  console.log("initialized");
-  webRTCAdaptor.publish("stream1");
- }
-```
-5. Call `stop()` to Stop Publishing
-
-You may want to stop publishing anytime by calling stop function of WebRTCAdaptor
-
-```javascript
-webRTCAdaptor.stop()
-```
-
-## How to Play WebRTC stream with JavaScript SDK
-
-1. Load the below scripts in head element of the html file
-```html
-<head>
-...
-<script src="https://webrtc.github.io/adapter/adapter-latest.js"></script>
-<script src="js/webrtc_adaptor.js" ></script>
-...
-</head>
-```
-
-2. Create remote video element somewhere in the body tag
-```html
-<video id="remoteVideo" autoplay="" controls="" playsinline=""></video>
-```
-
-
-3. Initialize the `WebRTCAdaptor` object like below in script tag
-```javascript
-	var pc_config = null;
-
-	var sdpConstraints = {
-		OfferToReceiveAudio : true,
-		OfferToReceiveVideo : true
-
-	};
-	var mediaConstraints = {
-		video : false,
-		audio : false
-	};
-	
-	var appName = location.pathname.substring(0, location.pathname.lastIndexOf("/")+1);
-	var path =  location.hostname + ":" + location.port + appName + "websocket";
-	var websocketURL =  "ws://" + path;
-	
-	if (location.protocol.startsWith("https")) {
-		websocketURL = "wss://" + path;
-	}
-
-	var webRTCAdaptor = new WebRTCAdaptor({
-		websocket_url : websocketURL,
-		mediaConstraints : mediaConstraints,
-		peerconnection_config : pc_config,
-		sdp_constraints : sdpConstraints,
-		remoteVideoId : "remoteVideo",
-		isPlayMode : true,
-		debug : true,
-		callback : function(info, obj) {
-			if (info == "initialized") {
-				console.log("initialized");
-				start_play_button.disabled = false;
-				stop_play_button.disabled = true;
-			} else if (info == "play_started") {
-				//joined the stream
-				console.log("play started");
-				start_play_button.disabled = true;
-				stop_play_button.disabled = false;
-
-			} else if (info == "play_finished") {
-				//leaved the stream
-				console.log("play finished");
-				start_play_button.disabled = false;
-				stop_play_button.disabled = true;
-			} else if (info == "closed") {
-				//console.log("Connection closed");
-				if (typeof obj != "undefined") {
-					console.log("Connecton closed: "
-							+ JSON.stringify(obj));
-				}
-			}
-			else if (info == "updated_stats") {
-				//obj is the PeerStats which has fields
-				 //averageIncomingBitrate - kbits/sec
-				//currentIncomingBitrate - kbits/sec
-				//packetsLost - total number of packet lost
-				//fractionLost - fraction of packet lost
-				console.log("Average incoming kbits/sec: " + obj.averageIncomingBitrate 
-						+ " Current incoming kbits/sec: " + obj.currentIncomingBitrate
-						+ " packetLost: " + obj.packetsLost 
-						+ " fractionLost: " + obj.fractionLost);
-				 
-			}
-		},
-		callbackError : function(error) {
-			//some of the possible errors, NotFoundError, SecurityError,PermissionDeniedError
-
-			console.log("error callback: " + JSON.stringify(error));
-			alert(JSON.stringify(error));
-		}
-	});
-```  
-4. Call `play(streamName)` to Start Playing
-
-
-In order to play the WebRTC stream to Ant Media Server, WebRTCAdaptor's `play(streamName)` function should be called. 
-
-You can choose the call this function in *success callback function* when the info parameter is having value "initialized" 
-
-```javascript
- if (info == "initialized")  
- {  
-  // it is called with this parameter when it connects to                            
-  // Ant Media Server and everything is ok 
-console.log("initialized");
-start_play_button.disabled = false;
-stop_play_button.disabled = true;
- }
-```
-
-5. Call `stop()` to Stop Playing
-
-You may want to stop play anytime by calling stop function of WebRTCAdaptor
-
-```javascript
-webRTCAdaptor.stop()
-```
+| Function & Parameters                                                                     	| Description                                                                                                                                                                                                	|
+|-------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| this.getUserMedia = <br>function (mediaConstraints, audioConstraint) {}                   	| Get user media                                                                                                                                                                                             	|
+| this.openScreen = <br>function(audioConstraint, openCamera)                               	| Open screen                                                                                                                                                                                                	|
+| this.openStream = <br>function(mediaConstraints) {}                                       	| Open media stream, it may be screen, camera or audio                                                                                                                                                       	|
+| this.closeStream = <br>function () {}                                                     	| Closes stream, if you want to stop peer connection, call stop(streamId)                                                                                                                                    	|
+| this.checkExtension = <br>function() {}                                                   	| Checks chrome screen share extension is avaiable	<br>* if exists it call callback with "screen_share_extension_available"                                                                                   	|
+| this.enableMicInMixedAudio = <br>function(enable) {}                                      	| Enable Microphone in Mixed Audio.                                                                                                                                                                          	|
+| this.publish = <br>function (streamId, token) {}                                          	| Publish Stream function                                                                                                                                                                                    	|
+| this.joinRoom = <br>function (roomName, streamId) {}                                      	| You can use N to N WebRTC Conference call Join Room function.<br>Check this: [Conference Call] (#WebRTC-Conference-Call)                                                                                   	|
+| this.play = <br>function (streamId, token, roomId) {}                                     	|                                                                                                                                                                                                            	|
+| this.stop = <br>function(streamId) {}                                                     	|                                                                                                                                                                                                            	|
+| this.join = <br>function(streamId) {}                                                     	|                                                                                                                                                                                                            	|
+| this.leaveFromRoom = <br>function(roomName) {}                                            	|                                                                                                                                                                                                            	|
+| this.leave = <br>function (streamId) {}                                                   	|                                                                                                                                                                                                            	|
+| this.getStreamInfo = <br>function(streamId) {}                                            	|                                                                                                                                                                                                            	|
+| this.gotStream = <br>function (stream) {}                                                 	|                                                                                                                                                                                                            	|
+| this.switchVideoCapture = <br>function(streamId) {}                                       	|                                                                                                                                                                                                            	|
+| this.switchDesktopCapture = <br>function(streamId) {}                                     	|                                                                                                                                                                                                            	|
+| this.switchVideoSource = <br>function (streamId, mediaConstraints, onEndedCallback) {}    	|                                                                                                                                                                                                            	|
+| this.onTrack = <br>function(event, streamId) {}                                           	|                                                                                                                                                                                                            	|
+| this.iceCandidateReceived = <br>function(event, streamId) {}                              	|                                                                                                                                                                                                            	|
+| this.initPeerConnection = <br>function(streamId) {}                                       	|                                                                                                                                                                                                            	|
+| this.closePeerConnection = <br>function(streamId) {}                                      	|                                                                                                                                                                                                            	|
+| this.signallingState = <br>function(streamId) {}                                          	|                                                                                                                                                                                                            	|
+| this.iceConnectionState = <br>function(streamId) {}                                       	|                                                                                                                                                                                                            	|
+| this.gotDescription = <br>function(configuration, streamId) {}                            	|                                                                                                                                                                                                            	|
+| this.turnOffLocalCamera = <br>function() {}                                               	|                                                                                                                                                                                                            	|
+| this.turnOnLocalCamera = <br>function() {}                                                	|                                                                                                                                                                                                            	|
+| this.muteLocalMic = <br>function() {}                                                     	|                                                                                                                                                                                                            	|
+| this.unmuteLocalMic = <br>function() {}                                                   	| if there is audio it calls callbackError<br>with "AudioAlreadyActive" parameter                                                                                                                            	|
+| this.takeConfiguration = <br>function (idOfStream, configuration, typeOfConfiguration) {} 	|                                                                                                                                                                                                            	|
+| this.takeCandidate = <br>function(idOfTheStream, tmpLabel, tmpCandidate) {}               	|                                                                                                                                                                                                            	|
+| this.addIceCandidate = <br>function(streamId, candidate) {}                               	|                                                                                                                                                                                                            	|
+| this.startPublishing = <br>function(idOfStream) {}                                        	|                                                                                                                                                                                                            	|
+| this.getVideoSender = <br>function(streamId) {}                                           	| If we have multiple video tracks in coming versions, <br>this method may cause some issues                                                                                                                 	|
+| this.changeBandwidth = <br>function(bandwidth, streamId) {}                               	| Bandwidth is in kbps                                                                                                                                                                                       	|
+| this.getStats = <br>function(streamId) {}                                                 	|                                                                                                                                                                                                            	|
+| this.enableStats = <br>function(streamId) {}                                              	|                                                                                                                                                                                                            	|
+| this.closeWebSocket = <br>function() {}                                                   	| * After calling this function, create new WebRTCAdaptor instance, <br>don't use the the same objectone<br>* Because all streams are closed on server side as well <br>when websocket connection is closed. 	|
 
 This documentation is for developers who need to callbacks and their descriptions for WebRTC operations.
 
 
-## WebRTC JavaScript Error Callbacks 
+### WebRTC JavaScript Error Callbacks 
 
   * **`WebSocketNotSupported`**: WebSocket connection is not supported for environment or connection is not in the correct state.
 
