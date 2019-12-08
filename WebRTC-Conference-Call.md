@@ -5,6 +5,8 @@
 >   * Server notifications about new stream joined/leaved
 -->
 
+You can implement a WebRTC conference (N-N) solution with Ant Media Server Javascript SDK. 
+
 1. Prepare the HTML Page
 2. How to join room
 3. How to publish streams in the room
@@ -15,7 +17,7 @@ You can implement a WebRTC conference (N-N) solution with Ant Media Server Javas
 
 > Quick Link: [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
 
-### Step 1- Prepare the HTML Page
+### 1- Prepare the HTML Page
 
 In this section you need some CSS & JS in HTML pages.
 
