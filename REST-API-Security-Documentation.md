@@ -2,7 +2,7 @@
 
 This guide explains how to Control REST API Security on Ant Media Server. You can able to secure your REST Services with IP Filter feature.
 
-## IP Filter in REST API
+### IP Filter in REST API
 
 <!--
 
@@ -18,16 +18,16 @@ IP Filter feature usage is in Dashboard / Application(LiveApp or etc.) / Use IP 
 
 -->
 
-![REST API Filter](https://antmedia.io/wp-content/uploads/2019/12/antmedia-dashboard-IP-Filter.png)
-
 <!--
 > TODO: Use ` in specifying paths use `IP Filtering Settings` in `Dashboard > {Application} > Settings` in panel.  
 -->
 
-If you want some IP addresses to be able to access REST APIs, you should add IP’s or IP Ranges in Dashboard > {Application} > Settings / Use IP Filtering for RESTful API.
+If you want some IP addresses to be able to access REST APIs, you should add IP’s or IP Ranges in `Dashboard > {Application} > Settings` > `IP Filtering Settings` in panel.
+
+![REST API Filter](https://antmedia.io/wp-content/uploads/2019/12/antmedia-dashboard-IP-Filter.png)
 
 <!-- > TODO: If 127.0.0.1 is deleted, requests in the server(localhost) is disabled. People in the same network but 
-> in different machines still cannot access the REST API when 127.0.0.1 is in the list.
+> in different machines still cannot access the REST API when 127.0.0.1 is on the list.
 --> 
 
 **If 127.0.0.1 is deleted, requests in the server(localhost) is disabled. People in the same network but in different machines still cannot access the REST API when 127.0.0.1 is on the list.**
@@ -47,6 +47,6 @@ If you want to remove REST Filter in AMS, you should delete below codes in SERVE
 
 <!-- > TODO: Don't quote the sentences too much. -->
 
-**If you delete AuthenticationFilter code block in Application, everyone access your REST API.**
+**If you delete AuthenticationFilter code block in Application, every one access your REST API.**
 
 <!-- > TODO: Don't give contact details. Because this is not a blog post. -->
