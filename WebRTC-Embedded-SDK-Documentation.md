@@ -1,4 +1,4 @@
-> Please provide a step by step guide. It seems confusing at first glance
+<!-- > Please provide a step by step guide. It seems confusing at first glance -->
 
 This solution is for IP Camera manufacturers. If you just want to use Peer to Peer connection between IP Camera and Web Browser, Ant Media can provide a solution for this case as well.
 
