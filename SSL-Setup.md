@@ -1,10 +1,15 @@
-
+<!--
 > TODO: It's not mandatory for all cases. It's mandatory when requesting access to mic and camera. 
 > It's not  mandatory for playing streams
 `HTTPS` and `WSS` (WebSocket Secure) is mandatory for Google Chrome to run WebRTC and WebSocket applications.
 In addition, developers want to serve their content with a secure connection as well. The script in this document
 install Let's Encrypt SSL certificate
+-->
 
+It's not mandatory for all cases. It's mandatory when requesting access to mic and camera. It's not mandatory for playing streams HTTPS and WSS (WebSocket Secure) is mandatory for Google Chrome to run WebRTC and WebSocket applications. 
+
+In addition, developers want to serve their content with a secure connection as well. 
+The script in this document install Let's Encrypt SSL certificate.
 
 ## Enabling SSL in Linux(Ubuntu)
 
