@@ -2,8 +2,8 @@
 
 This solution is for IP Camera manufacturers. If you just want to use Peer to Peer connection between IP Camera and Web Browser, Ant Media can provide a solution for this case as well.
 
-1. WebRTC IP Camera and Browser (P2P)
-2. How to Use Embedded WebRTC SDK
+1. [WebRTC IP Camera and Browser (P2P)](webrtc-ip-camera-and-browser-p2p)
+2. [How to Use Embedded WebRTC SDK](#how-to-use-embedded-webrtc-sdk)
 
 Embedded WebRTC SDK can run both on ARM and x86 processors. So let me explain what this Embedded WebRTC SDK does.
 * IP Cameras generally has a built-in RTSP URL. You can embed Native WebRTC SDK into your IP Camera and SDK lets you fetch the RTSP stream internally and can forward the RTSP stream to the other Peer via WebRTC.
@@ -11,11 +11,11 @@ Embedded WebRTC SDK can run both on ARM and x86 processors. So let me explain wh
 
 ![](https://i1.wp.com/antmedia.io/wp-content/uploads/2019/11/webrtc-ip-camera-peer-to-peer.png)
 
-### WebRTC IP Camera and Browser (P2P)
+### 1. WebRTC IP Camera and Browser (P2P)
 
 Signaling of WebRTC SDK is compatible with Ant Media Server. So that you need to use Ant Media Server as a signaling server in order to have peer to peer connection between a web browser and your IP Camera.
 
-### How to Use Embedded WebRTC SDK
+### 2. How to Use Embedded WebRTC SDK
 
 We’ve deliver source code, documentation, and support for using Embedded WebRTC SDK. There is only one method you need to call in your ARM application. Here is the sample code.
 
