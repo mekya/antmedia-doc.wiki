@@ -149,6 +149,8 @@ When a new participant leaves the room, the server sends a notification message 
     streamId: "stream_id_leaved_the_room"
     }
 
+This tutorial will give an idea about WebRTC Conference Call applications.
+
 You can analyze and follow the [Conference Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/conference.html) in the Github also.
 
-We hope this tutorial will give an idea about WebRTC conference applications. You can analyze the example [at the Test Server](https://test.antmedia.io:5443/WebRTCAppEE/conference.html). If you have a question, please let us know through contact@antmedia.io
+You can analyze the example [at the Test Server](https://test.antmedia.io:5443/WebRTCAppEE/conference.html).
