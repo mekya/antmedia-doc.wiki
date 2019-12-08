@@ -1,4 +1,4 @@
-<!-- > Add below subtitles 
+<!-- > Add below subtitles
 > 1. How to join room
 > 2. How to publish room
 > 3. How to play streams in the room
@@ -17,7 +17,7 @@ Let’s have a look at that step by step. Before starts make sure that you've in
 
 > Quick Link: [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
 
-### 1- Prepare the HTML Page
+### 1. Prepare the HTML Page
 
 In this section you need some CSS & JS in HTML pages.
 
