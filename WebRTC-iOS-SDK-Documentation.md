@@ -89,7 +89,3 @@ There are 6 methods on AntMediaClientDelegate:
 * remoteStreamStarted: This method will be called after the remote source is available. This method is generally used for setting ratio and content mode.
 * remoteStreamRemoved: This method will be called if the remote source closes connection or leaves from the room. This method is generally used for setting ratio and content mode.
 * localStreamStarted: This method will be called when camera capturing and microphone is ready to use. 
-
-## Support
-
-This SDK is still on the beta version. We appreciate it if you share any experience with us. If you have any question, please <a href="https://antmedia.io/#contact">keep in touch.</a>
