@@ -1,4 +1,3 @@
-# Clustering and Autoscaling
     
 1. Installing MongoDB
 2. Changing instances mode to Cluster
