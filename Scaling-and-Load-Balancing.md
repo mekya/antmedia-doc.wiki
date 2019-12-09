@@ -1,7 +1,8 @@
+In this documentation, you will learn how to install MongoDb, Antmedia Server Cluster mode and Haproxy Load Balancer with SSL termination
     
-1. Installing MongoDB
-2. Changing instances mode to Cluster
-3. Installing Load Balancer 
+**1.** Installing MongoDB
+**2.** Changing instances mode to Cluster
+**3.** Installing Load Balancer 
 
 
 To run Ant Media Server in Clustering please follow these steps.
