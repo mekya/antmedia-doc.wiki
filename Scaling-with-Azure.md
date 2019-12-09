@@ -77,7 +77,7 @@ UDP:5000-65000 (WebRTC and RTSP)
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/azure7.png)
 
-### Part 5 – “Guest Config” in Create Virtual Machine
+### Part 5 – “Advanced” in Create Virtual Machine
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/azure8.png)
 
