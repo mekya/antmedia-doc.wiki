@@ -18,7 +18,7 @@ sudo apt-get install -y mongodb-org
 > 0.0.0.0 that means "listen on every available network interface" If you dont have a firewall, you will accept all connection from everywhere to your mongodb server. We recommend to put on following commands.
 
 ```
-1. run mongo command on terminal
+1. Run the following command on terminal
 
 mongo 
 
