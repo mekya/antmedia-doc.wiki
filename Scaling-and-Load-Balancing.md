@@ -1,8 +1,8 @@
 In this documentation, you will learn how to install MongoDb, Antmedia Server Cluster mode and Haproxy Load Balancer with SSL termination
 
 1. [Installing MongoDB](#1-Install-MongoDB-into-a-server)
-2. [Changing instances mode to Cluster]()
-3. [Installing Load Balancer]() 
+2. [Changing instances mode to Cluster](#2-Run-the-command-to-restart-Ant-Media-Server)
+3. [Installing Load Balancer](#3-Load-Balancer-with-HAProxy-SSL-Termination) 
 
 
 To run Ant Media Server in Clustering please follow these steps.
@@ -47,7 +47,7 @@ systemctl restart mongod
 
 * Make Mongodb start at boot
 `sudo systemctl enable mongod.service`
-* Run the command to restart Ant Media Server in DB based cluster mode.
+### 3. Run the command to restart Ant Media Server in DB based cluster mode.
 
 `sudo /usr/local/antmedia/change_server_mode.sh cluster <MONGO_SERVER_IP>`
 
@@ -70,7 +70,7 @@ systemctl restart mongod
 * When an instance starts to receive live stream, it register itself as origin of the stream.
 * When the load balancer forwards a play request to any of the instances in the cluster, instance get the origin from MondoDB. It fetches live stream from the origin and send to audience.
 
-# Load Balancer with HAProxy SSL Termination
+### 3. Load Balancer with HAProxy SSL Termination
 
 Load Balancer is the sister of cluster so If you make Ant Media Server instances run in Cluster Mode. Then a load balancer will be required to balance the load.
 
