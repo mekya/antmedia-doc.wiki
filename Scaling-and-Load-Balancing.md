@@ -1,13 +1,11 @@
 # Clustering and Autoscaling
-
-> - No need to do emphasize DB Based Clustering. Because we only support DB based now. Please remove DB terms
-> - Please give a simple explanation about the content of the doc and give table of contents. 
->    1. Installing MongoDB
->    2. Changing instances mode to Cluster
->    3. Installing Load Balancer 
+    
+1. Installing MongoDB
+2. Changing instances mode to Cluster
+3. Installing Load Balancer 
 
 
-To run Ant Media Server in DB Based Clustering please follow these steps.
+To run Ant Media Server in Clustering please follow these steps.
 
 * Install MongoDB into a server. 
 ```
@@ -22,6 +20,7 @@ sudo apt-get install -y mongodb-org
 
 ```
 1. run mongo command on terminal
+
 mongo 
 
 2. Run the following query to create admin user and password (please change user and pwd lines)
