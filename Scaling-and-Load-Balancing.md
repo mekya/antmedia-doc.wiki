@@ -64,7 +64,7 @@ Run the command to restart Ant Media Server in DB based cluster mode
 
 `http://<ANT_MEDIA_SERVER_NODE_k_IP>:5080/#/cluster`
 
-# How DB Based Cluster Works?
+#### How DB Based Cluster Works?
 
 * In this mode there are no multicast messages.
 * Newly started instance register it to the MongoDB.
