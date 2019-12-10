@@ -1,5 +1,5 @@
 Test environment has two parts: test server and SUT (system under test). We have two different setups for two different SUT. 
-# Preparation of SUT:
+# Preparation of SUT
 ## One Instance Setup
 Here we have only one Ant Media Server instance as SUT.
 ```
@@ -51,8 +51,9 @@ Here we have a cluster structure as SUT which contains one origin and N edge ser
 ```
 * To prepare Cluster, please look at [here](Scaling-and-Load-Balancing).
 
+***
 
-# Preparation of Test Server:
+# Preparation of Test Server
 ## Step 1. Install Docker to your host
 You can look [here](https://docs.docker.com/install/) for docker installation.
 
