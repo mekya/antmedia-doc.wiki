@@ -14,7 +14,6 @@ Here we have only one Ant Media Server instance as SUT.
 +-------------------+                  +----------------------+
 ```
 * To prepare Ant Media Server, please look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/Getting-Started).
-* To prepare Test Server, please look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/Preparation-of-Test-Server-and-Running-Tests).
 
 ## Cluster Setup
 Here we have a cluster structure as SUT which contains one origin and N edge servers.
@@ -51,10 +50,9 @@ Here we have a cluster structure as SUT which contains one origin and N edge ser
 
 ```
 * To prepare Cluster, please look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/DB-Based-Clustering-(available-for-v1.5.1-and-later)-and-Autoscaling).
-* If you want to use HAProxy as load balancer, please look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/Load-Balancer-with-HAProxy-SSL-Termination).
-* To prepare Test Server, please look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/Preparation-of-Test-Server-and-Running-Tests).
+* If you want to use HAProxy as load balancer, please look at [here](Scaling-and-Load-Balancing#3-Load-Balancer-with-HAProxy-SSL-Termination).
 
-# Preparation of Test Tool:
+# Preparation of Test Server:
 ## Step 1. Install Docker to your host
 You can look [here](https://docs.docker.com/install/) for docker installation.
 
