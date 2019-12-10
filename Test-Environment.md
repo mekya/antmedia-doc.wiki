@@ -13,7 +13,7 @@ Here we have only one Ant Media Server instance as SUT.
 |                   |    rest          |                      |
 +-------------------+                  +----------------------+
 ```
-* To prepare Ant Media Server, please look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/Getting-Started).
+* To prepare Ant Media Server, please look at [here](Installation).
 
 ## Cluster Setup
 Here we have a cluster structure as SUT which contains one origin and N edge servers.
@@ -49,7 +49,7 @@ Here we have a cluster structure as SUT which contains one origin and N edge ser
            +----------------+  +----------------+     +----------------+
 
 ```
-* To prepare Cluster, please look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/DB-Based-Clustering-(available-for-v1.5.1-and-later)-and-Autoscaling).
+* To prepare Cluster, please look at [here](Scaling-and-Load-Balancing).
 * If you want to use HAProxy as load balancer, please look at [here](Scaling-and-Load-Balancing#3-Load-Balancer-with-HAProxy-SSL-Termination).
 
 # Preparation of Test Server:
