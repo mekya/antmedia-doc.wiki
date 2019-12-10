@@ -49,7 +49,7 @@
     * [Docker GPU Installation](Docker-GPU-Installation)
   * [Server Configuration](Server-Configuration-Documentation) 
   * [App Configuration](Application-Configuration-Documentation)
-* Load Testing
+* [Load Testing](Load-Testing)
 
 ## Reference
 * [REST API Reference](https://antmedia.io/rest)
