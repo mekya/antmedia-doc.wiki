@@ -54,15 +54,17 @@ Your MP4 files and Preview files will be uploaded to your S3 bucket automaticall
 
 This section is optional. If you want to forward HTTP requests to MP4 files, Preview files or m3u8 files to AMS S3 directly, you can use this feature with few basic changes in `AMS-DIR` / `webapps` / `{application}` / `WEB-INF` / `red5-web.properties`
 
-
-
     settings.httpforwarding.extension
+    Example: settings.httpforwarding.extension=mp4
 
 > Quick Learn: [HTTP Forward Extension Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L542)
 
     settings.httpforwarding.baseURL
+    Example: settings.httpforwarding.baseURL=https://s3BucketName.s3.awsLocation.amazonaws.com/folderName/
 
 > Quick Learn: [HTTP Forward BaseURL Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L548)
+
+
 
 > Quick Learn: [HTTP Forward Filter](https://github.com/ant-media/Ant-Media-Server/blob/master/src/main/java/io/antmedia/filter/HttpForwardFilter.java#L28)
 
