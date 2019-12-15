@@ -42,7 +42,7 @@
   * [Web Hooks](Webhook-Integration)
   * AWS S3
   * Azure Blob
-  * User-defined Scripts
+  * [User-defined Scripts](User-defined-Scripts)
 * Advanced
   * [GPU](GPU) 
     * [Driver Installation](GPU-Driver-Installation)
