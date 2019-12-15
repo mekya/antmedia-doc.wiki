@@ -2,9 +2,33 @@ Amazon S3 Integration lets you upload your MP4 files and previews to S3 automati
 
 ##  Enable AWS S3 in your Streaming App
 
-* In order to programmatically access to S3, you should have access token and secret keys. You can create a programmatic user to have access token and secret key from [AWS IAM(Identity and Access Management)](https://console.aws.amazon.com/iam/home#/users) console. Just `Add User` by checking `Programmatic Access` box and then in the next section click `Attach existing policies directly` and add `AmazonS3FullAccess` access permission to this user. Copy access token and secret key for this user. 
+* In order to programmatically access to S3, you should have access token and secret keys. You can create a programmatic user to have access token and secret key from [AWS IAM(Identity and Access Management)](https://console.aws.amazon.com/iam/home#/users) console. 
 
-* Right now, you should have `access token`, `secret key`, `bucket name` in your hand. You also need to know the region of your bucket. If you do not have any bucket, you can create it on [S3 Console](https://s3.console.aws.amazon.com/s3/home)  
+![](https://antmedia.io/wp-content/uploads/2019/12/1-aws-iam-management-console.png)
+
+![Add User in IAM](https://antmedia.io/wp-content/uploads/2019/12/2-aws-add-user-iam-management-console.png)
+
+Just `Add User` by checking `Programmatic Access` box and then in the next section click `Attach existing policies directly` and add `AmazonS3FullAccess` access permission to this user. Copy access token and secret key for this user. 
+
+![Add User in IAM detail](https://antmedia.io/wp-content/uploads/2019/12/3-aws-add-user-detail-in-iam.png)
+
+![](https://antmedia.io/wp-content/uploads/2019/12/4-aws-add-user-detail2-in-iam.png)
+
+* Right now, you should have `access token`, `secret key`, `bucket name` in your hand.
+
+![](https://antmedia.io/wp-content/uploads/2019/12/4-aws-add-user-detail3-in-iam.png)
+
+You also need to know the region of your bucket. If you do not have any bucket, you can create it on [S3 Console](https://s3.console.aws.amazon.com/s3/home)  
+
+![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console.png)
+
+![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console2.png)
+
+![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console3.png)
+
+![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console4.png)
+
+![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console5.png)
 
 * Add a new bean to `red5-web.xml` of your app as below. `red5-web.xml` file is under `WEB-INF` folder of your app. For instance `webapps/LiveApp/WEB-INF/red5-web.xml`
 
