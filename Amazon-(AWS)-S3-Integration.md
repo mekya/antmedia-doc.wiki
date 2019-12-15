@@ -62,6 +62,8 @@ This section is optional. If you want to forward HTTP requests to MP4 files, Pre
 
 > Quick Learn: [HTTP Forward BaseURL Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L548)
 
+**Note:** Don't add any leading, trailing white spaces.
+
     sudo service antmedia restart
 
 
