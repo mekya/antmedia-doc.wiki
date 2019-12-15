@@ -40,7 +40,7 @@
 * Integration with your Project
   * [Ant Media Server REST API](Ant-Media-Server-REST-API)
   * [Web Hooks](Webhook-Integration)
-  * AWS S3
+  * [AWS S3](Amazon-(AWS)-S3-Integration)
   * Azure Blob
   * [User-defined Scripts](User-defined-Scripts)
 * Advanced
