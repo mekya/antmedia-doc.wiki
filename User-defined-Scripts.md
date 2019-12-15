@@ -23,7 +23,7 @@ Setting References: [settings.muxerFinishScript Setting](Application-Configurati
 
 ### 2- Script usage instructions
 
-After the muxing process is finished, the server runs the following code snippets.
+After the muxing process is finished, the AMS runs the following code snippets.
 
     /Script-DIR/scriptFile.sh fullPathOfMP4File
 
