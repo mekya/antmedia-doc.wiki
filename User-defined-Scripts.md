@@ -15,6 +15,10 @@ Mark the file as executable with below code:
 
     chmod +x scriptFile.sh
 
+Save the file and restart the server
+
+    sudo service antmedia restart
+
 Setting References: [settings.muxerFinishScript Setting](Application-Configuration-Documentation)
 
 ### 2- Script usage instructions
