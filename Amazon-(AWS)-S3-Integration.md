@@ -44,9 +44,9 @@ You also need to know the region of your bucket. If you do not have any bucket, 
 You should set the values accordingly to your access token, secret key, region name and bucket name. You can learn your region's programmatic name [from here](https://docs.aws.amazon.com/general/latest/gr/rande.html). 
 
 * Save the file and restart the server
-
-    sudo service antmedia restart
-
+```
+sudo service antmedia restart
+```
 
 Your MP4 files and Preview files will be uploaded to your S3 bucket automatically. 
 
