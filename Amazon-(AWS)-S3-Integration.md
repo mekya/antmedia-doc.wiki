@@ -57,18 +57,18 @@ This section is optional. If you want to forward HTTP requests to MP4 files, Pre
     settings.httpforwarding.extension
     Example: settings.httpforwarding.extension=mp4
 
+You can add extensions with a comma: mp4,png 
+
 > Quick Learn: [HTTP Forward Extension Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L542)
 
     settings.httpforwarding.baseURL
-    Example: settings.httpforwarding.baseURL=https://s3BucketName.s3.awsLocation.amazonaws.com/folderName
+    Example: settings.httpforwarding.baseURL=https://{s3BucketName}.s3.{awsLocation}.amazonaws.com
 
 > Quick Learn: [HTTP Forward BaseURL Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L548)
 
 When you added above code snippets in Application Settings, your Request URI will be as below.
 
     https://{s3BucketName}.s3.{awsLocation}.amazonaws.com/{streamApp}/streams/{streamId.mp4}
-
-
 
 > Quick Learn: [HTTP Forward Filter](https://github.com/ant-media/Ant-Media-Server/blob/master/src/main/java/io/antmedia/filter/HttpForwardFilter.java#L28)
 
