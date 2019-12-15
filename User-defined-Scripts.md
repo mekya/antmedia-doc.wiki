@@ -9,15 +9,15 @@ Add script setting in `[AMS-DIR]` / `webapps` / `applications(LiveApp or etc.)` 
 
     settings.muxerFinishScript=/Script-DIR/scriptFile.sh
 
+Save the file and restart the server
+
+    sudo service antmedia restart
+
 **The script should be able to executable permission**
 
 Mark the file as executable with below code:
 
     chmod +x scriptFile.sh
-
-Save the file and restart the server
-
-    sudo service antmedia restart
 
 Setting References: [settings.muxerFinishScript Setting](Application-Configuration-Documentation)
 
