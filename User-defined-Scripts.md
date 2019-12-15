@@ -17,7 +17,7 @@ Mark the file as executable with below code:
 
 Setting References: [settings.muxerFinishScript Setting](Application-Configuration-Documentation)
 
-### 2- Script running instructions
+### 2- Script usage instructions
 
 After the muxing process is finished, the server runs the following code snippets.
 
