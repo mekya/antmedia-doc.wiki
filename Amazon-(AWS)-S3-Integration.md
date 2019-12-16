@@ -94,6 +94,6 @@ For example; when requested defined MP4 or any file:
 
 `https://serverDomain:5443/{streamApp}/streams/{streamId}.mp4` 
 
-redirected as below
+HTTP request will be redirected as below
 
 `https://{s3BucketName}.s3.{awsLocation}.amazonaws.com/streams/{streamId}.mp4`
