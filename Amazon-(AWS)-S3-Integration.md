@@ -26,7 +26,7 @@ You also need to know the region of your bucket. If you do not have any bucket, 
 
 ![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console3.png)
 
-![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console4.png)
+![](https://i1.wp.com/antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console4.png)
 
 ![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console5.png)
 
