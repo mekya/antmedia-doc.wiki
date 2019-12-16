@@ -58,7 +58,8 @@ Open `AMS-DIR` / `webapps` / `{application}` / `WEB-INF` / `red5-web.properties`
 
     settings.httpforwarding.extension
 
-`For Example: settings.httpforwarding.extension=mp4`
+Usage Example:
+`settings.httpforwarding.extension=mp4`
 
 You can add extensions with a comma: mp4,png 
 
@@ -66,7 +67,8 @@ You can add extensions with a comma: mp4,png
 
     settings.httpforwarding.baseURL
     
-`For Example: settings.httpforwarding.baseURL=https://{s3BucketName}.s3.{awsLocation}.amazonaws.com`
+Usage Example:
+`settings.httpforwarding.baseURL=https://{s3BucketName}.s3.{awsLocation}.amazonaws.com`
 
 **Detail in code: [HTTP Forward BaseURL Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L548)**
 
