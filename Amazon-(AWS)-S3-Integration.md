@@ -1,8 +1,8 @@
 Amazon S3 Integration lets you upload your MP4 files and previews to S3 automatically so that you do not need to worry about disk space in your server. Here is the simple manual how to enable S3 Integration to your streaming app 
 
-###  Enable AWS S3 in your Streaming App
+## Enable AWS S3 in your Streaming App
 
-* In order to programmatically access to S3, you should have access token and secret keys. You can create a programmatic user to have access token and secret key from [AWS IAM(Identity and Access Management)](https://console.aws.amazon.com/iam/home#/users) console. 
+* In order to programmatically access to S3, you should have an access token and secret keys. You can create a programmatic user to have an access token and secret key from [AWS IAM(Identity and Access Management)](https://console.aws.amazon.com/iam/home#/users) console. 
 
 ![](https://antmedia.io/wp-content/uploads/2019/12/1-aws-iam-management-console.png)
 
@@ -54,6 +54,8 @@ Your MP4 files and Preview files will be uploaded to your S3 bucket automaticall
 
 This section is optional. If you want to forward HTTP requests to MP4 files, Preview files or m3u8 files to AMS S3 directly, you can use this feature with few basic changes in application settings.
 
+
+
 Open `AMS-DIR` / `webapps` / `{application}` / `WEB-INF` / `red5-web.properties` with your text editor (vim, nano)  
 
     settings.httpforwarding.extension
@@ -86,7 +88,9 @@ Restart Ant Media Server
 
     sudo service antmedia restart
 
-After server restarted, MP4 and Preview files will be forwarded to S3 directly. For example; when requested defined MP4 or any file,
+After server restarted, MP4 and Preview files will be forwarded to S3 directly. 
+
+For example; when requested defined MP4 or any file:
 
 `https://serverDomain:5443/{streamApp}/streams/{streamId}.mp4` 
 
