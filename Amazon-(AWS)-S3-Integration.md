@@ -52,25 +52,29 @@ Your MP4 files and Preview files will be uploaded to your S3 bucket automaticall
 
 ###  Forward MP4 and Preview Request to AWS S3 in your Application
 
-This section is optional. If you want to forward HTTP requests to MP4 files, Preview files or m3u8 files to AMS S3 directly, you can use this feature with few basic changes in `AMS-DIR` / `webapps` / `{application}` / `WEB-INF` / `red5-web.properties`
+This section is optional. If you want to forward HTTP requests to MP4 files, Preview files or m3u8 files to AMS S3 directly, you can use this feature with few basic changes in settings.
+
+Open with your fav. a text editor (vim, nano) in `AMS-DIR` / `webapps` / `{application}` / `WEB-INF` / `red5-web.properties`
 
     settings.httpforwarding.extension
-    Example: settings.httpforwarding.extension=mp4
+
+> Example: settings.httpforwarding.extension=mp4
 
 You can add extensions with a comma: mp4,png 
 
-> Quick Learn: [HTTP Forward Extension Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L542)
+**Quick Lookup: [HTTP Forward Extension Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L542)**
 
     settings.httpforwarding.baseURL
-    Example: settings.httpforwarding.baseURL=https://{s3BucketName}.s3.{awsLocation}.amazonaws.com
+    
+> Example: settings.httpforwarding.baseURL=https://{s3BucketName}.s3.{awsLocation}.amazonaws.com
 
-> Quick Learn: [HTTP Forward BaseURL Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L548)
+**Quick view: [HTTP Forward BaseURL Settings Details](https://github.com/ant-media/Ant-Media-Server-Common/blob/master/src/main/java/io/antmedia/AppSettings.java#L548)**
 
 When you added above code snippets in Application Settings, your Request URI will be as below.
 
     https://{s3BucketName}.s3.{awsLocation}.amazonaws.com/{streamApp}/streams/{streamId.mp4}
 
-> Quick Learn: [HTTP Forward Filter](https://github.com/ant-media/Ant-Media-Server/blob/master/src/main/java/io/antmedia/filter/HttpForwardFilter.java#L28)
+Quick view: [HTTP Forward Filter](https://github.com/ant-media/Ant-Media-Server/blob/master/src/main/java/io/antmedia/filter/HttpForwardFilter.java#L28)
 
 **Note:** Don't add any leading, trailing white spaces.
 
