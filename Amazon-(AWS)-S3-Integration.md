@@ -84,5 +84,5 @@ Restart Ant Media Server
 
 After server restarted, MP4 and Preview files will be forwarded to S3 directly. For example; when requested defined MP4 or any file,
 
-https://serverDomain:5443/{streamApp}/streams/{streamId}.mp4 redirected as below
-https://{s3BucketName}.s3.{awsLocation}.amazonaws.com/{streamApp}/streams/{streamId}.mp4
+`https://serverDomain:5443/{streamApp}/streams/{streamId}.mp4` redirected as below
+`https://{s3BucketName}.s3.{awsLocation}.amazonaws.com/{streamApp}/streams/{streamId}.mp4`
