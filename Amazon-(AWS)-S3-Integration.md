@@ -72,7 +72,7 @@ You can add extensions with a comma: mp4,png
 
 When you added above code snippets in Application Settings, your Request URI will be as below.
 
-> https://{s3BucketName}.s3.{awsLocation}.amazonaws.com/streams/{streamId.mp4}
+`https://{s3BucketName}.s3.{awsLocation}.amazonaws.com/streams/{streamId.mp4}`
 
 **Detail in code: [HTTP Forward Filter](https://github.com/ant-media/Ant-Media-Server/blob/master/src/main/java/io/antmedia/filter/HttpForwardFilter.java#L28)**
 
