@@ -4,9 +4,9 @@ Nginx started out as a open source web server designed for maximum performance a
 
 > This document compatible all debian based os (Debian, Ubuntu etc.)
 ## Installation Steps
-1. Install Nginx
-2. Install LetsEncrypt
-3. Nginx Load balancer with ssl termination
+1. [Install Nginx](#Nginx-Installation)
+2. [Install LetsEncrypt](#Let's-Encrypt-for-Nginx-SSL-Termination)
+3. [Nginx Load balancer with ssl termination](#Configure-NGINX-as-a-Load-Balancer)
 
 ## Nginx Installation
 > We prefer to install latest nginx version
