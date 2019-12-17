@@ -13,7 +13,7 @@ You can download Ant Media Server Enterprise at [antmedia.io](https://antmedia.i
 If you want to try Community Edition, you can download at [github.com](https://github.com/ant-media/Ant-Media-Server)
 After the download, you will have a compressed file that contains the Ant Media Server. 
 
-### 2. Install Ant Media Server
+### 2. Install your Ant Media Server
 
 Open a terminal and go to the directory where you download the Ant Media Server.
 ````
@@ -29,12 +29,10 @@ Install Ant Media Server(AMS) as follows. Please don't forget to replace `[ANT_M
 sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_DOWNLOADED_FILE] 
 ```
 
-### 3. Install SSL for your Ant Media Server(AMS)
+### 3. Install SSL for your Ant Media Server
 > If you're installing on your localhost, you can skip this step. 
 
-> Please make sure that your server instance has Public IP address and a domain is assigned to its Public IP address. 
- 
-Go to the folder where Ant Media Server is installed. Default directory is `/usr/local/antmedia`
+Please make sure that your server instance has Public IP address and a domain is assigned to its Public IP address. Then go to the folder where Ant Media Server is installed. Default directory is `/usr/local/antmedia`
 ```` 
 cd /usr/local/antmedia
 ````
@@ -45,20 +43,27 @@ sudo ./enable_ssl.sh -d {DOMAIN_NAME}
 
 For detailed information about SSL, follow [SSL Setup](SSL-Setup).
 
-### Step - 3 - Try Ultra-Low Latency Publish/Play
+### 3. Ultra-Low Latency Publishing/Playing
 
-In WebRTC -> WebRTC tech. you can access average 0.5 seconds latency. This means very close to real-time. 
+Ant Media Server Enterprise provides 0.5 seconds end-to-end latency. So let's try ultra-low latency 
+#### Publishing
+* Visit the page `https://your-domain-address.com:5443/WebRTCAppEE/`. 
+> If you're running in localhost, please visit `http://localhost:5080/WebRTCAppEE/`
+* Let browser access the camera and mic. Then click `Start Publishing` 
+![WebRTC Publishing](https://ant-media.github.io/Ant-Media-Server/doc/images/1_Open_WebRTCAppEE_and_Let_Browser_Access_Cam_and_Mic.jpg) 
+* After you press the button,  "Publishing" blinking text should appear
 
-WebRTC Publish page:
-https://your-domain-address.com:5443/WebRTCAppEE/index.html
+    ![Press Start Publishing button](https://ant-media.github.io/Ant-Media-Server/doc/images/2_Press_Publish_Button.jpg)
 
-WebRTC Play page:
-https://your-domain-address.com:5443/WebRTCAppEE/player.html
+#### Playing
+* Visit the page `https://your-domain-address.com:5443/WebRTCAppEE/player.html`. 
+> If you're running in localhost, please visit `http://localhost:5080/WebRTCAppEE/player.html`
+* Write the stream id in text box( `stream1` by default)
+ ![Go to the player.html](https://ant-media.github.io/Ant-Media-Server/doc/images/3_Go_to_Play_Page.jpg)
+* Press `Start Play` button. After you press the button, WebRTC stream starts playing
+ ![Press Start Playing Button](https://ant-media.github.io/Ant-Media-Server/doc/images/4_Press_Start_Play_Button.jpg)
 
-![](https://i1.wp.com/antmedia.io/wp-content/uploads/2018/04/webrtc_low_latency.jpeg)
+> Note: Don't forget that the `stream id` on the publish and play pages should be the same.
 
-> Note: Don't forget that the stream names on the publish and play pages should be the same.
 
-**Conclusion:**
-
-This quick start, not detailed documentation. It's basics of how to try Ultra-Low Latency in Ant Media Server. If you have any problem, don't be hesitate to [contact us](https://antmedia.io/#contact).  
+This quick start lets your try Ultra-Low Latency streaming in Ant Media Server. If you have any problem, don't be hesitate to [contact us](https://antmedia.io/#contact).  
