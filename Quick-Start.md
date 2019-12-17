@@ -1,39 +1,50 @@
-Quick start guide to get you set up Ant Media Server and try Ultra-Low Latency in few mins. Please follow the steps below. 
+Quick start guide lets you set up Ant Media Server Enterprise and try Ultra-Low Latency Streaming in a few mins.
+The installation procedure for Ant Media Server Community and Enterprise Editions are same so that you can install community edition by following this instructions as well.   
 
-> This documentation is for the Ubuntu Linux distribution.
+## Get Started
+There are 2 options to start an Ant Media Server.
+1. Install to your local ubuntu box(localhost)
+2. Install to a remote server with Public IP Address
 
-**Prerequisites**
-- Access VPS Server
-- Domain or Subdomain for Ant Media Server
+> Quick launch ready Ant Media Server in [AWS](https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=Ant+Media+Server&page=1&ref_=nav_search_box) or [Azure](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=Ant%20Media%20Server&page=1)
 
-**There are 3 steps for Quick Start in Ultra-Low Latency Demo.**
+### 1. Download Ant Media Server
+You can download Ant Media Server Enterprise at [antmedia.io](https://antmedia.io). 
+If you want to try Community Edition, you can download at [github.com](https://github.com/ant-media/Ant-Media-Server)
+After the download, you will have a compressed file that contains the Ant Media Server. 
 
-* Step - 1 - Install Ant Media Server
-* Step - 2 - Install SSL in Ant Media Server domain/subdomain
-* Step - 3 - Try Ultra-Low Latency Publish/Play
+### 2. Install Ant Media Server
 
-### Step - 1 - Install Ant Media Server
+Open a terminal and go to the directory where you download the Ant Media Server.
+````
+cd /path/to/where/ant-media-server/is/downloaded
+````
+Get the `install_ant-media-server.sh` script.
+```
+wget https://raw.githubusercontent.com/ant-media/Scripts/master/install_ant-media-server.sh 
+chmod 755 install_ant-media-server.sh
+```
+Install Ant Media Server(AMS) as follows. 
+```
+sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_DOWNLOADED_FILE] 
+```
+Please don't forget to replace `[ANT_MEDIA_SERVER_INSTALLATION_FILE]` above with the downloaded file at step 1. 
+For example:
+```
+sudo ./install_ant-media-server.sh ant-media-server-enterprise-1.9.0-20191127_1810.zip
+```
 
-Download the install_ant-media-server.sh shell script.
+### 3. Install SSL for your Ant Media Server
+> If you're installing on your localhost, you can skip this step. 
 
-    wget https://raw.githubusercontent.com/ant-media/Scripts/master/install_ant-media-server.sh
-    chmod 755 install_ant-media-server.sh
-
-Install Ant Media Server with an install script as follows.
-
-    sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] 
-    For example:
-    sudo ./install_ant-media-server.sh ant-media-server-enterprise-1.9.0-20191127_1810.zip
-
-> Installation script and AMS file should be the same folder.
-
-### Step - 2 - Install SSL in your Ant Media Server domain
-
-Go to the folder where Ant-Media-Server is installed. Default directory is /usr/local/antmedia
+Before proceeding, please make sure that your server instance has Public IP address and a domain is assigned to your instance's Public IP address. 
+ 
+Go to the folder where Ant Media Server is installed. Default directory is `/usr/local/antmedia`
+````
     
-    cd /usr/local/antmedia
-
-Run ./enable_ssl.sh script in AMS folder.
+cd /usr/local/antmedia
+````
+Run `./enable_ssl.sh` script in AMS folder.
 
     sudo ./enable_ssl.sh -d {DOMAIN_NAME}
 
