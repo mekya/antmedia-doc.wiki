@@ -1,32 +1,19 @@
-Ant Media Server applications have Sample pages for solutions to different needs. You can review these sample pages when creating your own development.
+Ant Media Server has samples for demonstrating different use-cases. You can review these sample pages to see Ant Media Server in action.
 
-**Sample pages in Applications**
 
-* [WebRTC Video/Audio Publish](#webrtc-videoaudio-publish)
-* [WebRTC Video/Audio Play](#webrtc-videoaudio-play)
-* [WebRTC Publish with Camera](#webrtc-publish-with-camera)
-* [WebRTC Audio Publish](#webrtc-audio-publish)
-* [WebRTC Audio Play](#webrtc-audio-play)
-* [WebRTC Conference](#webrtc-conference)
-* [WebRTC Peer to Peer](#webrtc-peer-to-peer)
+### WebRTC Video Publishing
 
-Above are included in Ant Media Server Applications. These are existed by default.
+You can access this file in `{AMS_INSTALL_LOCATION}/webapps/{APPLICATION_FOLDER}/index.html`
+````
+https://domain-name.com:5443/WebRTCAppEE/index.html
+````
 
-### WebRTC Video&Audio Publish
-
-You can access this file in [AMS-DIR]/webapps/applications(LiveApp or etc.)/index.html
-
-    https://domain-name.com:5443/WebRTCAppEE/index.html
-
-You can analyze the WebRTC Video/Audio publish example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/index.html).
-
-### WebRTC Video&Audio Play
+### WebRTC Video Play
 
 You can access this file in [AMS-DIR]/webapps/application(LiveApp or etc.)/player.html
-
-    https://domain-name.com:5443/WebRTCAppEE/player.html
-
-You can analyze the WebRTC Video/Audio play example at the [Test Server](https://test.antmedia.io:5443/WebRTCAppEE/player.html).
+````
+https://domain-name.com:5443/WebRTCAppEE/player.html
+````
 
 ### WebRTC Publish with Camera
 
