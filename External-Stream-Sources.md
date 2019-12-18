@@ -2,8 +2,6 @@
 
 Ant Media Server has the ability to pull live streams from external sources. Such as; live TV streams, IP camera streams or other forms of live streams(RTSP, HLS, TS, FLV, etc.). We will first show how to pull live streams with Web Interface.
 
-> Reminder: All web interface operations and much more can be done programmatically with [REST API](https://antmedia.io/rest). Take a look at the [REST Guide](REST-Guide)  
-
 Re-streaming from External Source is available both in Community and Enterprise Edition. 
 
 ## Pull Live Streams with Web Interface
@@ -21,6 +19,4 @@ Re-streaming from External Source is available both in Community and Enterprise 
 ![](https://github.com/mekya/antmedia-doc/blob/master/restreaming-watch-pulled-stream.png)
 
 
-Ant Media Server's all methods are available via REST API. In addition, there are much more abilities available in the REST API. So that you can start/stop streams programmatically
-
-> Quick Link: [REST API Reference](https://antmedia.io/rest)  
+> Reminder: All web interface operations and much more can be done programmatically with [REST API](https://antmedia.io/rest). Take a look at the [REST Guide](REST-Guide)  
