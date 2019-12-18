@@ -8,7 +8,10 @@ Let’s have a look at how to pull stream from IP Camera.
 
 ## Add & Watch IP Camera
 
+#TODO: Please explain the operation step by step. 
+ 
 Select `LiveApp` from applications on the left side menu, then click `New Live Stream` and select “IP Camera”. Fill camera name, camera username, and camera password. You should add the ONVIF URL of the IP Camera. Generally, it is `http://IP-ADDRESS-OF-IPCAMERA:8080`. 
+
 You can also use `Auto-Discovery` feature! If IP cameras and Ant Media Server are in the same network, Ant Media Server can automatically discovers them. The screenshot of the Auto-Discovery result is shown below.
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/addipcamera.png)
@@ -24,6 +27,8 @@ Watch the IP Camera, just click the Play button on Actions.
 ## Record IP Camera Streams
 
 The Ant Media Server can save IP Camera streams as MP4 format. In addition, it record streams with defined periods such one hour, ten hours interval. You can see these recorded files on the VoD tab in the management panel. You can set the period the `settings.streamFetcherRestartPeriod` in [App Configuration](App-Configuration)
+
+# TODO: Pleas use higher resolution and "deleted stream" does not seem very promising.
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/streams.png)
 
