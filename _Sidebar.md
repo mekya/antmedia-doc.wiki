@@ -38,7 +38,7 @@
   * [-SSL Setup for Ant Media Server](SSL-Setup)
   * [-REST API Security](REST-API-Security-Documentation)
 * Integration with your Project
-  * [Ant Media Server REST API](Ant-Media-Server-REST-API)
+  * [REST Guide](REST-Guide)
   * [Web Hooks](Webhook-Integration)
   * [AWS S3](Amazon-(AWS)-S3-Integration)
   * Azure Blob
