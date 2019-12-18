@@ -1,7 +1,7 @@
 Ant Media Server has samples for demonstrating different use-cases. You can review these sample pages to see Ant Media Server in action.
 
-* `{AMS_INSTALL_LOCATION}` is the install location of Ant Media Server. `/usr/local/antmedia` is the default location.
-* `{APPLICATION_FOLDER}` is the application folder. Default applications in Enterprise Editions are `LiveApp` and `WebRTCAppEE` and default applications in Community Edition are `LiveApp` and `WebRTCApp`. 
+* `{AMS_INSTALL_LOCATION}` is the install location of Ant Media Server. It's `/usr/local/antmedia` by default.
+* `{APPLICATION_FOLDER}` is the application folder. Default applications in Enterprise are `LiveApp` and `WebRTCAppEE` . Default applications in Community Edition are `LiveApp` and `WebRTCApp`. 
 
 ### WebRTC Video Publishing
 
