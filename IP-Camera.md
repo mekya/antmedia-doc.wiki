@@ -28,9 +28,7 @@ Watch the IP Camera, just click the Play button on Actions.
 
 The Ant Media Server can save IP Camera streams as MP4 format. In addition, it record streams with defined periods such one hour, ten hours interval. You can see these recorded files on the VoD tab in the management panel. You can set the period the `settings.streamFetcherRestartPeriod` in [App Configuration](App-Configuration)
 
-# TODO: Pleas use higher resolution and "deleted stream" in the image does not seem very promising.
-
-![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/streams.png)
+![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/ipcameravod.png)
 
 ## PTZ(Pan-Tilt-Zoom) and REST API
 Ant Media Server supports PTZ calls through REST API. So that you can move your cameras left, right, top, bottom and change the zoom level. 
