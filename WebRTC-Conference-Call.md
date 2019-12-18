@@ -5,28 +5,25 @@
 >   * Server notifications about new stream joined/leaved
 -->
 
-You can implement a WebRTC conference (N-N) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
-
-1. [Prepare the HTML Page](#1--prepare-the-html-page)
-2. [How to join room](#2-how-to-join-room)
-3. [How to publish streams in the room](#3-how-to-publish-stream-in-the-room)
-4. [How to play streams in the room](#4-how-to-play-stream-in-the-room)
-5. [Server notifications about new stream joined/leaved](#5-server-notifications-about-new-stream-joinedleaved)
-
-Let’s have a look at that step by step. Before starts make sure that you've installed SSL to your Ant Media Server Enterprise Edition. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
+In this documentation, we're going to explain simply how to implement WebRTC Video Conference call with JavaScript SDK. There is already a working demo in order to see it in action in advance.
+````
+https://domain-name.com:5443/LiveApp/conference.html
+````
+> WebRTC Video Conference is available in Enterprise Edition. 
+ 
+Let’s proceed step by step about how to implement Conference Call. Before starting implementation, make sure that you've installed SSL to your Ant Media Server Enterprise Edition. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
 
 > Quick Link: [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
 
-### 1. Prepare the HTML Page
-
-In this section you need some CSS & JS in HTML pages.
+### 1. Prepare the Web Page
+Please go to `LiveApp` application folder which is under `/usr/local/antmedia/webapps/LiveApp` and create 
+a file with `conference_call.html`.
 
 <img src="https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/antmedia-conference-room.jpg" alt="Conference Room Example" align="center" />
 
+* Include JavaScript files to your page in the header as follows
 
-Include JavaScript files to your page in the header as follows
-
-```
+```javascript
 <head>
 ...
 <script src="https://webrtc.github.io/adapter/adapter-latest.js"></script>
@@ -35,9 +32,9 @@ Include JavaScript files to your page in the header as follows
 </head>
 ```
 
-Include Codes to your page in the body as follows.
+* Include Codes to your page in the body as follows.
 
-```
+```javascript
 <body>
 ...
 <div class="jumbotron">
@@ -65,92 +62,106 @@ style="font-size: 14px; display: none" style="display: none">Publishing</span>
 </body>
 ```
 
-Include Codes to your page in the script as follows.
+* Include the JavaScript codes to your page. Please take a look at the full JavaScript code at [conference.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/conference.html). We explain the callbacks below in order to provide better understanding.
 
-```
+```javascript
 <script>
 ...
-Define Media source variable, SDP variable and etc.
 
-Define websocketURL your URL.
-var websocketURL = "wss://domain-name.com:5443/WebRTCAppEE/websocket";
-
-var webRTCAdaptor = new WebRTCAdaptor(
-
-}
+var webRTCAdaptor = 
+      new WebRTCAdaptor(
+        {
+	  websocket_url : websocketURL,
+    	  mediaConstraints : mediaConstraints,
+	  peerconnection_config : pc_config,
+	  sdp_constraints : sdpConstraints,
+	  localVideoId : "localVideo",
+	  debug : true,
+	  callback : function(info, obj) {
+	    if (info == "initialized") {
+		//called by JavaScript SDK when WebSocket is connected. 				
+	    } else if (info == "joinedTheRoom") {
+		//called when this client is joined the room
+	        //obj contains streamId field which is the stream id 
+                //that this client can use to publish to the room.
+        
+                //obj also contains streams array which is the list of streams in the room
+                //so that you can play these streams in here
+                 	
+ 	    } else if (info == "streamJoined") {
+                //called when a new stream is joined to the room
+                //obj.streamId field contains the stream id				
+                //you can request to play the stream. 
+		
+	    } else if (info == "newStreamAvailable") {
+               //called after stream is requested to play and it's available to play right now
+               
+	    } else if (info == "streamLeaved") {
+	       //called when a stream is leaved from the room					
+	    } 
+            else if (info == "publish_started") {
+	       //called when stream publishing is started for this client					
+	    } 
+            else if (info == "publish_finished") {
+		//called when stream publishing has finished for this client				
+	    } 
+            else if (info == "leavedFromRoom") {
+               //called when this client is leaved from the room  
+	    } 
+            else if (info == "closed") {
+		//called when websocket connection is closed				
+	    } 
+            else if (info == "play_finished") {
+	        //called when a stream has finished playing			
+	    } 
+            else if (info == "streamInformation") {
+		//called when a stream information is received from the server				
+	    }
+	  },
+	  callbackError : function(error, message) {
+			//some of the possible errors, NotFoundError, SecurityError,PermissionDeniedError
+	  }
+});
 ...
 </script>
 ```
-### 2. How to join room
+### 2. Join a Room
 
-When WebRTCAdaptor is initialized successfully, it creates a web socket connection. After a successful connection, the client gets the “initialized” notification from the server. The server basically sends below WebSocket message to the client.
+When WebRTCAdaptor is initialized successfully, it creates a websocket connection. After a successful connection, the client gets the `initialized` notification from the server. After receiving `initialized`
+notification, you can call `joinRoom` method.
+````
+webRTCAdaptor.joinRoom(roomId , streamId);
+````
+`joinRoom` method gets two parameters
+* `roomId`:(Mandatory) The room id. If this room is not available, it will be created. 
+* `streamId`:(Optional) The stream id of the stream that this client would want to publish  
 
-    {
-    command: "notification",
-    definition: "initialized"
-    }
+### 3. Publish Stream to a Room
 
-Then clients can send join WebSocket messages to join a conference room with `joinRoom` method. In this example, "joinRoom” method performs this operation
-
-    webRTCAdaptor.joinRoom(roomId , streamId);
-
-joinRoom method sends the below WebSocket message to the server.
-
-    {
-    command: "joinRoom",
-    room: "{roomId}" 
-    }
-
-### 3. How to publish stream in the room
-
-For publishing; just call publish method as follows. ‘token’ parameter is required if a one-time token is enabled.
-
-    webRTCAdaptor.publish(streamId, token);
-
-publish method basically sends the below WebSocket message.
-
-    {
-    command: "publish",
-    streamId: "the_stream_id_of_client",
-    token: "the_id_of_token"
-    }
+Just call publish method as follows. 
+````
+webRTCAdaptor.publish(streamId, token);
+````
+`publish` method gets two parameters:
+*`streamId`:(Mandatory) Stream id of the stream.
+* `token`: It's required only when one-time token is enabled. 
 
 
-### 4. How to play stream in the room
+### 4. Play Stream in a Room
 
-For playing; call the play method such as; ‘token’ parameter is required if one-time token is enabled.
+Call the play method. In conference call the correct place to call method is when `joinedTheRoom` and `streamJoined` notifications are received. 
+```
+webRTCAdaptor.play(streamId, token);
+```
+`play` method gets two parameters:
+*`streamId`:(Mandatory) Stream id of the stream.
+* `token`: It's required only when one-time token is enabled. 
 
-    webRTCAdaptor.play(streamId, token);
 
-Play method sends the below WebSocket message to the server.
-
-    {
-    command: "play",
-    streamId: "id_of_stream_for_playing",
-    token: "the_id_of_token",
-    room: "the_id_of_room"
-    }
-
-### 5. Server notifications about new stream joined/leaved
-
-When a new participant joins the room after the client, the server sends a notification message so that current participants can play it. WebRTCAdaptor callback method is invoked for the below WebSocket message;
-
-    {
-    command : "notification",
-    definition : "streamJoined",
-    streamId: "new_stream_id_joined_the_room"
-    }
-
-When a new participant leaves the room, the server sends a notification message so that current participants can stop and remove it. This notification also triggers WebRTCAdaptor callback method for the below WebSocket message is;
-
-    {
-    command : "notification",
-    definition : "streamLeaved",
-    streamId: "stream_id_leaved_the_room"
-    }
-
-This tutorial will give an idea about WebRTC Conference Call applications.
-
-You can analyze and follow the [Conference Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/conference.html) in the Github also.
-
-You can analyze the example [at the Test Server](https://test.antmedia.io:5443/WebRTCAppEE/conference.html).
+### 5. Server Notifications 
+Here are the conference related notifications that callback is invoked for. Please check the [conference.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/conference.html) for proper usage. 
+* `joinedTheRoom`: Called when WebSocket is connected. It has parameter that contains stream id for publishing and streams array in order to play the stream.   
+* `streamJoined`:  Called when a new stream is joined to the room. It has parameter about the stream id for playing. 
+* `newStreamAvailable`: Called when a previously joined stream is ready to play. 
+* `streamLeaved`: Called when a stream is leaved from the room. 
+* `leavedFromRoom`: Called when this client is leaved from the room. 
