@@ -5,7 +5,7 @@ Ant Media Server can ingest/accept WebRTC and RTMP streams and can re-stream RTM
 
 There are three ways for WebRTC Publishing:
 
-1. [Publish with Web browser (Mobile and Desktop)](WebRTC-Publishing)
+1. Publish with Web browser (Mobile and Desktop)
 2. Publish with Mobile App (Android and iOS)
 3. Publish with Embedded SDK
 
