@@ -1,24 +1,30 @@
-You can implement a WebRTC Peer to Peer (1-1) solution with Ant Media Server Javascript SDK. Let’s have a look at that step by step.
+In this documentation, we're going to explain how to implement WebRTC Peer to Peer Communication with JavaScript SDK. There is already a working demo for this. You can check it out in advance.
 
-1. [Prepare the HTML Page](#1-prepare-the-html-page)
-2. [How to join peer to peer connection](#2-how-to-join-peer-to-peer-connection)
-3. [How to leave peer to peer connection](#3-how-to-leave-peer-to-peer-connection)
-4. [Turn on/turn off camera, mute/unmute mic](#4-turn-onturn-off-camera-muteunmute-mic)
-5. [TURN server may be required for P2P.  Coturn can be used](#5-turn-server-may-be-required-for-p2p--coturn-can-be-used)
+````
+https://domain-name.com:5443/LiveApp/peer.html
+````
+File is located `/usr/local/antmedia/webapps/LiveApp/peer.html`
 
-Firstly, you need Ant Media Server Enterprise Edition in this solution. Also, you need SSL for your Ant Media Server Instance. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
+> WebRTC Video Conference is available in Enterprise Edition. 
+
+## Implementation of Peer to Peer Communication
+
+Let’s proceed step by step for implementing Peer to Peer Call. Before starting implementation, make sure that you've installed SSL to your Ant Media Server Enterprise Edition. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
 
 > Quick Link: [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
 
-### 1. Prepare the HTML Page
+ 
+### 1. Prepare the Web Page
+Please go to `LiveApp` application folder which is under `/usr/local/antmedia/webapps/LiveApp` and create 
+a file with `peer.html`.
 
-In this section you need some CSS & JS in HTML pages.
+# TODO: Putting Trump in the image may not be very good idea. It's politics. Please change the image with more regular one. 
 
 <img src="https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/antmedia-peer-to-peer.jpg" alt="WebRTC Peer to Peer Communication" align="center" />
 
 Include JavaScript files to your page in the header as follows
 
-```
+```javascript
 <head>
 ...
 <script src="https://webrtc.github.io/adapter/adapter-latest.js"></script>
@@ -29,7 +35,7 @@ Include JavaScript files to your page in the header as follows
 
 Include Codes to your page in the body as follows.
 
-```
+```javascript
 <body>
 ...
 <video id="localVideo" autoplay muted width="480"></video>
@@ -52,9 +58,9 @@ Include Codes to your page in the body as follows.
 </body>
 ```
 
-Include Codes to your page in the script as follows.
+* Include the JavaScript codes to your page. Please take a look at the full JavaScript code at [peer.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html). 
 
-```
+```javascript
 <script>
 ...
 Define Media Source variable, SDP variable and etc.
@@ -62,87 +68,100 @@ Define Media Source variable, SDP variable and etc.
 Define websocketURL your URL.
 var websocketURL = "wss://domain-name.com:5443/WebRTCAppEE/websocket";
 
-var webRTCAdaptor = new WebRTCAdaptor(
-
-## There is something missing here
-
-}
+var webRTCAdaptor = new WebRTCAdaptor({
+		  websocket_url: websocketURL,
+		  mediaConstraints: mediaConstraints,
+		  peerconnection_config: pc_config,
+		  sdp_constraints: sdpConstraints,
+		  localVideoId: "localVideo",
+		  remoteVideoId: "remoteVideo",
+		  callback: function(info) {
+			  if (info == "initialized") {
+				  console.log("initialized");
+			  }
+			  else if (info == "joined") {
+				  //joined the stream
+				  console.log("joined");
+			  }
+			  else if (info == "leaved") {
+				  //leaved the stream
+				  console.log("leaved");
+			  }
+		  },
+		  callbackError: function(error) {
+			  //some of the possible errors, NotFoundError, SecurityError,PermissionDeniedError
+			  
+			  console.log("error callback: " + error);
+			  alert(error);
+		  }
+	  });
+	
 ...
 </script>
 ```
 
-### 2. How to join peer to peer connection
+### 2. Join a Peer to Peer Communication
 
-When WebRTCAdaptor is initialized successfully, it creates a web socket connection. After a successful connection, the client gets the “initialized” notification from the server. The server basically sends below WebSocket message to the client.
+When WebRTCAdaptor is initialized successfully, it creates a web socket connection. After a successful connection, the client gets the “initialized” notification from the server. After receiving `initialized`
+notification, you can call `join` method.
+````
+webRTCAdaptor.join(streamId);
+````
+`join` method gets one parameter
+* `streamId`:(Mandatory) The id of the peer to peer connection that this client would want to join  
 
-    {
-    command: "notification",
-    definition: "initialized"
-    }
 
-Then clients can send join WebSocket messages to join a peer to peer connection with `join` method. In this example, "join” method performs this operation
+If `join` method returns successful, the server responds with `joined` notification. As a result `callback``
+method is called with `joined` notification.
 
-    webRTCAdaptor.join(streamId);
+### 3. Leave from a Peer to Peer Communication
 
-join method sends the below WebSocket message to the server.
+When you want to leave from Peer to Peer connection, just call `leave` method. 
+````
+webRTCAdaptor.leave(streamId);
+````
+`leave` method gets one parameter
+* `streamId`:(Mandatory) The id of the peer to peer connection that this client would want to leave from  
 
-    {
-    command: "join",
-    streamId: "{streamId}" 
-    }
 
-If join method sends a successful, the server responds below message to the client.
+## Auxiliary Methods
 
-    {
-    command: "notification",
-    definition: "joined"
-    }
+JavaScript SDK provides several auxiliary methods to provide enough flexibility in your application. 
 
-### 3. How to leave peer to peer connection
+* `turnOffLocalCamera`: Turn off the local camera in WebRTC Peer to Peer Communication 
+````
+webRTCAdaptor.turnOffLocalCamera();
+````
+ 
+* `turnOnLocalCamera`: Turn on the local camera in WebRTC Peer to Peer Communication
+````
+webRTCAdaptor.turnOnLocalCamera();
+````
+* `muteLocalMic`: Mutes the local microphone in WebRTC Peer to Peer Communication
+````
+webRTCAdaptor.muteLocalMic();
+````
 
-When a new participant leaves the peer to peer connection, the server sends a notification message so that current participants can stop and remove it. This notification also triggers WebRTCAdaptor callback method for the below WebSocket message is;
+* `unmuteLocalMic`: Unmute the local microphone in WebRTC Peer to Peer Communication
+````
+webRTCAdaptor.unmuteLocalMic();
+````
+### TURN Server
 
-    {
-    command : "leave",
-    streamId: "{streamId}"
-    }
+In some cases, Peer to Peer Communication cannot be established and a relay server is required for video/audio transmission. For this requirement, TURN servers are needed to relay the video/audio.   
 
-### 4. Turn on/turn off camera, mute/unmute mic
+![WebRTC DataPaths](https://github.com/mekya/antmedia-doc/blob/master/dataPathways.png?raw=true)
 
-You can fully control in client-side with WebRTC Adaptor Javascript SDK. 
-
-When you call below function, Client camera will turn off
-
-    webRTCAdaptor.turnOffLocalCamera();
-
-When you call below function, Client camera will turn on
-
-    webRTCAdaptor.turnOnLocalCamera();
-
-When you call below function, Client mic will mute
-
-    webRTCAdaptor.muteLocalMic();
-
-When you call below function, Client mic will unmute
-
-    webRTCAdaptor.unmuteLocalMic();
-
-### 5. TURN server may be required for P2P.  Coturn can be used
-
-You can use TURN Server in WebRTC Peer to Peer Connection. If you want to use TURN Server, you should define `pc_config` in peer.html page.
-
-    var pc_config =
-    {
+[Coturn](https://github.com/coturn/coturn) can be used as a TURN Server.
+You can enter TURN Server credentials in [peer.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html) as follows.
+````javascript
+var pc_config =
+  {
     'iceServers' : 
-    [ {
-    'urls' : 'turnServerURL',
-    'username' : 'turnServerUsername',
-    'credential' : 'turnServerCredential'
-    } ]
-    };
-
-This tutorial will give an idea about WebRTC Peer to Peer Communication applications.
-
-You can analyze and follow the [Peer to Peer Communication Example](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/peer.html) in the Github also.
-
-You can analyze the example [at the Test Server](https://test.antmedia.io:5443/WebRTCAppEE/peer.html).
+       [ {
+         'urls' : 'turnServerURL',
+         'username' : 'turnServerUsername',
+         'credential' : 'turnServerCredential'
+       } ]
+  };
+````
