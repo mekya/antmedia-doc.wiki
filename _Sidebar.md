@@ -18,7 +18,7 @@
   * Embedded Web Player
 * [Conference Call](WebRTC-Conference-Call)
 * [-Peer to Peer Call](WebRTC-Peer-to-Peer-Communication)
-* [-Adaptive Bitrate(Multi-Bitrate) Streaming](Adaptive-Bitrate-Streaming)
+* [Adaptive Bitrate(Multi-Bitrate) Streaming](Adaptive-Bitrate-Streaming)
 * Video on Demand Streaming
 * Simulcasting to Social Media Channels
 * Clustering & Scaling
