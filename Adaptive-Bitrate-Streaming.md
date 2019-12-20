@@ -37,16 +37,18 @@ The configuration above will create videos at 1080p, 720p and 360p resolutions i
 
 ### 2. Configuration file
 
-Open your configuration file for your favorite editor.
+* Open your configuration file for your favorite editor.
+`vim {INSTALL_DIR}/webapps/{APP_NAME}/WEB-INF/red5-web.properties`
 
-* `vim {INSTALL_DIR}/webapps/{APP_NAME}/WEB-INF/red5-web.properties`
+* Add following lines
+`settings.encoderSettingsString=360,800000,64000,240,500000,32000` 
 
-Add following lines
-
-`settings.encoderSettingsString=360,800000,64000,240,500000,32000` Resolution height,Video bitrate per second, Audio bitrate per second
-
-save and close file.
-
-360,800000,64000 > Resolution height,Video bitrate per second, Audio bitrate per second
-240,500000,32000 > Resolution height,Video bitrate per second, Audio bitrate per second
-
+Format is `Resolution Height`,`Video Bitrate Per Second`, `Audio Bitrate Per Second`.
+So that the string above add two adaptive bitrates. 
+  1. 360p, 800Kbps Video Bitrate, 64Kbps Audio Bitrate 
+  2. 240p, 500Kbps Video Bitrate, 32Kbps Audio Bitrate
+ 
+* Save and close file. After manual adaptive bitrate settings, you need to restart the Ant Media Server
+````
+sudo service antmedia restart
+````
