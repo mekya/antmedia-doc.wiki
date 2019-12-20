@@ -5,10 +5,12 @@
 >   * Server notifications about new stream joined/leaved
 -->
 
-In this documentation, we're going to explain simply how to implement WebRTC Video Conference call with JavaScript SDK. There is already a working demo in order to see it in action in advance.
+In this documentation, we're going to explain simply how to implement WebRTC Video Conference call with JavaScript SDK. There is already a working demo for this. You can check it out in advance.
 ````
 https://domain-name.com:5443/LiveApp/conference.html
 ````
+File is located `/usr/local/antmedia/webapps/LiveApp/conference.html`
+
 > WebRTC Video Conference is available in Enterprise Edition. 
  
 Let’s proceed step by step about how to implement Conference Call. Before starting implementation, make sure that you've installed SSL to your Ant Media Server Enterprise Edition. If you haven’t got any domain for your Ant Media Server, you can get a free domain in [Freenom](https://www.freenom.com/).
