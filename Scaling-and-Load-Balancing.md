@@ -1,20 +1,20 @@
-In this documentation, you will learn how to install MongoDB, Ant Media Server Cluster mode and HAProxy Load Balancer with SSL termination
-
-# Scaling 
-Ant Media Server can run in cluster mode which means number of Ant Media Server instances(nodes) can work together to support higher number of viewers and publishers. In other words, you can publish a live stream to one node of Ant Media Server in the cluster and you can watch the stream in another node in the cluster.
+Ant Media Server can run in cluster mode which means number of Ant Media Server instances(nodes) can work together to scale number of viewers and publishers. In other words, you can publish a live stream to one node of Ant Media Server in the cluster and you can watch the stream in another node in the cluster.
   
 # TODO: Add Cluster Diagram
 
 Ant Media Server Cluster has mainly four components. 
 1. **Database(MongoDB):** Stream information is recorded to database(MongoDB) to let all nodes access the data. Stream information contains the bitrates, settings, origin node of the stream, etc. 
+
 2. **Origin Group:** This group consists of Ant Media Server nodes which ingest streams and do the necessary actions such as transcoding, transmuxing, etc. Nodes in origin group distribute the streams to the nodes in the edge group. Viewers should not get connected to the nodes in the origin group to play the streams. Nodes in the origin group generally can have GPU if adaptive bitrates are enabled in the cluster.    
-3. **Edge Group:** This group consists of Ant Media Server nodes which get streams from nodes in the origin group and send to the viewers. Nodes in this group should not ingest stream and these nodes does not perform any actions like transcoding or transmuxing. They only get the stream from origin and send it to the viewers.   
-4. **Load Balancer:**
+
+3. **Edge Group:** This group consists of Ant Media Server nodes which get streams from nodes in the origin group and send to the viewers. Nodes in this group should not ingest stream and these nodes does not perform any actions like transcoding or transmuxing. They only get the stream from origin and send it to the viewers.  
+ 
+4. **Load Balancer:** This component is the frontend for the viewers and publishers. It receives the request from the users and forwards the request to a node in the origin or edge group. It balances the incoming load into the nodes running in the backend. 
 
 
 To run Ant Media Server in Clustering please follow these steps.
 
-### Install MongoDB into a server
+## Installing Database(MongoDB)
 MongoDB 
 ```
 wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
