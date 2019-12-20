@@ -1,13 +1,21 @@
-In this documentation, you will learn how to install MongoDb, Antmedia Server Cluster mode and Haproxy Load Balancer with SSL termination
+In this documentation, you will learn how to install MongoDB, Ant Media Server Cluster mode and HAProxy Load Balancer with SSL termination
 
-1. [Installing MongoDB](#1-Install-MongoDB-into-a-server)
-2. [Changing instances mode to Cluster](#2-Changing-instances-mode-to-Cluster)
-3. [Installing Load Balancer](#3-Load-Balancer-with-HAProxy-SSL-Termination) 
+# Scaling 
+Ant Media Server can run in cluster mode which means number of Ant Media Server instances(nodes) can work together to support higher number of viewers and publishers. In other words, you can publish a live stream to one node of Ant Media Server in the cluster and you can watch the stream in another node in the cluster.
+  
+# TODO: Add Cluster Diagram
+
+Ant Media Server Cluster has mainly four components. 
+1. **Database(MongoDB):** Stream information is recorded to database(MongoDB) to let all nodes access the data. Stream information contains the bitrates, settings, origin node of the stream, etc. 
+2. **Origin Group:** This group consists of Ant Media Server nodes which ingest streams and do the necessary actions such as transcoding, transmuxing, etc. Nodes in origin group distribute the streams to the nodes in the edge group. Viewers should not get connected to the nodes in the origin group to play the streams. Nodes in the origin group generally can have GPU if adaptive bitrates are enabled in the cluster.    
+3. **Edge Group:** This group consists of Ant Media Server nodes which get streams from nodes in the origin group and send to the viewers. Nodes in this group should not ingest stream and these nodes does not perform any actions like transcoding or transmuxing. They only get the stream from origin and send it to the viewers.   
+4. **Load Balancer:**
 
 
 To run Ant Media Server in Clustering please follow these steps.
 
-### 1. Install MongoDB into a server
+### Install MongoDB into a server
+MongoDB 
 ```
 wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
 echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu `lsb_release -cs`/mongodb-org/4.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.2.list
