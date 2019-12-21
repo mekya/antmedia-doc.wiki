@@ -14,49 +14,50 @@ Ant Media Server Cluster has mainly four components.
 
 To run Ant Media Server in Clustering please follow these steps.
 
-## Installing Database(MongoDB)
-MongoDB 
+## 1. Installing Database(MongoDB)
+You can install MongoDB to an instance or even you can make cluster installation for MongoDB. In this documentation, we explain how to install MongoDB to a Ubuntu 16.04 box.
+ 
+* Connect your instance and Run the following commands in the shell 
 ```
 wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
 echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu `lsb_release -cs`/mongodb-org/4.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.2.list
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 ```
-* Set bind_ip value as 0.0.0.0 in /etc/mongod.conf file to let all connections to the MongoDB.
+* Set `bind_ip` value as `0.0.0.0` in `/etc/mongod.conf` file to let MongoDB accept connections from other nodes. _0.0.0.0 means "listen on every available network interface" If you don't have a firewall, you will accept all connection from everywhere to your MongoDB server. We recommend adding security credentials to your MongoDB instance with following commands._
 
-> 0.0.0.0 that means "listen on every available network interface" If you dont have a firewall, you will accept all connection from everywhere to your mongodb server. We recommend to put on following commands.
-
+  * Connect to the MongoDB shell
+  ```
+  mongo
+  ```
+  * Create admin user and password (please change the values for `user` and `pwd` fields)
+  ```
+  db.createUser(
+    {
+      user: "superadmin",
+      pwd: "admin",
+      roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+    }
+  )
+  ```
+  * Enable security in MongoDB confiruation 
+  ```
+  sed -i 's/#security:/security:\n  authorization: "enabled"/g' /etc/mongod.conf
+  ```
+  * Finally restart mongod service
+  ```
+  systemctl restart mongod 
+  ```
+* Enable MongoDB start at boot
+````
+sudo systemctl enable mongod.service
+````
+* Restart MongoDB 
 ```
-1. Run the following command on terminal
-
-mongo 
-
-2. Run the following query to create admin user and password (please change user and pwd lines)
-
-db.createUser(
-  {
-    user: "superadmin",
-    pwd: "admin",
-    roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
-  }
-)
-
-3. Run the following command 
-
-sed -i 's/#security:/security:\n  authorization: "enabled"/g' /etc/mongod.conf
-
-4. Finally restart mongod service
-
-systemctl restart mongod
-
+sudo systemctl restart mongod
 ```
 
-* Restart Mongodb and make sure that you can connect to the MongoDB with something like `sudo systemctl restart mongod`
-
-* Make Mongodb start at boot
-`sudo systemctl enable mongod.service`
-
-### 2. Changing instances mode to Cluster
+## 2. Changing instances mode to Cluster
 
 Run the command to restart Ant Media Server in DB based cluster mode
 
