@@ -24,7 +24,9 @@ echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu `lsb_release -cs`/m
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 ```
-* Set `bind_ip` value as `0.0.0.0` in `/etc/mongod.conf` file to let MongoDB accept connections from other nodes. _0.0.0.0 means "listen on every available network interface" If you don't have a firewall, you will accept all connection from everywhere to your MongoDB server. We recommend adding security credentials to your MongoDB instance with following commands._
+* Set `bind_ip` value as `0.0.0.0` in `/etc/mongod.conf` file to let MongoDB accept connections from other nodes. 
+  
+  _0.0.0.0 means `listen on every available network interface`. If you don't have a firewall, you will accept all connection from everywhere to your MongoDB server. We recommend adding security credentials to your MongoDB instance with following commands._
 
   * Connect to the MongoDB shell
   ```
@@ -57,29 +59,34 @@ sudo systemctl enable mongod.service
 sudo systemctl restart mongod
 ```
 
-## 2. Changing instances mode to Cluster
+## 2. Installing Origin Group and Edge Group
 
-Run the command to restart Ant Media Server in DB based cluster mode
+The general approach is generally preparing an OS image to start new instances for Origin or Edge group. In order to make Ant Media Server to run in Cluster mode, you just need to run the following command.
 
-`sudo /usr/local/antmedia/change_server_mode.sh cluster <MONGO_SERVER_IP>`
+````
+cd /usr/local/antmedia
+sudo change_server_mode.sh cluster <MONGODB_SERVER_IP>
+````
 
-> Additionally, Do not forget to open 5000 TCP port for all nodes in order to nodes found each other
+You can monitor all nodes in the cluster by visiting the following page in any node in the cluster.
+````
+http://<ANT_MEDIA_SERVER_NODE_IP>:5080/#/cluster
+````
 
-**Note:** run the command to exit from cluster mode and restart Ant Media Server in standalone mode.
+#### Basics of Clustering
+* Each instance register itself to the MongoDB.
+* When an instance starts receiving a live stream, it register itself as the origin of the stream.
+* When the load balancer forwards a play request to any of the nodes in the edge group
+  * Node gets the stream origin from MongoDB
+  * Node fetches live stream from the origin node
+  * Distribute stream to the viewers
 
-`sudo /usr/local/antmedia/change_server_mode.sh standalone`
 
-> As new Ant Media Server instances started in DB Based Cluster mode, they are automatically added to the cluster. You can check nodes from Management Console.
-
-`http://<ANT_MEDIA_SERVER_NODE_k_IP>:5080/#/cluster`
-
-#### How DB Based Cluster Works?
-
-* In this mode there are no multicast messages.
-* Newly started instance register it to the MongoDB.
-* When an instance starts to receive live stream, it register itself as origin of the stream.
-* When the load balancer forwards a play request to any of the instances in the cluster, instance get the origin from MondoDB. It fetches live stream from the origin and send to audience.
-
+For any case, if you want to return back to standalone mode, just run the following command
+````
+cd /usr/local/antmedia
+sudo change_server_mode.sh standalone
+````
 ### 3. Load Balancer with HAProxy SSL Termination
 
 Load Balancer is the sister of cluster so If you make Ant Media Server instances run in Cluster Mode. Then a load balancer will be required to balance the load.
