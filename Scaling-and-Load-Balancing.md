@@ -61,14 +61,14 @@ sudo systemctl restart mongod
 
 ## 2. Installing Origin Group and Edge Group
 
-The general approach is generally preparing an OS image to start new instances for Origin or Edge group. In order to make Ant Media Server to run in Cluster mode, you just need to run the following command.
+The general approach is generally preparing an OS image to start new instances for Origin or Edge group whenever it's required. You can easily switch Ant Media Server mode from `standalone` mode to `cluster` mode or vice versa. Let's switch running standalone Ant Media Server to cluster mode.  In order to make Ant Media Server to run in Cluster mode, you just need to run the following command.
 
 ````
 cd /usr/local/antmedia
 sudo change_server_mode.sh cluster <MONGODB_SERVER_IP>
 ````
 
-You can monitor all nodes in the cluster by visiting the following page in any node in the cluster.
+You can monitor all nodes in the cluster by visiting the web page below in any node.
 ````
 http://<ANT_MEDIA_SERVER_NODE_IP>:5080/#/cluster
 ````
