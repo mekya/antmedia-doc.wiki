@@ -10,8 +10,8 @@ If you're running Ant Media Server on your local computer, you can also visit `h
 
     ![Go to the play.html](https://antmedia.io/wp-content/uploads/2019/12/hls-streaming-play-html.png)
 
-3. Press `Start Play` button. After you press the button, WebRTC stream starts playing
+3. Press `Start Play` button. After you press the button, HLS stream starts playing
 
-    ![Press Start Playing Button](https://ant-media.github.io/Ant-Media-Server/doc/images/4_Press_Start_Play_Button.jpg)
+    ![Press Start Playing Button](https://antmedia.io/wp-content/uploads/2019/12/hls-playing-play-html.png)
 
 Congrats. You're playing with HLS.
