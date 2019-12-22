@@ -6,11 +6,9 @@ HLS Playing is available in both Community and Enterprise Editions. Before playi
 
 If you're running Ant Media Server on your local computer, you can also visit `http://localhost:5080/WebRTCAppEE/play.html`
 
-2. Write the stream id in the name parameter
+2. Write the stream id in the name & playOrder parameters
 
-
-
-    ![Go to the play.html](https://ant-media.github.io/Ant-Media-Server/doc/images/3_Go_to_Play_Page.jpg)
+    ![Go to the play.html](https://antmedia.io/wp-content/uploads/2019/12/hls-streaming-play-html.png)
 
 3. Press `Start Play` button. After you press the button, WebRTC stream starts playing
 
