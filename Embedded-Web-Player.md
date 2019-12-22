@@ -1,6 +1,6 @@
 You can use Play.html page on your website with Iframe. Play.html page is in the Application folder on Ant Media Server. 
 
-### You can use 4 parameters in play.html
+### Play.html have 4 parameters
 
 1. "id": the stream id to play. It is mandatory.
 2. "token": the token to play the stream. It's mandatory if token security is enabled on the server side.
