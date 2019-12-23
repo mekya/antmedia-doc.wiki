@@ -27,7 +27,7 @@
   * [-Installation in Azure](Scaling-with-Azure)
 * [WebRTC SDKs](WebRTC-SDKs)
   * [-JavaScript SDK](WebRTC-JavaScript-SDK-Documentation)
-  * [Android SDK](WebRTC-Android-SDK-Documentation)
+  * [-Android SDK](WebRTC-Android-SDK-Documentation)
   * [-iOS SDK](WebRTC-iOS-SDK-Documentation)
   * [-Embedded SDK](WebRTC-Embedded-SDK-Documentation)
 * RTMP SDKs
