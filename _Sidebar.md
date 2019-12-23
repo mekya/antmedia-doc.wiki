@@ -56,5 +56,7 @@
 * [WebRTC - WebSocket Messaging Reference](WebRTC-WebSocket-Messaging-Reference)
 * Streaming Protocols
 
+* Nginx Load Balancer
+
 ## FAQ
 * Pixelating issue?
