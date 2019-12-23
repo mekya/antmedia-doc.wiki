@@ -21,6 +21,7 @@ https://your_domain_name:5443/WebRTCAppEE/play.html?name=stream1&playOrder=hls
 ![Press Start Playing Button](https://antmedia.io/wp-content/uploads/2019/12/hls-playing-play-html.png)
 
 > Some browsers autoplay ability disabled by Google Chrome & Mozilla Firefox. Look at below links:
+
 > https://developers.google.com/web/updates/2017/09/autoplay-policy-changes
 > https://hacks.mozilla.org/2019/02/firefox-66-to-block-automatically-playing-audible-video-and-audio/
 
