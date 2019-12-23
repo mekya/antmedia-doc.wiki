@@ -229,17 +229,18 @@ sudo apt-get install haproxy=2.0.\*
   ```
 
 
-## Starting HAProxy
+### Starting HAProxy
 
-When everything is comple restart the HAProxy
+When everything is complete, restart the HAProxy
 
-`systemctl restart haproxy`
+```
+systemctl restart haproxy
+```
 
-and you can view status of the instance through http://HAPROXY_LB:6080/haproxy_stats URL
+and you can view status of the instance through `http://HAPROXY_LB:6080/haproxy_stats` URL
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/haproxy_monitoring.png)
 
-If you have any questions or comments,  just send an email to contact at antmedia dot io or fill the <a href="https://antmedia.io/#contact">contact form.</a>
 
 
 
