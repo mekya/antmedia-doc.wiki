@@ -7,17 +7,18 @@ HLS Playing is available in both Community and Enterprise Editions. Before playi
 If you're running Ant Media Server on your local computer, you can also visit `http://localhost:5080/WebRTCAppEE/play.html`
 
 You will encounter Stream ID doesn't exist popup error.
+
 ![](https://antmedia.io/wp-content/uploads/2019/12/Screenshot-from-2019-12-23-17-37-53.png)
 
 2. Write the stream ID & HLS play order parameters in URL as below.
 
 https://your_domain_name:5443/WebRTCAppEE/play.html?name=stream1&playOrder=hls
 
-    ![Go to the play.html](https://antmedia.io/wp-content/uploads/2019/12/hls-streaming-play-html.png)
+![Go to the play.html](https://antmedia.io/wp-content/uploads/2019/12/hls-streaming-play-html.png)
 
 3. Press `Start Play` button. After you press the button, HLS stream starts playing
 
-    ![Press Start Playing Button](https://antmedia.io/wp-content/uploads/2019/12/hls-playing-play-html.png)
+![Press Start Playing Button](https://antmedia.io/wp-content/uploads/2019/12/hls-playing-play-html.png)
 
 Some browsers autoplay ability disabled by Google Chrome & Mozilla Firefox. Look at below links:
 https://developers.google.com/web/updates/2017/09/autoplay-policy-changes
