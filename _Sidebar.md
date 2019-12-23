@@ -14,8 +14,8 @@
     * [-IP Camera](IP-Camera)
 * [Playing Live Streams](Playing-Live-Streams)
   * [WebRTC Playing](WebRTC-Playing)
-  * HLS Playing
-  * Embedded Web Player
+  * [HLS Playing](HLS-Playing)
+  * [Embedded Web Player](Embedded-Web-Player)
 * [Conference Call](WebRTC-Conference-Call)
 * [-Peer to Peer Call](WebRTC-Peer-to-Peer-Communication)
 * [Adaptive Bitrate(Multi-Bitrate) Streaming](Adaptive-Bitrate-Streaming)
