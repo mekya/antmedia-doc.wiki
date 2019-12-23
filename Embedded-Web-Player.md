@@ -11,6 +11,14 @@ You can use Play.html page on your website with Iframe. Play.html page is in the
 
 `<iframe width="560" height="315" src="https://your_domain_name:5443/LiveApp/play.html?name=125214322064017559554903" frameborder="0" allowfullscreen></iframe>`
 
+![](https://antmedia.io/wp-content/uploads/2019/12/Screenshot-from-2019-12-23-19-50-09.png)
+
+Iframe status changes to playing when any broadcast is streaming as below image
+
+![](https://antmedia.io/wp-content/uploads/2019/12/Screenshot-from-2019-12-23-19-52-47.png)
+
+
+
 
 
 
