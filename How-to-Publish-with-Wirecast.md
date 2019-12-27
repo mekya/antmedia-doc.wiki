@@ -1,3 +1,5 @@
+# Draft
+
 In Ant Media Server create a live stream with name: WireCast1:
 
 ![](https://github.com/mekya/antmedia-doc/blob/master/images/wirecast/image6.png?raw=true)
@@ -34,5 +36,6 @@ Live stream in Ant Media Server will change into Broadcasting status:
 
 Click Play and watch the stream:
 ![](https://github.com/mekya/antmedia-doc/blob/master/images/wirecast/image9.png?raw=true)
+
 
 
