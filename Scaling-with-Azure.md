@@ -112,11 +112,11 @@ We are going to use Let’s Encrypt for enabling SSL. Let’s Encrypt is a FREE,
 * Open a terminal.
 * Install certbot
 
-    sudo apt-get install certbot
+`sudo apt-get install certbot`
 
 * Executed the following command by writing your email address and your domain
 
-    sudo certbot certonly --email your_email_address -d your_domain --agree-tos --manual
+`sudo certbot certonly --email your_email_address -d your_domain --agree-tos --manual`
 
 ![](https://antmedia.io/wp-content/uploads/2019/12/Screen-Shot-2019-12-12-at-01.11.40-768x364.png)
 
@@ -132,7 +132,7 @@ the files(cert.pem, chain.pem, fullchain.pem, privkey.pem) which are created und
 
 * Run the below command to have PFX file
 
-    sudo openssl pkcs12 -inkey ./privkey.pem -in ./cert.pem -export -out murat.antmedia.io.pfx
+`sudo openssl pkcs12 -inkey ./privkey.pem -in ./cert.pem -export -out murat.antmedia.io.pfx`
 
 Now you have the PFX file.
 
@@ -150,12 +150,6 @@ When creating the Azure Application Gateway, we will provide this certificate.
 
 After that, you can open your Ant Media Server instance with `https://your_domain` URL. For the full guide that describes setting up a clustering solution in Azure, please have a look at [this post](https://antmedia.io/how-to-setup-ant-media-server-clustering-on-azure).
 
-
 References:
 
 https://docs.microsoft.com/en-us/azure/application-gateway/end-to-end-ssl-portal
-
-
-
-
-
