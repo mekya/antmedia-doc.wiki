@@ -7,6 +7,12 @@ This feature running automatically defined script after MP4 Muxing process is fi
 
 Add script setting in `[AMS-DIR]` / `webapps` / `applications(LiveApp or etc.)` / `WEB-INF` / `red5-web.properties`
 
+Usage:
+
+    settings.muxerFinishScript
+
+Example Usage:
+
     settings.muxerFinishScript=/Script-DIR/scriptFile.sh
 
 Save the file and restart the server
@@ -25,8 +31,12 @@ Setting References: [settings.muxerFinishScript Setting](Application-Configurati
 
 After the muxing process is finished, the AMS runs the following code snippets.
 
-    /Script-DIR/scriptFile.sh fullPathOfMP4File
+    scriptFilePath fullPathOfMP4File
+
+Example:
+
+    ~/test_script.sh /usr/local/antmedia/webapps/LiveApp/streams/test_stream.mp4
 
 When script finished successfully, AMS writes in INFO log as a below:
 
-    running muxer finish script: ~/test_script_exe.sh /usr/local/antmedia/webapps/LiveApp/streams/test_stream.mp4
+    running muxer finish script: ~/test_script.sh /usr/local/antmedia/webapps/LiveApp/streams/test_stream.mp4
