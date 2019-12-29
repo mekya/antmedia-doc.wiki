@@ -21,7 +21,7 @@ Let’s proceed step by step about how to implement Conference Call. Before star
 Please go to `LiveApp` application folder which is under `/usr/local/antmedia/webapps/LiveApp` and create 
 a file with `conference_call.html`.
 
-<img src="https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/antmedia-conference-room.jpg" alt="Conference Room Example" align="center" />
+<img src="https://antmedia.io/wp-content/uploads/2019/12/ant-media-server-conference.jpg" alt="Conference Room Example" align="center" />
 
 * Include JavaScript files to your page in the header as follows
 
