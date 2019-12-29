@@ -12,6 +12,41 @@ you will learn the basics of WebRTC JavaScript SDK and JavaScript Error Callback
 * `getUserMedia(mediaConstraints, audioConstraint)`: It's called to get access to audio and video sources in the browser
 * `openScreen(audioConstraint, openCamera)`: It's called to access the screen sharing session
 * `openStream(mediaConstraints)`: It's called to open screen, camera or audio resources
+* `closeStream(streamId)`: Closes stream, if you want to stop peer connection, call stop(streamId)
+* `checkExtension()`: Checks chrome screen share extension is avaiable. If exists it call callback with "screen_share_extension_available".
+* `enableMicInMixedAudio(enable)`: Enable Microphone in Mixed Audio.
+* `publish(streamId, token)`: It's called to publish stream
+* `joinRoom(roomName, streamId)`: You can use N to N WebRTC, call Join Room function. Check this: [Conference Call](#WebRTC-Conference-Call)
+* `play(streamId, token, roomId)`: When play the stream in N to N WebRTC, call this function.
+* `stop(streamId)`: When stop the stream, call this function.
+* `join(streamId)`: When join the stream in WebRTC, call this function.
+* `leaveFromRoom(roomName)`: Leave from room, call this function.
+* `leave(streamId)`: Leave the stream, call this function.
+* `getStreamInfo(streamId)`: Returns information about a stream.
+* `gotStream(stream)`: This function, reassign stream values.
+* `switchVideoCapture(streamId)`: This function provide to switch video capture.
+* `switchDesktopCapture(streamId)`: Switch desktop capture.
+* `switchVideoSource(streamId, mediaConstraints, onEndedCallback)`: Switch video source.
+* `onTrack(event, streamId)`: This function track to peer connections.
+* `iceCandidateReceived(event, streamId)`: This function called when ice candidate messages received.
+* `initPeerConnection(streamId)`: This function called starting Init peer connection.
+* `closePeerConnection(streamId)`: When Close peer connection.
+* `signallingState(streamId)`: Return signalling state.
+* `iceConnectionState(streamId)`: Return Ice connection state.
+* `gotDescription(configuration, streamId)`: Check peer connection descriptions.
+* `turnOffLocalCamera()`: Turn off local camera.
+* `turnOnLocalCamera()`: Turn on local camera.
+* `muteLocalMic()`: Mute local mic.
+* `unmuteLocalMic()`: if there is audio it calls callbackError with "AudioAlreadyActive" parameter.
+* `takeConfiguration(idOfStream, configuration, typeOfConfiguration)`: Take configuration.
+* `takeCandidate(streamId)`: When Close peer connection.
+* `closePeerConnection(streamId)`: When Close peer connection.
+* `closePeerConnection(streamId)`: When Close peer connection.
+* `closePeerConnection(streamId)`: When Close peer connection.
+* `closePeerConnection(streamId)`: When Close peer connection.
+
+
+
 
 
 Function & Parameters | Description 
