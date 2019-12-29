@@ -39,53 +39,14 @@ you will learn the basics of WebRTC JavaScript SDK and JavaScript Error Callback
 * `muteLocalMic()`: Mute local mic.
 * `unmuteLocalMic()`: if there is audio it calls callbackError with "AudioAlreadyActive" parameter.
 * `takeConfiguration(idOfStream, configuration, typeOfConfiguration)`: Take configuration.
-* `takeCandidate(streamId)`: When Close peer connection.
-* `closePeerConnection(streamId)`: When Close peer connection.
-* `closePeerConnection(streamId)`: When Close peer connection.
-* `closePeerConnection(streamId)`: When Close peer connection.
-* `closePeerConnection(streamId)`: When Close peer connection.
-
-
-
-
-
-Function & Parameters | Description 
--- | --
-| this.closeStream = <br>function () {}  | Closes stream, if you want to stop peer connection, call stop(streamId).               
-| this.checkExtension = <br>function() {} | Checks chrome screen share extension is avaiable. <br>* if exists it call callback with "screen_share_extension_available" 
-| this.enableMicInMixedAudio = <br>function(enable) {} | Enable Microphone in Mixed Audio.
-| this.publish = <br>function (streamId, token) {} | When publish to stream, call this function.
-| this.joinRoom = <br>function (roomName, streamId) {} | You can use N to N WebRTC, call Join Room function.<br>Check this: [Conference Call](#WebRTC-Conference-Call)
-| this.play = <br>function (streamId, token, roomId) {} | When play the stream in N to N WebRTC, call this function.
-| this.stop = <br>function(streamId) {} | When stop the stream, call this function.
-| this.join = <br>function(streamId) {} | When join the stream in WebRTC, call this function.
-| this.leaveFromRoom = <br>function(roomName) {} | Leave from room, call this function.
-| this.leave = <br>function (streamId) {} | Leave the stream, call this function.
-| this.getStreamInfo = <br>function(streamId) {} | Returns information about a stream
-| this.gotStream = <br>function (stream) {} | This function, reassign stream values.
-| this.switchVideoCapture = <br>function(streamId) {} | Switch video capture
-| this.switchDesktopCapture = <br>function(streamId) {} | Switch desktop capture
-| this.switchVideoSource = <br>function (streamId, mediaConstraints, onEndedCallback) {}   | Switch video source
-| this.onTrack = <br>function(event, streamId) {}| This function track to peer connections.
-| this.iceCandidateReceived = <br>function(event, streamId) {} | When ice candidate messages received.
-| this.initPeerConnection = <br>function(streamId) {} | Call starting Init peer connection
-| this.closePeerConnection = <br>function(streamId) {} | When Close peer connection
-| this.signallingState = <br>function(streamId) {} | Return signalling state
-| this.iceConnectionState = <br>function(streamId) {} | Ice connection state
-| this.gotDescription = <br>function(configuration, streamId) {} | Check peer connection descriptions
-| this.turnOffLocalCamera = <br>function() {} | Turn off local camera
-| this.turnOnLocalCamera = <br>function() {} | Turn on local camera
-| this.muteLocalMic = <br>function() {} | Mute local mic
-| this.unmuteLocalMic = <br>function() {} | if there is audio it calls callbackError<br>with "AudioAlreadyActive" parameter
-| this.takeConfiguration = <br>function (idOfStream, configuration, typeOfConfiguration) {} | Take configuration
-| this.takeCandidate = <br>function(idOfTheStream, tmpLabel, tmpCandidate) {}| Take candidate
-| this.addIceCandidate = <br>function(streamId, candidate) {}| Add ice candidate
-| this.startPublishing = <br>function(idOfStream) {} | Start Publishing
-| this.getVideoSender = <br>function(streamId) {} | If we have multiple video tracks in coming versions, <br>this method may cause some issues
-| this.changeBandwidth = <br>function(bandwidth, streamId) {} | Bandwidth is in kbps
-| this.getStats = <br>function(streamId) {} | return WebRTC stats
-| this.enableStats = <br>function(streamId) {} | Enable stats, setting interval 5 sec.
-| this.closeWebSocket = <br>function() {} | * After calling this function, create new WebRTCAdaptor instance, <br>don't use the the same objectone<br>* Because all streams are closed on server side as well <br>when websocket connection is closed.
+* `takeCandidate(idOfTheStream, tmpLabel, tmpCandidate)`: Take candidate.
+* `addIceCandidate(streamId, candidate)`: Add ice candidate.
+* `startPublishing(idOfStream)`: Start Publishing.
+* `getVideoSender(streamId)`: If we have multiple video tracks in coming versions, this method may cause some issues.
+* `changeBandwidth(bandwidth, streamId)`: Bandwidth is in kbps.
+* `getStats(streamId)`: return WebRTC stats.
+* `enableStats(streamId)`: Enable stats, setting interval 5 sec.
+* `closeWebSocket(streamId)`: After calling this function, create new WebRTCAdaptor instance, don't use the the same objectone. * Because all streams are closed on server side as well when websocket connection is closed.
 
 This documentation is for developers who need to callbacks and their descriptions for WebRTC operations.
 
