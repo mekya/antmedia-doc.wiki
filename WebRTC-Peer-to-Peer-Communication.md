@@ -18,9 +18,7 @@ Let’s proceed step by step for implementing Peer to Peer Call. Before starting
 Please go to `LiveApp` application folder which is under `/usr/local/antmedia/webapps/LiveApp` and create 
 a file with `peer.html`.
 
-# TODO: Putting Trump in the image may not be very good idea. It's politics. Please change the image with more regular one. 
-
-<img src="https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/antmedia-peer-to-peer.jpg" alt="WebRTC Peer to Peer Communication" align="center" />
+<img src="https://antmedia.io/wp-content/uploads/2019/12/ant-media-server-peer-to-peer.jpg" alt="WebRTC Peer to Peer Communication" align="center" />
 
 Include JavaScript files to your page in the header as follows
 
