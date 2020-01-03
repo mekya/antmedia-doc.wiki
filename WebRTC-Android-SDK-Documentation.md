@@ -23,7 +23,7 @@ Let the default settings for activity name and layout. Click Next and finish cre
 
 Add the compiled AAR (or JAR) file (the library must be already built).
 
-Choose the directory of the WebRTC Android SDK and click the Finish button. Click File > New > New Module. 
+Choose the directory of the WebRTC Android SDK and click the Finish button. Click **`File > New > New Module`**. 
 
 ![Ant Media Server WebRTC SDK import as AAR](https://antmedia.io/wp-content/uploads/2020/01/antmedia-webrtc-import-as-aar.png)
 
