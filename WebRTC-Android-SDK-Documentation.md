@@ -1,5 +1,3 @@
-> * Add the other import way(Import as AAR) as well.   
-
 WebRTC Native Android SDK lets developers build their own native WebRTC applications that with just some clicks. WebRTC Android SDK has built-in functions such as publishing to Ant Media Server for one-to-many streaming, playing a stream in Ant Media Server and lastly P2P communication by using Ant Media Server as a signaling server. Anyway, no need to say too many things let's make our hands dirty. 
 
 ### Download the WebRTC Native Android SDK
@@ -51,6 +49,20 @@ Click **`Import .JAR/.AAR Package`** then click Next.
 ![Ant Media Server WebRTC SDK import as AAR](https://antmedia.io/wp-content/uploads/2020/01/antmedia-webrtc-import-as-aar-2.png)
 
 Enter the location of the compiled AAR or JAR file then click Finish.
+
+## Add dependency to Android Project App Module
+
+Right-click app, choose `Open Module Settings` and click the `Dependencies` tab. Then a window should appear as below. Click the + button at the `app` section and choose `Module Dependency`
+
+![Ant Media import as AAR with Dependency module](https://antmedia.io/wp-content/uploads/2020/01/antmedia-import-as-aar-import-dependency.png)
+
+Choose WebRTC Native Android SDK and click OK button
+
+![Ant Media import as AAR with Dependency module-2](https://antmedia.io/wp-content/uploads/2020/01/antmedia-import-as-aar-import-add-dependency.png.png)
+
+#### **CRITICAL thing about that** You need import Module as an **API** as shown in the image below. You can change it from **Implementation** to **API** in the drop-down list
+
+![Ant Media WebRTC SDK Dependency list](https://antmedia.io/wp-content/uploads/2020/01/antmedia-import-as-aar-dependency-list.png)
 
 So let's do other simple stuff. 
 
