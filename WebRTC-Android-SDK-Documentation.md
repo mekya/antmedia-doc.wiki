@@ -19,7 +19,21 @@ Lastly Choose **`Empty Activity`** in the next window
 
 Let the default settings for activity name and layout. Click Next and finish creating the project.
 
-## Import WebRTC SDK to Android Project 
+## Import WebRTC SDK as AAR/JAR to Android Project (Optional)
+
+Add the compiled AAR (or JAR) file (the library must be already built).
+
+Choose the directory of the WebRTC Android SDK and click the Finish button. Click File > New > New Module. 
+
+![Ant Media Server WebRTC SDK import as AAR](https://antmedia.io/wp-content/uploads/2020/01/antmedia-webrtc-import-as-aar.png)
+
+Click Import .JAR/.AAR Package then click Next.
+
+![Ant Media Server WebRTC SDK import as AAR](https://antmedia.io/wp-content/uploads/2020/01/antmedia-webrtc-import-as-aar-2.png)
+
+Enter the location of the compiled AAR or JAR file then click Finish.
+
+## Import WebRTC SDK as Module to Android Project 
 
 After creating the project. Let's import the WebRTC Android SDK to the project. For doing that click
 **`File > New > Import Module`** . Choose the directory of the WebRTC Android SDK and click the Finish button.
