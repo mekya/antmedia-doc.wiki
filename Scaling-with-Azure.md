@@ -99,7 +99,7 @@ Here you will see the settings you have made in other sections. Checking all the
 After creating the instance, wait for installation and reach management console from the URL: http://<Server_IP_Address>:5080.
 
 
-### Enable SSL for Azure Application Gateway
+### Part 8 – Enable SSL for Azure Application Gateway (Optional)
 
 While setting up a scaling Azure Ant Media Solution, SSL needs to be set up for Azure Application Gateway, which acts as a load balancer.
 
