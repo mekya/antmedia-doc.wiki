@@ -18,7 +18,7 @@ The table below summarises the available Ant Media Server settings.
 * **`logLevel`**: Ant Media Server values are TRACE, DEBUG, INFO, WARN, ERROR. Default value is `INFO`
 * **`useGlobalIp`**: The Global IP address to use when WebSocket cluster. Default value is `false`
 
-#HTTP Specifications
+**#HTTP Specifications**
 
 * **`http.host`**: Ant Media Server HTTP host value. No need to change. Default value is `0.0.0.0`
 * **`http.port`**: Ant Media Server HTTP port value. Default value is `5080`
@@ -29,7 +29,7 @@ The table below summarises the available Ant Media Server settings.
 * **`http.acceptor_thread_count`**: HTTP Acceptor Thread Count value. Default value is `10`
 * **`http.processor_cache`**: HTTP Processor Cache value.<br>Default value is `20`
 
-#RTMP Specifications
+**#RTMP Specifications**
 
 * **`rtmp.host`**: Ant Media Server RTMP host value. No need to change. Default value is `0.0.0.0`
 * **`rtmp.port`**: Ant Media Server RTMP Port value. Default value is `1935`
