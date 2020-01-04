@@ -149,7 +149,7 @@ The table below summarises the available Ant Media Server settings.
 * **`broadcastream.auto.record.mp4`**: Broadcast Stream Auto Record MP4 value. Default value is `true`
 * **`broadcastream.auto.record.hls`**: Broadcast Stream Auto Record HLS value. Default value is `true`
 
-`#Cluster DB Specifications`
+**`#Cluster DB Specifications`**
 
 * **`clusterdb.host`**: If you don't use cluster, no need to change. Default value is `localhost`
 * **`clusterdb.user`**: If you don't use cluster, no need to change. No need to fill
