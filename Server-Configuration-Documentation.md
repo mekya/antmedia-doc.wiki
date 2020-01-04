@@ -124,7 +124,7 @@ The table below summarises the available Ant Media Server settings.
 * **`jmx.rmi.port.remoteobjects`**: JMX RMI Port Remote Objects value. No need to fill.
 * **`jmx.keystorepass`**: JMX Keystore Pass value. Default value is `password`
 * **`jmx.mina.monitor.enable`**: JMX Mina Monitor Enable value. Default value is `false`
-* **`jmx.mina.poll.interval`**: JMX Mina Poll Interval value. Default value: `1000`
+* **`jmx.mina.poll.interval`**: JMX Mina Poll Interval value. Default value is `1000`
 * **`jmx.registry.create`**: Whether to always create the registry in-process, not attempting to locate an existing registry at the specified port. Set to `true` in order to avoid the overhead of locating an existing registry when you always intend to create a new registry in any case. Default value is `true`
 * **`jmx.reuse.existing.server`**: Whether or not the `MBeanServerFactoryBean` should attempt to locate a running `MBeanServer` before creating one. Default value is `true`
 * **`jmx.register.factory`**: Whether to register the `MBeanServer` with the `MBeanServerFactory`, making it available through `MBeanServerFactory.findMBeanServer()`.Default value is `true`
@@ -141,7 +141,7 @@ The table below summarises the available Ant Media Server settings.
 * **`fileconsumer.delayed.write`**: File Consumer Delayed Write value. Default value is `true`
 * **`fileconsumer.queue.size`**: File Consumer Queue Size value. Default value is `120`
 * **`subscriberstream.buffer.check.interval`**: Stream Subscriber Buffer Check Interval value. Default value is `5000`
-* **`subscriberstream.underrun.trigger`**: Stream Subscriber Underrun Trigger value. Default value: `100`
+* **`subscriberstream.underrun.trigger`**: Stream Subscriber Underrun Trigger value. Default value is `100`
 * **`broadcaststream.auto.record`**: Broadcast Stream Auto Record value. Default value is `false`
 
 **#MP4 and HLS Auto Record Specifications**
