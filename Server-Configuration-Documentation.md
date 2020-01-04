@@ -27,7 +27,7 @@ The table below summarises the available Ant Media Server settings.
 * **`http.max_keep_alive_requests`**: HTTP request max keep alive value. Default value is `-1`
 * **`http.max_threads`**: HTTP Max Threads value. Default value is `20`
 * **`http.acceptor_thread_count`**: HTTP Acceptor Thread Count value. Default value is `10`
-* **`http.processor_cache`**: HTTP Processor Cache value.<br>Default value is `20`
+* **`http.processor_cache`**: HTTP Processor Cache value. Default value is `20`
 
 **#RTMP Specifications**
 
@@ -52,7 +52,7 @@ The table below summarises the available Ant Media Server settings.
 * **`rtmp.thoughput_calc_interval`**: RTMP Thoughput Calculate Interval value. Default value is `15`
 * **`rtmp.default_acceptor`**: RTMP Default Acceptor value. Default value is `true`
 * **`rtmp.initial_pool_size`**: RTMP Initial Pool Size value. Default value is `0`
-* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
+* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value is `2`
 * **`rtmp.max_processor_pool_size`**: RTMP Max Processor Pool Size value. Default value is `16`
 * **`rtmp.executor_keepalive_time`**: RTMP Executer Keep-Alive Time value. Default value is `60000`
 * **`mina.logfilter.enable`**: Mina Log Filter Enable value. Default value is `false`
@@ -64,6 +64,49 @@ The table below summarises the available Ant Media Server settings.
 * **`rtmp.executor.queue_size_to_drop_audio_packets`**: RTMP Executer Queue Size to Drop Audio Packets value. Default value is `60`
 * **`rtmp.max_handling_time`**: RTMP Max Handling Time value. Default value is `2000`
 * **`rtmp.channel.initial.capacity`**: RTMP Channel Initial Capacity value. Default value is `3`
+* **`rtmp.channel.concurrency.level`**: RTMP Channel Concurrency Level value. Default value is `1`
+* **`rtmp.stream.initial.capacity`**: RTMP Stream Initial Capacity value. Default value is `1`
+* **`rtmp.stream.concurrency.level`**: RTMP Stream Concurrency Level value. Default value is `1`
+* **`rtmp.pending.calls.initial.capacity`**: RTMP Pending Calls Initial Capacity value. Default value is `3`
+* **`rtmp.pending.calls.concurrency.level`**: RTMP Pending Calls Concurrency Capacity Level value. Default value is `1`
+* **`rtmp.reserved.streams.initial.capacity`**: RTMP Reserved Streams Initial Capacity value. Default value is `1`
+* **`rtmp.reserved.streams.concurrency.level`**: RTMP Reserved Streams Concurrency Level value. Default value is `1`
+* **`rtmp.max_packet_size`**: RTMP Max Packet Size value. Default value is `3145728`
+
+**#RTMPS Specifications**
+
+* **`rtmps.host`**: Ant Media Server RTMPS Host value. If you don't use this feature, no need to change. Default value is `0.0.0.0`
+* **`rtmps.port`**: Ant Media Server RTMP Port value. Default value is `8443`
+* **`rtmps.ping_interval`**: RTMPS Ping Interval value. Default value is `5000`
+* **`rtmps.max_inactivity`**: RTMPS Max Inactivity value. Default value is `60000`
+* **`rtmps.max_keep_alive_requests`**: RTMPS Max Keep Alive Requests value. Default value is `-1`
+* **`rtmps.max_threads`**: RTMPS Max Threads value. Default value is `20`
+* **`rtmps.acceptor_thread_count`**: RTMPS Acceptor Thread Count value. Default value is `2`
+* **`rtmps.processor_cache`**: RTMPS Processor Cache value. Default value is `20`
+
+**#RTMPS Key and Trust store parameters**
+
+* **`rtmps.keystorepass`**: RTMPS Keystore Pass value. Default value is `password`
+* **`rtmps.keystorefile`**: RTMPS Keystore File location value. Default value is `conf/keystore.jks`
+* **`rtmps.truststorepass`**: RTMPS Truststore Pass value. Default value is `password`
+* **`rtmps.truststorefile`**: RTMPS Truststore File location value. Default value is `conf/truststore.jks`
+
+**#RTMPT Specifications**
+
+* **`rtmpt.host`**: Ant Media Server RTMP Host value. If you don't use this feature, no need to change. Default value is `0.0.0.0`
+* **`rtmpt.port`**: Ant Media Server RTMPT Port value. Default value is `8088`
+* **`rtmpt.ping_interval`**: RTMPT Ping interval value. Default value is `5000`
+* **`rtmpt.max_inactivity`**: RTMPT Max Inactivity value. Default value is `60000`
+* **`rtmpt.max_handshake_time`**: RTMPT Max Handshake Time value. Default value is `5000`
+* **`rtmpt.max_keep_alive_requests`**: RTMPT Max Keep Alive Requests value. Default value is `-1`
+* **`rtmpt.max_threads`**: RTMPT Max Threads value. Default value is `20`
+* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
+* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
+* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
+* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
+* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
+* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
+* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
 
 
 
