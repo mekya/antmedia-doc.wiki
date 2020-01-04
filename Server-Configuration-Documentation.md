@@ -100,13 +100,57 @@ The table below summarises the available Ant Media Server settings.
 * **`rtmpt.max_handshake_time`**: RTMPT Max Handshake Time value. Default value is `5000`
 * **`rtmpt.max_keep_alive_requests`**: RTMPT Max Keep Alive Requests value. Default value is `-1`
 * **`rtmpt.max_threads`**: RTMPT Max Threads value. Default value is `20`
-* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
-* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
-* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
-* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
-* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
-* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
-* **`rtmp.max_pool_size`**: RTMP Max Pool Size value. Default value: `2`
+* **`rtmpt.acceptor_thread_count`**: RTMPT Acceptor Thread Count value. Default value is `2`
+* **`rtmpt.processor_cache`**: RTMPT Processor Cache value. Default value is `20`
+* **`rtmpt.encoder_base_tolerance`**: RTMPT Encoder Base Tolerance value. Default value is `5000`
+* **`rtmpt.encoder_drop_live_future`**: RTMPT Encoder Drop Live Future value. Default value is `true`
+* **`rtmpt.target_response_size`**: RTMPT Target Response Size value. Better setting for streaming media default value is `32768`. Best setting for small messages or shared objects default value is `8192`
+* **`rtmpt.max_in_msg_process`**: RTMPT Max Incoming Messages to Process at a time. The most that FP appears to send is `166`.Default value is `166`
+* **`rtmpt.max_queue_offer_time`**: RTMPT Max Queue Offer Time in Millis that we will wait when offering data to the in or out queue. Default value is `125`
+* **`rtmpt.max_queue_offer_attempts`**: RTMPT Max Queue Offer Attempts value. Default value is `4`
 
+**#Debug Proxy Specifications (needs to be activated in red5-core.xml)**
 
+* **`proxy.source_host`**: Ant Media Server Proxy Source Host value. Default value is `127.0.0.1`
+* **`proxy.source_port`**: Ant Media Server Proxy Source Port value. Default value is `1936`
+* **`proxy.destination_host`**: Proxy Destination Host value. Default value is `127.0.0.1`
+* **`proxy.destination_port`**: Proxy Destination Port value. Default value is `1935`
 
+**#JMX Specifications**
+
+* **`jmx.rmi.host`**: Ant Media Server JMX RMI Host value. Default value is `localhost`
+* **`jmx.rmi.port`**: Ant Media Server JMX RMI Port value. Default value is `9999`
+* **`jmx.rmi.sport`**: JMX RMI Sport value. Default value is `9998`
+* **`jmx.rmi.port.remoteobjects`**: JMX RMI Port Remote Objects value. No need to fill.
+* **`jmx.keystorepass`**: JMX Keystore Pass value. Default value is `password`
+* **`jmx.mina.monitor.enable`**: JMX Mina Monitor Enable value. Default value is `false`
+* **`jmx.mina.poll.interval`**: JMX Mina Poll Interval value. Default value: `1000`
+* **`jmx.registry.create`**: Whether to always create the registry in-process, not attempting to locate an existing registry at the specified port. Set to `true` in order to avoid the overhead of locating an existing registry when you always intend to create a new registry in any case. Default value is `true`
+* **`jmx.reuse.existing.server`**: Whether or not the `MBeanServerFactoryBean` should attempt to locate a running `MBeanServer` before creating one. Default value is `true`
+* **`jmx.register.factory`**: Whether to register the `MBeanServer` with the `MBeanServerFactory`, making it available through `MBeanServerFactory.findMBeanServer()`.Default value is `true`
+* **`jmx.daemon`**: Whether any threads started for the `JMXConnectorServer`. Should be started as daemon threads. Default value is `true`
+* **`jmx.threaded`**: Whether the `JMXConnectorServer` should be started in a separate thread. Default value is 
+`true`
+
+**#Server Specifications**
+
+* **`so.max.events.per.update`**: Max events to send in a single update. Default value is `64`
+* **`so.scheduler.pool_size`**: Scheduler Pool size value. Default value is `4`
+* **`keyframe.cache.entry.max`**: Keyframe Cache Entry Max value. Default value is `500`
+* **`war.deploy.server.check.interval`**: War Deploy Server Check Interval value. Default value is `600000`
+* **`fileconsumer.delayed.write`**: File Consumer Delayed Write value. Default value is `true`
+* **`fileconsumer.queue.size`**: File Consumer Queue Size value. Default value is `120`
+* **`subscriberstream.buffer.check.interval`**: Stream Subscriber Buffer Check Interval value. Default value is `5000`
+* **`subscriberstream.underrun.trigger`**: Stream Subscriber Underrun Trigger value. Default value: `100`
+* **`broadcaststream.auto.record`**: Broadcast Stream Auto Record value. Default value is `false`
+
+**#MP4 and HLS Auto Record Specifications**
+
+* **`broadcastream.auto.record.mp4`**: Broadcast Stream Auto Record MP4 value. Default value is `true`
+* **`broadcastream.auto.record.hls`**: Broadcast Stream Auto Record HLS value. Default value is `true`
+
+`#Cluster DB Specifications`
+
+* **`clusterdb.host`**: If you don't use cluster, no need to change. Default value is `localhost`
+* **`clusterdb.user`**: If you don't use cluster, no need to change. No need to fill
+* **`clusterdb.password`**: If you don't use cluster, no need to change. No need to fill
