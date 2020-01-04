@@ -1,5 +1,5 @@
 <!--  * Do not add test server link because it's not a large server and it's already being used in demo and other 
- users. In addition, most of the users use the default streams and it causes errors. Instead give the link to 
+ users. In addition, most of the users use the default streams and it causes errors. Instead, give the link to 
  start an instance in AWS or Azure and let them know the related sample in the project.
  * Do not tell installation both publishing and playing
 -->
@@ -7,7 +7,7 @@
 Ant Media Server provides a WebSocket interface in publishing and playing WebRTC streams. In this document, 
 you will learn the basics of WebRTC JavaScript SDK and JavaScript Error Callbacks.
 
-**`WebRTCAdaptor`** Object has following methods
+**`WebRTCAdaptor`** Object has following methods:
 
 * **`getUserMedia(mediaConstraints, audioConstraint)`**: It's called to get access to audio and video sources in the browser
 * **`openScreen(audioConstraint, openCamera)`**: It's called to access the screen sharing session
