@@ -33,12 +33,10 @@ The Ant Media Server can save IP Camera streams as MP4 format. In addition, it r
 ## PTZ(Pan-Tilt-Zoom) and REST API
 Ant Media Server supports PTZ calls through REST API. So that you can move your cameras left, right, top, bottom and change the zoom level. 
 
+![Ant Media Server PTZ](https://antmedia.io/wp-content/uploads/2020/01/antmedia-server-dashboard-onvif-camera.png)
+
 All operations in here and more can be done programmatically via REST API. 
 
 > Quick Links 
 > * [REST API Reference](https://antmedia.io/rest)
 > * [REST Guide](Rest-Guide)
-
-
-
-
