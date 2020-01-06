@@ -2,7 +2,7 @@ The Ant Media Server configurations can be made directly from the files as well 
 
 ### Settings File Under Server Configuration Folder
 
-These settings are set stored in the file <AMS_DIR>/conf/red5.properties.
+These settings are set stored in the file `<AMS_DIR>/conf/red5.properties`.
 
 The table below summarises the available Ant Media Server settings.
 
