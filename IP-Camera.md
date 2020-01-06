@@ -6,9 +6,9 @@ The main point is that the Ant Media Server is compatible with IP Cameras that s
 
 Let’s have a look at how to pull stream from IP Camera.
 
-## Add & Watch IP Camera
+## 1. Add & Watch IP Camera
 
-# TODO: Please explain the operations step by step. 2 or 3 steps would be ok. 
+<!-- # TODO: Please explain the operations step by step. 2 or 3 steps would be ok.  -->
  
 Select `LiveApp` from applications on the left side menu, then click `New Live Stream` and select “IP Camera”. Fill camera name, camera username, and camera password. You should add the ONVIF URL of the IP Camera. Generally, it is `http://IP-ADDRESS-OF-IPCAMERA:8080`. 
 
@@ -24,13 +24,13 @@ Watch the IP Camera, just click the Play button on Actions.
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/watchipcamera.png)
 
-## Record IP Camera Streams
+## 2. Record IP Camera Streams
 
 The Ant Media Server can save IP Camera streams as MP4 format. In addition, it record streams with defined periods such one hour, ten hours interval. You can see these recorded files on the VoD tab in the management panel. You can set the period the `settings.streamFetcherRestartPeriod` in [App Configuration](App-Configuration)
 
 ![](https://raw.githubusercontent.com/mekya/antmedia-doc/master/images/ipcameravod.png)
 
-## PTZ(Pan-Tilt-Zoom) and REST API
+## 3. PTZ(Pan-Tilt-Zoom) and REST API
 Ant Media Server supports PTZ calls through REST API. So that you can move your cameras left, right, top, bottom and change the zoom level. 
 
 ![Ant Media Server PTZ](https://antmedia.io/wp-content/uploads/2020/01/antmedia-server-dashboard-onvif-camera.png)
