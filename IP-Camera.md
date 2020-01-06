@@ -39,4 +39,4 @@ All operations in here and more can be done programmatically via REST API.
 
 > Quick Links 
 > * [REST API Reference](https://antmedia.io/rest)
-> * [REST Guide](Rest-Guide)
+> * [REST Guide](Rest-Guide).
